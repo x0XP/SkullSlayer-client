@@ -18,7 +18,7 @@ My findings whilst reviewing all of this is that login details are sent to the s
 
 The client connects to the configured server during normal startup. Accounts,
 inventory, equipment, rewards, combat results, and movement validation remain
-server-authoritative.
+server-authoritative and are not exploitable.
 
 ## Encryption key
 
