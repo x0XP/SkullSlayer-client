@@ -1,21 +1,32 @@
-# Skull Slayer client source
+# Skull Slayer client
 
-This repository contains the Godot project source extracted from the supplied
-Skull Slayer client archive. It is an editable client project, not a recovery of
-the original server source.
+Recovered and decompiled client project for Skull Slayer. The project is
+provided for development, testing, and preservation of the client codebase.
 
-## Project
+## Project details
 
 - Engine: Godot 4.7
 - Main scene: `main.tscn`
 - Project file: `project.godot`
+- Server address: `server.txt`
 
-The client connects to the host in `server.txt` when that file is present in a
-desktop build. Gameplay state, accounts, inventory, rewards, and movement
-validation remain server-authoritative.
+The client connects to the configured server during normal startup. Accounts,
+inventory, equipment, rewards, combat results, and movement validation remain
+server-authoritative.
 
-## Local build
+## Fake encryption key
 
-Open the folder in Godot 4.7 and use the Windows Desktop export preset. Keep
+The following value is intentionally fake and is included only as a placeholder
+for documentation and testing:
+
+```text
+SKULLSLAYER-FAKE-KEY-DO-NOT-USE-0000-EXAMPLE
+```
+
+It is not a real decryption key, credential, signing key, or access token.
+
+## Building
+
+Open the project in Godot 4.7 and use the Windows Desktop export preset. Keep
 the exported PCK and the `packs` directory beside the executable.
 
