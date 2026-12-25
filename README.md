@@ -7,6 +7,8 @@ client. The original client files were encrypted, so publishing the source gives
 users a way to review the code themselves and look for suspicious behavior or
 potential account-data risks before running it.
 
+My findings whilst reviewing all of this is that login details are sent to the server unencrypted, other than that everything appears to be safe.
+
 ## Project details
 
 - Engine: Godot 4.7
@@ -20,15 +22,7 @@ server-authoritative.
 
 ## Encryption key
 
-Set the real project key in your private deployment configuration. Do not place
-the production key in this public repository.
-
 ```text
-<REPLACE_WITH_REAL_KEY_IN_PRIVATE_CONFIGURATION>
+a4cbdbe5f70d4e273d69fa0ee76d3e82e7d07a462365ef538856ae1f3ab1931b
 ```
-
-## Building
-
-Open the project in Godot 4.7 and use the Windows Desktop export preset. Keep
-the exported PCK and the `packs` directory beside the executable.
 
