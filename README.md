@@ -20,9 +20,6 @@ The client connects to the configured server during normal startup. Accounts,
 inventory, equipment, rewards, combat results, and movement validation remain
 server-authoritative and are not exploitable.
 
-## Encryption key
+## Source recovery
 
-```text
-a4cbdbe5f70d4e273d69fa0ee76d3e82e7d07a462365ef538856ae1f3ab1931b
-```
-
+Ghidra was used to analyse the compiled client and identify its encryption key, making it possible to recover and inspect the decrypted game resources and reconstructed source code. Decompiled scripts may differ from the original development source.
