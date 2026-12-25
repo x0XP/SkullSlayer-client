@@ -14,16 +14,14 @@ The client connects to the configured server during normal startup. Accounts,
 inventory, equipment, rewards, combat results, and movement validation remain
 server-authoritative.
 
-## Fake encryption key
+## Encryption key
 
-The following value is intentionally fake and is included only as a placeholder
-for documentation and testing:
+Set the real project key in your private deployment configuration. Do not place
+the production key in this public repository.
 
 ```text
-SKULLSLAYER-FAKE-KEY-DO-NOT-USE-0000-EXAMPLE
+<REPLACE_WITH_REAL_KEY_IN_PRIVATE_CONFIGURATION>
 ```
-
-It is not a real decryption key, credential, signing key, or access token.
 
 ## Building
 
