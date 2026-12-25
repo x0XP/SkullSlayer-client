@@ -1,0 +1,288 @@
+{
+  "_about": "The Esc menu's How to play (welcome.gd): one tab per section, in order. A block is {\"h\": heading}, {\"p\": text} or {\"b\": [bullets]}; {\"keys\": true} draws the player's own key list and {\"commands\": true} the server's slash commands (SlashCommands.kt; /help opens the tab titled Commands). **text** is gold, {id} is a binds.gd key as the player has it bound. Change the words here, no code change needed.",
+  "sections": [
+    {
+      "title": "Getting started",
+      "blocks": [
+        {"p": "**Old School RuneScape's world, played like an action game.** You move with the keys, swing with the mouse, dodge the hits and fight players and bosses in real time. No more clicking and waiting. It's an alpha, so expect bugs and changes."},
+        {"b": [
+          "**You start at combat level 3**, like a fresh OSRS account. XP is 3x for everyone right now.",
+          "**You arrive in the Floating Bastion**, a fortress in the sky above Varrock. Everything starts here, and when you're ready you can jump off the edge and fall into the world below.",
+          "**Lost?** /hub takes you home from anywhere. /help lists every command."
+        ]}
+      ]
+    },
+    {
+      "title": "Controls",
+      "blocks": [
+        {"p": "Your keys as you have them set. Change any of them in the Esc menu under Settings > Keybinds."},
+        {"keys": true}
+      ]
+    },
+    {
+      "title": "Commands",
+      "blocks": [
+        {"p": "Type these in the chat box ({chat} opens it). /help opens this tab."},
+        {"commands": true},
+        {"h": "Chat channels"},
+        {"b": [
+          "Start a line with **/f** to talk in your chat channel, and with **/c** or **//** to talk to your clan.",
+          "Each chat tab (Public, Channel, Clan and Trade) has a filter for whose messages you see. Your ignore list holds in public chat, trades and duels.",
+          "Slurs are masked in every chat."
+        ]}
+      ]
+    },
+    {
+      "title": "The Bastion",
+      "blocks": [
+        {"p": "**A fortress torn from the earth, hanging 300 metres above Varrock.** The Floating Bastion is home: every fight, every boss and every adventure starts on its stones, with the whole of Gielinor spread out under the clouds below."},
+        {"h": "Take the leap"},
+        {"p": "Walk to the edge, face the drop and press {jump}. You fall all the way down into the real world below, and you can steer the whole way: {forward} to dive head first and pick up speed, {back} to flare out and slow down, {left} and {right} to slide sideways. Aim for where you want to land. Anyone nearby sees you coming."},
+        {"p": "**Got a Glider?** Flight Commander Felipe, the gnome on the east hill between the Housing banners, sells one for 2,000,000 coins (one each, and players can trade it). Wear it in the wing slot of your Equipment tab, then hold {jump} while you fall to spread it and soar. {forward} tips the nose down for speed, {back} pulls it up, {left} and {right} bank you round. It carries you about 650 tiles before it runs out of lift and floats you gently down. Let go of {jump} to fold it and drop again."},
+        {"h": "What's up here"},
+        {"b": [
+          "**Bank** and two **Grand Exchange clerks** on the west side.",
+          "**Shops round the bonfire:** Zeke (melee weapons), Horvik (melee armour), Lowe (ranged), Zaff (magic), Bob (tools), Wydin (food) and Jatix (potions).",
+          "**Slayer masters** by the spawn portal: Turael, Mazchna, Vannaka, Chaeldar, Nieve and Duradel. Get a task and use their shop.",
+          "**Drunken Dwarf**, south of the bonfire: the teleport list, with the bosses and Barrows added.",
+          "**Makeover Mage**: change your look.",
+          "**Altar of the Occult**: swap spellbooks.",
+          "**Pool of Refreshment**: refills your hitpoints, prayer and run energy.",
+          "**Combat dummy** between the pool and the altar: hit it to see your max hit.",
+          "**Skin Bazaar**: its keeper opens the Cosmetics Store (see Looks and ranks).",
+          "**Notice boards**: the Grindstone's daily skilling missions (see Skills).",
+          "**Magic trees** on the east side, just for looks (the VIP island's ones can be chopped)."
+        ]},
+        {"h": "Christmas, until 6 January"},
+        {"b": [
+          "**Five presents** wait for you at your first login between 1 December and 6 January: a festive item, coins, food and supplies in each.",
+          "**Bastion Crackers:** any kill or skilling action can find one, about 1 in 200. Open them for coins, food, supplies and skilling materials. Crackers and presents you keep still open after the event."
+        ]},
+        {"h": "The VIP island"},
+        {"p": "Founders, mods and admins can ride the **zipline** from the east hill down to the VIP island, with its own trees, rocks, fishing pond and stations. A portal there brings you back to the Bastion."},
+        {"h": "Portals"},
+        {"b": [
+          "**Explore Gielinor**, the arch behind where you arrive: the real OSRS world.",
+          "**Duelling Arena**: PvP.",
+          "**Boss Arena**: timed boss runs."
+        ]}
+      ]
+    },
+    {
+      "title": "Gielinor",
+      "blocks": [
+        {"p": "The overworld is the OSRS map. Monsters fight back and drop loot, shops have their OSRS stock, and doors and ladders work."},
+        {"b": [
+          "**/tele** opens the travel window, sorted into Places, Bosses and Minigames.",
+          "**/minigames** takes you to the team games: Pest Control, Last Man Standing, Soul Wars, Castle Wars and Fist of Guthix.",
+          "/players shows who is online and where.",
+          "**Clue scrolls** drop from monsters. Follow the clues from easy to master for a reward casket, but watch out for the Mimic.",
+          "**Get about on foot:** walk straight up and down stairs with the movement keys, sit on chairs and benches, walk on house roofs and swim under bridges.",
+          "**Clans:** make or join one in the Clan tab. At the Clan Hub by the Grand Exchange the Clerk gives members a free clan cloak and vexillum, the boards list the clans that are recruiting, and the portal takes you to your clan's own hall."
+        ]},
+        {"h": "The Wilderness"},
+        {"b": [
+          "It's the only place out here where players can attack each other. North of the ditch you can fight anyone within your Wilderness level of combat levels.",
+          "**Attack first and you get skulled.** Die skulled and you lose everything. Unskulled you keep your 3 best items, or 4 with Protect Item.",
+          "Teleports stop working above level 20. The Ferox Enclave is safe."
+        ]}
+      ]
+    },
+    {
+      "title": "Skills",
+      "blocks": [
+        {"p": "Most OSRS skills work, trained the OSRS way: Attack, Strength, Defence, Hitpoints, Ranged, Prayer, Magic, Mining, Smithing, Fishing, Cooking, Woodcutting, Firemaking, Fletching, Crafting, Herblore, Thieving, Runecrafting, Farming, Hunter, Construction, Slayer and Sailing."},
+        {"b": [
+          "**Agility:** obstacles only for now.",
+          "**Skill guides:** click any skill in the Skills tab to see what you unlock at each level.",
+          "**XP off:** each skill's guide has a button to turn its XP off, if you want to keep a level.",
+          "**Slayer:** talk to a master in the Bastion, or type /slayer to pick a master (each needs a combat level) and see your task. /slayer tp takes you to your task. Konar gives located tasks.",
+          "**Boss tasks:** unlock Like a Boss in the Slayer shop and Konar, Nieve, Duradel and Krystilia can give you a boss to kill, and you pick how many.",
+          "**Superiors:** a superior that turns up on your task is yours alone to fight, with its own attacks.",
+          "**Forestry:** get a free Forestry kit from the Friendly Forester in Draynor Village or Seers' Village, carry or wear it, and chop oaks or better outside the Woodcutting Guild. Events start by your tree and pay Anima-infused bark to spend with the Forester.",
+          "**Beaver pet:** most trees can give one with any log. A Fox whistle (save the fox from the Poachers) or a Golden pheasant egg (Pheasant Control) turns it into a fox or a pheasant, and the Forester sells both for 75,000 bark.",
+          "**The Grindstone:** daily skilling missions from the Bastion's notice boards, or /grindstone from anywhere. Finish one for XP, points and Skiller supply crates.",
+          "**Achievements:** the Quests tab's Achievements page. Each one gives points towards your rank, some give a title, and /hiscores ranks everyone.",
+          "**Construction:** /house to build your own house. Press {house_build} to open the build window, {house_snap} to turn a piece freely and {house_grid} to snap to tiles or slide it. Chapels, portal chambers, workshops, combat rooms with their dummies, a games room and servants are all in.",
+          "**House adverts:** post your house on any town's advert board, and visit others' houses from it.",
+          "**Sailing:** board at a port. /sail lists the commands."
+        ]}
+      ]
+    },
+    {
+      "title": "Quests",
+      "blocks": [
+        {"p": "Open the Quests tab ({tab_quests}). Available now:"},
+        {"p": "Cook's Assistant, Sheep Shearer, Imp Catcher, Rune Mysteries, Romeo & Juliet, Goblin Diplomacy, The Restless Ghost, The Knight's Sword, X Marks the Spot, Pirate's Treasure, Black Knights' Fortress, Prince Ali Rescue, Vampyre Slayer, Demon Slayer, Doric's Quest, Witch's Potion, Druidic Ritual, Waterfall Quest and Pandemonium."}
+      ]
+    },
+    {
+      "title": "Making gold",
+      "blocks": [
+        {"p": "Simple ways to start:"},
+        {"b": [
+          "**Kill monsters and sell the drops** on the Grand Exchange. If no player buys, the game always buys at 80% of the real GE price.",
+          "**Do Slayer tasks.** Good XP and good drops on the way, plus Slayer points for the Slayer shop.",
+          "**Chase clue scrolls.** Reward caskets can hold valuable items.",
+          "**Skill and sell what you gather:** logs, ore, fish and herbs. Resources sell to the game too.",
+          "**Boss in Gielinor** (not the Boss Arena) for the bosses' real drop tables.",
+          "**Wilderness extras:** the Lesser Fanatic buys Ecumenical keys for 61,500 coins each, and the Emblem Trader in the Revenant Caves buys ancient artefacts."
+        ]},
+        {"p": "Prices follow the real Grand Exchange and update daily. The Loot Tracker (/loot) shows what your kills were worth."}
+      ]
+    },
+    {
+      "title": "PvP",
+      "blocks": [
+        {"p": "**Skill decides who wins, not your bank.** Every PvP mode hands you a loadout, so there's no grind and your own items are safe. Step through the Duelling Arena portal and prove it."},
+        {"h": "Duels"},
+        {"b": [
+          "1v1, 2v2 or 3v3, best of three rounds.",
+          "Pick a kit (pure, zerker, max, f2p or your own custom one) and an arena (the Duel Ring or the Skullslayer Arena).",
+          "**Classic:** click to eat, pray and switch. **Modern:** a hotkey bar holds prayers, food and spells. **Either:** you take the first match from both queues.",
+          "**Parties** of up to 3: the leader queues for everyone.",
+          "**Challenge** a player in the Bastion directly, or practise against easy, normal or hard **bots** (nothing counts)."
+        ]},
+        {"h": "Free for all"},
+        {"b": [
+          "Drop in any time. First to the kill target wins, and bots fill the empty spots. {unstuck} gets you unstuck.",
+          "**Gun Game:** every kill moves you up a weapon ladder. The first kill with the last weapon wins. Everyone has the same levels and no armour."
+        ]},
+        {"h": "Last Man Standing"},
+        {"b": ["/tele Last Man Standing, then /lms. Casual and ranked modes; bots fill Casual games."]}
+      ]
+    },
+    {
+      "title": "Bosses",
+      "blocks": [
+        {"p": "**Jad, Vorkath, the Royal Titans, the God Wars generals and many more**, now fought in real time. Dodge their attacks yourself and chase the fastest kill."},
+        {"b": [
+          "**Boss Arena (portal):** pick a boss and a kit (Budget, Mid or Max), Casual or Timed, alone or with your party. Timed runs go on the leaderboard. No loot here.",
+          "**Bosses in Gielinor:** fight them in their real lairs for their real drops. /tele's Bosses list and the Drunken Dwarf take you to them. Many offer a private fight or one with friends, and every lair brings its boss back after the wiki's respawn time.",
+          "**World boss:** everyone is told when one appears. /wb takes you there.",
+          "**Revenant maledictus:** can spawn while players kill revenants in the Revenant Caves.",
+          "**Newer lairs:** Nex, Vardorvis, the Tormented Demons, Araxxor, Artio, Yama, the Hueycoatl, the Nightmare and Phosani's Nightmare, the Gauntlet and the Corrupted Gauntlet, Zalcano and the Doom of Mokhaiotl."
+        ]},
+        {"h": "Minigames and raids"},
+        {"p": "/minigames takes you to the team games, and /tele's Minigames list has the rest."},
+        {"b": [
+          "**Soul Wars** (/sw) and **Castle Wars** (/cw): team battles, with bots filling the teams.",
+          "**Fortis Colosseum:** twelve waves ending with Sol Heredit.",
+          "**TzHaar Fight Cave** (/cave) and **the Inferno** (/inferno) in Mor Ul Rek: alone or in a group of up to 4. The Inferno takes a fire cape.",
+          "**Tombs of Amascut:** /tele Tombs of Amascut, then make a party at the Grouping Obelisk.",
+          "**Theatre of Blood:** /tele Theatre of Blood, make a party at the notice board, then Enter. Hard Mode opens once everyone in the party has a Normal Mode clear.",
+          "**Chambers of Xeric:** /tele Chambers of Xeric, make a party at the recruiting board, then Enter. Random rooms, then the Great Olm. A death costs 40% of your points, never the run.",
+          "**The Fractured Archive:** a raid, reached with /tele.",
+          "**Also:** Barbarian Assault (/ba), Barrows, Pest Control (/pc), Wintertodt, Tempoross, Rogues' Den, the Warriors' Guild, Forestry and Terrorbird Racing (/race)."
+        ]}
+      ]
+    },
+    {
+      "title": "Looks and ranks",
+      "blocks": [
+        {"p": "**Show off your style.** Everything here is looks only: nothing changes your stats."},
+        {"b": [
+          "**Cosmetics Store:** {menu} > Store, or talk to the Skin Bazaar keeper in the Bastion. Weapon skins, hairstyles and hair effects, eyes, teleport looks, pets, titles, wings and movement sets, bought with Skull Tokens.",
+          "**Wardrobe:** /wardrobe shows every look you own, to wear or take off, and your title, chat badge and name colour.",
+          "**Wings** are looks for your Glider, so you need a Glider in your wing slot to wear them.",
+          "**Movement sets** change how you stand, walk and run: Levitate, Ape, Zombie, Sleepwalker, Drunk and Skipping.",
+          "**Supporter ranks:** {menu} > Donate (or /support) shows the ranks, Ember to Skullslayer, each with its badge, title and cape. Bastion Bonds from there turn into Skull Tokens.",
+          "**Patreon:** link it under {menu} > My Perks and your support counts by itself.",
+          "**Rather not see them?** Settings > Cosmetics hides other players' looks, and your own wings until you fly."
+        ]}
+      ]
+    },
+    {
+      "title": "Roles",
+      "blocks": [
+        {"p": "You'll see badges next to names:"},
+        {"b": [
+          "**Admin:** runs the server and has the admin tools.",
+          "**Mod:** a moderator.",
+          "**Founder:** a supporter of the game.",
+          "**Player:** everyone else."
+        ]}
+      ]
+    },
+    {
+      "title": "Settings",
+      "blocks": [
+        {"p": "Press {menu}, then Settings. The search box at the top finds any setting by name:"},
+        {"b": [
+          "**Graphics:** set it to Low if the game runs slow, or turn down Render scale, View distance, Shadows and Grass. Ground mist turns off here. Under World: Auto weather (day, dusk, night and dawn every hour, with rain) or a weather of your own, snow included, and Roofs.",
+          "**Interface:** UI size (Tiny to Large), text size, the chat box look, the hotbar, the crosshair, the target health display, NPC levels and attack timers, FPS and name tags.",
+          "**Camera:** the **over-the-shoulder** and **first person** cameras (or zoom all the way in), field of view and mouse sensitivity.",
+          "**Combat:** how lock-on behaves (switch to the closest enemy, face your target), holding the mouse to keep a ranged weapon firing, hit flash and screen shake.",
+          "**Audio:** volumes and mute.",
+          "**Cosmetics:** hide other players' store looks, or your own wings until you fly.",
+          "**Keybinds:** change any key, or give an action a second key.",
+          "**Plugins:** the RuneLite-style extras, on or off (see the Plugins tab here)."
+        ]},
+        {"p": "The wrench in the side panel ({tab_options}) opens the game's Settings tab."},
+        {"h": "Handy extras"},
+        {"b": [
+          "**Auto retaliate** is in the Combat tab: you hit back when attacked.",
+          "**Prayer order:** in the Prayer tab's Edit mode, drag prayers into the order you like.",
+          "**Hide the interface:** press {hide_ui} for screenshots and videos, and again to bring it back."
+        ]}
+      ]
+    },
+    {
+      "title": "Plugins",
+      "blocks": [
+        {"p": "**The RuneLite extras you know, built in.** Click the wrench by the minimap to open the Plugins list. Tick a plugin to switch it on or off, and click its name for its settings. The same switches are in {menu} > Mods."},
+        {"h": "Loot and money"},
+        {"b": [
+          "**Auto-loot:** picks up the items on your list (type their names, separated by commas). Empty list, nothing picked up.",
+          "**Loot Beams:** coloured beams over valuable drops, from 10K up to orange at 1M.",
+          "**Item Prices** and **Examine:** GE and high alchemy values in tooltips and examine lines.",
+          "**Loot Tracker:** what every kill, chest and reward was worth (/loot)."
+        ]},
+        {"h": "Bossing and Slayer"},
+        {"b": [
+          "**Boss Timers:** how long until a boss you killed comes back.",
+          "**Slayer** and **Slayer Task:** your task's monsters lit up and the kills left.",
+          "**Barrows Brothers:** who you've killed, the prayer drain timer and the chest's worth.",
+          "**Timers & Buffs** and **Boosts Information:** potions, freezes, poison and boosted stats with their time left."
+        ]},
+        {"h": "Skilling and quests"},
+        {"b": [
+          "**Clue Scroll:** what each clue asks, the answer, and an arrow to the spot.",
+          "**Quest Helper:** a step-by-step guide with highlights on the people and places.",
+          "**XP Globes**, **Skill Bars**, **Resource Timers**, **Farming Timers**, **Hunter** and **Implings**: progress and timers while you train."
+        ]},
+        {"h": "Chat commands"},
+        {"p": "With **Chat Commands** on, type these in public chat and everyone with it on sees the answer: !kc, !lvl, !price, !clues, !qp, !pb, !duels, !lms, !sw and !cmb."},
+        {"h": "And more"},
+        {"p": "**Inventory Setups** saves what you wear and carry as named setups, shows what is missing and filters the bank to one. Also: HiScore lookups, Inventory Tags and Grid, Item Charges, Item Stats, Rune Pouch, Combat Level, Ping Grapher, Immersive Skilling and Cooking, the Sailing Helper and the Door Kicker. Try them all."}
+      ]
+    },
+    {
+      "title": "Emojis",
+      "blocks": [
+        {"p": "**Type a code in chat and it turns into a picture**, in the chat box and over your head. It needs the Emojis plugin, which is on from the start. Put the code on its own, with spaces around it."},
+        {"p": "Type : and a letter and the matching emojis show over the chat line: Up / Down and Tab or Enter, or a click, put one in. Esc closes the list."},
+        {"h": "Skull Slayer's own"},
+        {"emojis": "custom"},
+        {"h": "Text faces"},
+        {"emojis": "faces"},
+        {"h": "Discord codes"},
+        {"p": "Any Discord emoji name between colons works too, like :skull:, :fire:, :joy: or :crossed_swords:."}
+      ]
+    },
+    {
+      "title": "Help and bugs",
+      "blocks": [
+        {"b": [
+          "**/unfreeze** if you're stuck.",
+          "**Protect your bank:** ask any banker for your PIN settings to set a Bank PIN.",
+          "Your character saves itself every two minutes, not just when you log out.",
+          "**/bug** opens the Report a bug window: pick the kind of bug, say what happened and add screenshots. You can also post in #playtest-bugs.",
+          "**/ping** shows your delay to the server.",
+          "**/email** links an email to your account, so Forgot password? can mail you a reset code.",
+          "**Change your name:** Quests tab > Account > Change name, once every three days. Your Bank PIN guards it."
+        ]}
+      ]
+    }
+  ]
+}

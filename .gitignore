@@ -1,0 +1,9 @@
+.godot/
+.import/
+user://
+*.tmp
+*.log
+outputs/
+work/
+packet-replay*.txt
+

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://by4tb20ps7ew6" path="res://asset_viewer.gd" id="1"]
+
+[node name="AssetViewer" type="Control" unique_id=1761630768]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1")

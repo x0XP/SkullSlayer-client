@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "materials": {
+  "hub_floating_bastion_m_stone_light": {
+   "name": "StoneLight (Floating Bastion (imported))",
+   "albedo": "cache:44",
+   "color": [
+    1.0,
+    0.98,
+    0.95,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.5,
+    0.5
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 44 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_sandstone": {
+   "name": "Sandstone (Floating Bastion (imported))",
+   "albedo": "cache:44",
+   "color": [
+    0.7890625,
+    0.537645578384399,
+    0.14794921875,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.5,
+    0.5
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 44 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_stone_dark": {
+   "name": "StoneDark (Floating Bastion (imported))",
+   "albedo": "cache:44",
+   "color": [
+    0.62,
+    0.6,
+    0.6,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.5,
+    0.5
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 44 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_rock": {
+   "name": "Rock (Floating Bastion (imported))",
+   "albedo": "cache:10",
+   "color": [
+    0.95,
+    0.88,
+    0.8,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.25,
+    0.25
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 10 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_grass": {
+   "name": "Grass (Floating Bastion (imported))",
+   "albedo": "cache:129",
+   "color": [
+    0.78,
+    0.82,
+    0.62,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.4,
+    0.4
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 129 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_wood": {
+   "name": "Wood (Floating Bastion (imported))",
+   "albedo": "cache:22",
+   "color": [
+    0.95,
+    0.9,
+    0.85,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.625,
+    0.625
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 22 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_bark": {
+   "name": "Bark (Floating Bastion (imported))",
+   "albedo": "cache:23",
+   "color": [
+    0.9,
+    0.82,
+    0.75,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.5,
+    0.5
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 23 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_pine": {
+   "name": "Pine (Floating Bastion (imported))",
+   "albedo": "cache:60",
+   "color": [
+    0.55,
+    0.72,
+    0.68,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.4,
+    0.4
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 60 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_autumn": {
+   "name": "Autumn (Floating Bastion (imported))",
+   "albedo": "cache:60",
+   "color": [
+    0.85,
+    0.9,
+    0.8,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.333333333333333,
+    0.333333333333333
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 60 (the place's own texture line)"
+   }
+  },
+  "hub_floating_bastion_m_autumn_orange": {
+   "name": "AutumnOrange (Floating Bastion (imported))",
+   "albedo": "cache:60",
+   "color": [
+    0.95,
+    1.0,
+    0.75,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.333333333333333,
+    0.333333333333333
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "back",
+   "provenance": {
+    "origin": "osrs_cache",
+    "licence": "",
+    "author": "",
+    "source_path": "cache texture 60 (the place's own texture line)"
+   }
+  },
+  "mat_bark_texture": {
+   "name": "Bark Texture",
+   "albedo": "res://world/materials/textures/bark_texture_f24e14e9d37e.jpg.raw",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.96,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    2.0,
+    2.0
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "none",
+   "provenance": {
+    "origin": "original",
+    "licence": "",
+    "author": "",
+    "source_path": "C:/Users/matty/Downloads/bark-texture.jpg"
+   }
+  },
+  "mat_tree_bark_750_mm_architextures": {
+   "name": "Tree Bark 750 Mm Architextures",
+   "albedo": "res://world/materials/textures/tree_bark_750_mm_architextures_13e3527482d4.jpg.raw",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.5,
+    0.5
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "none",
+   "provenance": {
+    "origin": "original",
+    "licence": "",
+    "author": "",
+    "source_path": "C:/Users/matty/Downloads/tree-bark-750-mm-architextures.jpg"
+   }
+  },
+  "mat_leaf": {
+   "name": "Leaf",
+   "albedo": "res://world/materials/textures/leaf_c770f5f45f5b.jpg.raw",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "normal": "",
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    1.0,
+    1.0
+   ],
+   "uv_offset": [
+    0.0,
+    0.0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": false,
+   "cull": "none",
+   "provenance": {
+    "origin": "original",
+    "licence": "",
+    "author": "",
+    "source_path": "F:/SKULL/TEXTURES/leaf.jpg"
+   }
+  },
+  "mat_painted_sandstone": {
+   "name": "Painted sandstone",
+   "albedo": "res://world/materials/textures/soft_sandstone_1cc0114b8eaf.png.raw",
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "normal": "",
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "emission": [
+    0,
+    0,
+    0
+   ],
+   "emission_energy": 1.0,
+   "transparency": "opaque",
+   "uv_scale": [
+    0.2,
+    0.2
+   ],
+   "uv_offset": [
+    0,
+    0
+   ],
+   "uv_rotation_deg": 0.0,
+   "mapping": "world",
+   "vertex_colour": true,
+   "cull": "none",
+   "provenance": {
+    "origin": "original",
+    "licence": "ours (made by art/Skullslayer_Floating_Bastion/make_sandstone.py)",
+    "author": "Skull Slayer",
+    "source_path": "art/Skullslayer_Floating_Bastion/soft_sandstone.png"
+   }
+  }
+ }
+}

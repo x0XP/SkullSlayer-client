@@ -1,0 +1,47 @@
+{
+ "format": "skullslayer-level",
+ "version": 1,
+ "id": "test_area",
+ "name": "test_area",
+ "type": "arena_1v1",
+ "grid": {
+  "origin_square": [
+   30,
+   10
+  ],
+  "squares": [
+   1,
+   1
+  ],
+  "tile_size": 1.0,
+  "model_scale": 1.0
+ },
+ "terrain": {
+  "heights": [
+   [
+    0.0,
+    4225
+   ]
+  ],
+  "ground": [
+   [
+    0,
+    4096
+   ]
+  ],
+  "ground_types": [
+   "sand"
+  ]
+ },
+ "placements": [],
+ "markers": [],
+ "materials": {},
+ "theme": "",
+ "settings": {},
+ "base": {},
+ "provenance": {
+  "created": "2026-10-16T16:12:33",
+  "tool": "world_builder 1"
+ },
+ "next_uid": 1
+}

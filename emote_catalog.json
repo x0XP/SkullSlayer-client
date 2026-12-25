@@ -1,0 +1,859 @@
+[
+  {
+    "slot": 0,
+    "name": "Yes",
+    "sprite": 700,
+    "locked_sprite": -1,
+    "seq": 855,
+    "loop_seq": 189,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 1,
+    "name": "No",
+    "sprite": 701,
+    "locked_sprite": -1,
+    "seq": 856,
+    "loop_seq": 190,
+    "gfx": -1,
+    "loop_step": 4
+  },
+  {
+    "slot": 2,
+    "name": "Bow",
+    "sprite": 703,
+    "locked_sprite": -1,
+    "seq": 858,
+    "loop_seq": 192,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 3,
+    "name": "Angry",
+    "sprite": 704,
+    "locked_sprite": -1,
+    "seq": 859,
+    "loop_seq": 193,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 4,
+    "name": "Think",
+    "sprite": 702,
+    "locked_sprite": -1,
+    "seq": 857,
+    "loop_seq": 191,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 5,
+    "name": "Wave",
+    "sprite": 708,
+    "locked_sprite": -1,
+    "seq": 863,
+    "loop_seq": 197,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 6,
+    "name": "Shrug",
+    "sprite": 720,
+    "locked_sprite": -1,
+    "seq": 2113,
+    "loop_seq": 12056,
+    "gfx": -1,
+    "loop_step": 12
+  },
+  {
+    "slot": 7,
+    "name": "Cheer",
+    "sprite": 707,
+    "locked_sprite": -1,
+    "seq": 862,
+    "loop_seq": 196,
+    "gfx": -1,
+    "loop_step": 4
+  },
+  {
+    "slot": 8,
+    "name": "Beckon",
+    "sprite": 709,
+    "locked_sprite": -1,
+    "seq": 864,
+    "loop_seq": 2691,
+    "gfx": -1,
+    "loop_step": 6
+  },
+  {
+    "slot": 9,
+    "name": "Laugh",
+    "sprite": 706,
+    "locked_sprite": -1,
+    "seq": 861,
+    "loop_seq": 195,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 10,
+    "name": "Jump for Joy",
+    "sprite": 716,
+    "locked_sprite": -1,
+    "seq": 2109,
+    "loop_seq": 12051,
+    "gfx": -1,
+    "loop_step": 13
+  },
+  {
+    "slot": 11,
+    "name": "Yawn",
+    "sprite": 718,
+    "locked_sprite": -1,
+    "seq": 2111,
+    "loop_seq": 12053,
+    "gfx": -1,
+    "loop_step": 36
+  },
+  {
+    "slot": 12,
+    "name": "Dance",
+    "sprite": 710,
+    "locked_sprite": -1,
+    "seq": 866,
+    "loop_seq": 10048,
+    "gfx": -1,
+    "loop_step": 24
+  },
+  {
+    "slot": 13,
+    "name": "Jig",
+    "sprite": 713,
+    "locked_sprite": -1,
+    "seq": 2106,
+    "loop_seq": 10049,
+    "gfx": -1,
+    "loop_step": 72
+  },
+  {
+    "slot": 14,
+    "name": "Spin",
+    "sprite": 714,
+    "locked_sprite": -1,
+    "seq": 2107,
+    "loop_seq": 12085,
+    "gfx": -1,
+    "loop_step": 17
+  },
+  {
+    "slot": 15,
+    "name": "Headbang",
+    "sprite": 715,
+    "locked_sprite": -1,
+    "seq": 2108,
+    "loop_seq": 10050,
+    "gfx": -1,
+    "loop_step": 40
+  },
+  {
+    "slot": 16,
+    "name": "Cry",
+    "sprite": 705,
+    "locked_sprite": -1,
+    "seq": 860,
+    "loop_seq": 194,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 17,
+    "name": "Blow Kiss",
+    "sprite": 721,
+    "locked_sprite": -1,
+    "seq": 1374,
+    "loop_seq": 3803,
+    "gfx": -1,
+    "loop_step": 24
+  },
+  {
+    "slot": 18,
+    "name": "Panic",
+    "sprite": 712,
+    "locked_sprite": -1,
+    "seq": 2105,
+    "loop_seq": 12050,
+    "gfx": -1,
+    "loop_step": 4
+  },
+  {
+    "slot": 19,
+    "name": "Raspberry",
+    "sprite": 717,
+    "locked_sprite": -1,
+    "seq": 2110,
+    "loop_seq": 12052,
+    "gfx": -1,
+    "loop_step": 8
+  },
+  {
+    "slot": 20,
+    "name": "Clap",
+    "sprite": 711,
+    "locked_sprite": -1,
+    "seq": 865,
+    "loop_seq": 3193,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 21,
+    "name": "Salute",
+    "sprite": 719,
+    "locked_sprite": -1,
+    "seq": 2112,
+    "loop_seq": 12055,
+    "gfx": -1,
+    "loop_step": 2
+  },
+  {
+    "slot": 22,
+    "name": "Goblin Bow",
+    "sprite": 726,
+    "locked_sprite": 746,
+    "seq": 2127,
+    "loop_seq": 12082,
+    "gfx": -1,
+    "loop_step": 2,
+    "requirement": "OSRS: The Lost Tribe quest"
+  },
+  {
+    "slot": 23,
+    "name": "Goblin Salute",
+    "sprite": 727,
+    "locked_sprite": 747,
+    "seq": 2128,
+    "loop_seq": 12074,
+    "gfx": -1,
+    "loop_step": 4,
+    "requirement": "OSRS: The Lost Tribe quest"
+  },
+  {
+    "slot": 24,
+    "name": "Glass Box",
+    "sprite": 722,
+    "locked_sprite": 742,
+    "seq": 1131,
+    "loop_seq": 12068,
+    "gfx": -1,
+    "loop_step": 15,
+    "requirement": "OSRS: Mime random event"
+  },
+  {
+    "slot": 25,
+    "name": "Climb Rope",
+    "sprite": 723,
+    "locked_sprite": 743,
+    "seq": 1130,
+    "loop_seq": 12067,
+    "gfx": -1,
+    "loop_step": 8,
+    "requirement": "OSRS: Mime random event"
+  },
+  {
+    "slot": 26,
+    "name": "Lean",
+    "sprite": 724,
+    "locked_sprite": 744,
+    "seq": 1129,
+    "loop_seq": 10062,
+    "gfx": -1,
+    "loop_step": 4,
+    "requirement": "OSRS: Mime random event"
+  },
+  {
+    "slot": 27,
+    "name": "Glass Wall",
+    "sprite": 725,
+    "locked_sprite": 745,
+    "seq": 1128,
+    "loop_seq": 12066,
+    "gfx": -1,
+    "loop_step": 10,
+    "requirement": "OSRS: Mime random event"
+  },
+  {
+    "slot": 28,
+    "name": "Idea",
+    "sprite": 732,
+    "locked_sprite": 752,
+    "seq": 4276,
+    "loop_seq": 12072,
+    "gfx": 712,
+    "loop_step": 4,
+    "requirement": "OSRS: Stronghold of Security"
+  },
+  {
+    "slot": 29,
+    "name": "Stamp",
+    "sprite": 730,
+    "locked_sprite": 750,
+    "seq": 4278,
+    "loop_seq": 12080,
+    "gfx": 713,
+    "loop_step": 13,
+    "requirement": "OSRS: Stronghold of Security"
+  },
+  {
+    "slot": 30,
+    "name": "Flap",
+    "sprite": 731,
+    "locked_sprite": 751,
+    "seq": 4280,
+    "loop_seq": 12073,
+    "gfx": -1,
+    "loop_step": 12,
+    "requirement": "OSRS: Stronghold of Security"
+  },
+  {
+    "slot": 31,
+    "name": "Slap Head",
+    "sprite": 729,
+    "locked_sprite": 749,
+    "seq": 4275,
+    "loop_seq": 12071,
+    "gfx": -1,
+    "loop_step": 2,
+    "requirement": "OSRS: Stronghold of Security"
+  },
+  {
+    "slot": 32,
+    "name": "Zombie Walk",
+    "sprite": 733,
+    "locked_sprite": 753,
+    "seq": 3544,
+    "loop_seq": 12070,
+    "gfx": -1,
+    "loop_step": 29,
+    "requirement": "OSRS: Gravedigger random event"
+  },
+  {
+    "slot": 33,
+    "name": "Zombie Dance",
+    "sprite": 734,
+    "locked_sprite": 754,
+    "seq": 3543,
+    "loop_seq": 12069,
+    "gfx": -1,
+    "loop_step": 43,
+    "requirement": "OSRS: Gravedigger random event"
+  },
+  {
+    "slot": 34,
+    "name": "Scared",
+    "sprite": 728,
+    "locked_sprite": 748,
+    "seq": 2836,
+    "loop_seq": 12075,
+    "gfx": -1,
+    "loop_step": 6,
+    "requirement": "OSRS: Halloween event"
+  },
+  {
+    "slot": 35,
+    "name": "Rabbit Hop",
+    "sprite": 735,
+    "locked_sprite": 755,
+    "seq": 6111,
+    "loop_seq": 12057,
+    "gfx": -1,
+    "loop_step": 31,
+    "requirement": "OSRS: Easter event"
+  },
+  {
+    "slot": 36,
+    "name": "Sit up",
+    "sprite": 1202,
+    "locked_sprite": 1206,
+    "seq": 874,
+    "loop_seq": 12061,
+    "gfx": -1,
+    "loop_step": 10,
+    "requirement": "OSRS: Drill Demon random event"
+  },
+  {
+    "slot": 37,
+    "name": "Push up",
+    "sprite": 1204,
+    "locked_sprite": 1208,
+    "seq": 872,
+    "loop_seq": 12060,
+    "gfx": -1,
+    "loop_step": 4,
+    "requirement": "OSRS: Drill Demon random event"
+  },
+  {
+    "slot": 38,
+    "name": "Star jump",
+    "sprite": 1203,
+    "locked_sprite": 1207,
+    "seq": 870,
+    "loop_seq": 12059,
+    "gfx": -1,
+    "loop_step": 11,
+    "requirement": "OSRS: Drill Demon random event"
+  },
+  {
+    "slot": 39,
+    "name": "Jog",
+    "sprite": 739,
+    "locked_sprite": 759,
+    "seq": 868,
+    "loop_seq": 12058,
+    "gfx": -1,
+    "loop_step": 32,
+    "requirement": "OSRS: Drill Demon random event"
+  },
+  {
+    "slot": 40,
+    "name": "Flex",
+    "sprite": 2426,
+    "locked_sprite": 2429,
+    "seq": 8917,
+    "loop_seq": 12064,
+    "gfx": -1,
+    "loop_step": 28,
+    "requirement": "OSRS: Below Ice Mountain quest"
+  },
+  {
+    "slot": 41,
+    "name": "Zombie Hand",
+    "sprite": 737,
+    "locked_sprite": 757,
+    "seq": 1708,
+    "loop_seq": -1,
+    "gfx": 320,
+    "requirement": "OSRS: Halloween event"
+  },
+  {
+    "slot": 42,
+    "name": "Hypermobile Drinker",
+    "sprite": 1205,
+    "locked_sprite": 1209,
+    "seq": 7131,
+    "loop_seq": 12062,
+    "gfx": -1,
+    "loop_step": 74,
+    "requirement": "OSRS: Halloween event"
+  },
+  {
+    "slot": 43,
+    "name": "Skill Cape",
+    "sprite": 736,
+    "locked_sprite": 756,
+    "seq": -1,
+    "loop_seq": -1,
+    "gfx": -1,
+    "requirement": "Requires a supported skill, quest, music, achievement or max cape equipped",
+    "dynamic": "cape",
+    "capes": [
+      {
+        "name": "Attack cape",
+        "item_ids": [
+          9747,
+          9748
+        ],
+        "seq": 4959,
+        "gfx": 823
+      },
+      {
+        "name": "Defence cape",
+        "item_ids": [
+          9753,
+          9754
+        ],
+        "seq": 4961,
+        "gfx": 824
+      },
+      {
+        "name": "Strength cape",
+        "item_ids": [
+          9750,
+          9751
+        ],
+        "seq": 4981,
+        "gfx": 828
+      },
+      {
+        "name": "Hitpoints cape",
+        "item_ids": [
+          9768,
+          9769
+        ],
+        "seq": 4971,
+        "gfx": 833
+      },
+      {
+        "name": "Ranging cape",
+        "item_ids": [
+          9756,
+          9757
+        ],
+        "seq": 4973,
+        "gfx": 832
+      },
+      {
+        "name": "Prayer cape",
+        "item_ids": [
+          9759,
+          9760
+        ],
+        "seq": 4979,
+        "gfx": 829
+      },
+      {
+        "name": "Magic cape",
+        "item_ids": [
+          9762,
+          9763
+        ],
+        "seq": 4939,
+        "gfx": 813
+      },
+      {
+        "name": "Cooking cape",
+        "item_ids": [
+          9801,
+          9802
+        ],
+        "seq": 4955,
+        "gfx": 821
+      },
+      {
+        "name": "Woodcutting cape",
+        "item_ids": [
+          9807,
+          9808
+        ],
+        "seq": 4957,
+        "gfx": 822
+      },
+      {
+        "name": "Fletching cape",
+        "item_ids": [
+          9783,
+          9784
+        ],
+        "seq": 4937,
+        "gfx": 812
+      },
+      {
+        "name": "Fishing cape",
+        "item_ids": [
+          9798,
+          9799
+        ],
+        "seq": 4951,
+        "gfx": 819
+      },
+      {
+        "name": "Firemaking cape",
+        "item_ids": [
+          9804,
+          9805
+        ],
+        "seq": 4975,
+        "gfx": 831
+      },
+      {
+        "name": "Crafting cape",
+        "item_ids": [
+          9780,
+          9781
+        ],
+        "seq": 4949,
+        "gfx": 818
+      },
+      {
+        "name": "Smithing cape",
+        "item_ids": [
+          9795,
+          9796
+        ],
+        "seq": 4943,
+        "gfx": 815
+      },
+      {
+        "name": "Mining cape",
+        "item_ids": [
+          9792,
+          9793
+        ],
+        "seq": 4941,
+        "gfx": 814
+      },
+      {
+        "name": "Herblore cape",
+        "item_ids": [
+          9774,
+          9775
+        ],
+        "seq": 4969,
+        "gfx": 835
+      },
+      {
+        "name": "Agility cape",
+        "item_ids": [
+          9771,
+          9772,
+          13340,
+          13341
+        ],
+        "seq": 4977,
+        "gfx": 830
+      },
+      {
+        "name": "Thieving cape",
+        "item_ids": [
+          9777,
+          9778
+        ],
+        "seq": 4965,
+        "gfx": 826
+      },
+      {
+        "name": "Slayer cape",
+        "item_ids": [
+          9786,
+          9787
+        ],
+        "seq": 4967,
+        "gfx": 827
+      },
+      {
+        "name": "Farming cape",
+        "item_ids": [
+          9810,
+          9811
+        ],
+        "seq": 4963,
+        "gfx": 825
+      },
+      {
+        "name": "Runecraft cape",
+        "item_ids": [
+          9765,
+          9766
+        ],
+        "seq": 4947,
+        "gfx": 817
+      },
+      {
+        "name": "Hunter cape",
+        "item_ids": [
+          9948,
+          9949
+        ],
+        "seq": 5158,
+        "gfx": 907
+      },
+      {
+        "name": "Construct. cape",
+        "item_ids": [
+          9789,
+          9790
+        ],
+        "seq": 4953,
+        "gfx": 820
+      },
+      {
+        "name": "Quest point cape",
+        "item_ids": [
+          9813,
+          13068
+        ],
+        "seq": 4945,
+        "gfx": 816
+      },
+      {
+        "name": "Music cape",
+        "item_ids": [
+          13221,
+          13222
+        ],
+        "seq": 4751,
+        "gfx": 1239
+      },
+      {
+        "name": "Max cape",
+        "item_ids": [
+          13280,
+          13342
+        ],
+        "seq": 7121,
+        "gfx": 1286
+      },
+      {
+        "name": "Achievement diary cape",
+        "item_ids": [
+          13069,
+          19476
+        ],
+        "seq": 2709,
+        "gfx": 323,
+        "npc_gfx": 105530
+      },
+      {
+        "name": "Banana cape",
+        "item_ids": [
+          25502
+        ],
+        "seq": 8855,
+        "gfx": 2
+      }
+    ]
+  },
+  {
+    "slot": 44,
+    "name": "Air Guitar",
+    "sprite": 738,
+    "locked_sprite": 758,
+    "seq": 4751,
+    "loop_seq": -1,
+    "gfx": 1239,
+    "requirement": "OSRS: Music cape and all non-holiday music tracks"
+  },
+  {
+    "slot": 45,
+    "name": "Uri transform",
+    "sprite": 1350,
+    "locked_sprite": 1354,
+    "seq": 7278,
+    "loop_seq": -1,
+    "gfx": 1306,
+    "requirement": "Requires Uri transformation and timed effects",
+    "dynamic": "uri",
+    "npc": 7313,
+    "npc_gfx": 107313,
+    "smoke": 86
+  },
+  {
+    "slot": 46,
+    "name": "Smooth dance",
+    "sprite": 1351,
+    "locked_sprite": 1355,
+    "seq": 7533,
+    "loop_seq": -1,
+    "gfx": -1,
+    "requirement": "OSRS: Birthday event"
+  },
+  {
+    "slot": 47,
+    "name": "Crazy dance",
+    "sprite": 1352,
+    "locked_sprite": 1356,
+    "seq": 7536,
+    "loop_seq": 12083,
+    "gfx": -1,
+    "loop_step": 32,
+    "alternates": [
+      7537
+    ],
+    "requirement": "OSRS: Birthday event"
+  },
+  {
+    "slot": 48,
+    "name": "Premier Shield",
+    "sprite": 1353,
+    "locked_sprite": 1357,
+    "seq": 7751,
+    "loop_seq": -1,
+    "gfx": 1412,
+    "gfx_alternates": [
+      1413,
+      1414
+    ]
+  },
+  {
+    "slot": 49,
+    "name": "Explore",
+    "sprite": 2423,
+    "locked_sprite": 2427,
+    "seq": 8541,
+    "loop_seq": 12063,
+    "gfx": -1,
+    "loop_step": 84,
+    "requirement": "OSRS: 600 beginner clues"
+  },
+  {
+    "slot": 50,
+    "name": "Relic unlock",
+    "sprite": 2424,
+    "locked_sprite": 2428,
+    "seq": 8524,
+    "loop_seq": -1,
+    "gfx": 1749,
+    "requirement": "Requires a relic-hunter outfit unlock and its original effect",
+    "dynamic": "relic",
+    "gfx_height": 92,
+    "gfx_alternates": [
+      1835
+    ]
+  },
+  {
+    "slot": 51,
+    "name": "Party",
+    "sprite": 3606,
+    "locked_sprite": 2430,
+    "seq": 10031,
+    "loop_seq": 12065,
+    "gfx": 2365,
+    "loop_step": 45,
+    "requirement": "OSRS: Birthday event"
+  },
+  {
+    "slot": 52,
+    "name": "Trick",
+    "sprite": 3607,
+    "locked_sprite": 5249,
+    "seq": 10503,
+    "loop_seq": -1,
+    "gfx": 2570,
+    "requirement": "OSRS: Halloween event"
+  },
+  {
+    "slot": 53,
+    "name": "Fortis Salute",
+    "sprite": 5246,
+    "locked_sprite": 5251,
+    "seq": 10796,
+    "loop_seq": 10797,
+    "gfx": -1,
+    "loop_step": 1,
+    "requirement": "OSRS: Grand Champion in Fortis Colosseum"
+  },
+  {
+    "slot": 54,
+    "name": "Sit down",
+    "sprite": 5248,
+    "locked_sprite": -1,
+    "seq": 10053,
+    "loop_seq": 10061,
+    "gfx": -1,
+    "loop_step": 8
+  },
+  {
+    "slot": 55,
+    "name": "Crab dance",
+    "sprite": 5245,
+    "locked_sprite": 6340,
+    "seq": 10051,
+    "loop_seq": 10052,
+    "gfx": -1,
+    "loop_step": 31,
+    "requirement": "OSRS: Chart the Wintumber Isle monument"
+  }
+]

@@ -1,0 +1,10772 @@
+{
+"a13": {
+"s": "ghosthuman_walk_forward"
+},
+"a14": {
+"s": "ibansboltcasting"
+},
+"a15": {
+"s": "ghosthuman_ready"
+},
+"a22": {
+"s": "anma_chopping_failed_trailblazer_axe_no_infernal"
+},
+"a23": {
+"s": "human_canoeing_carve_trailblazer_axe_no_infernal"
+},
+"a24": {
+"s": "human_woodcutting_trailblazer_axe_no_infernal"
+},
+"a85": {
+"s": "human_woodcrafting_axe_trailblazer_no_infernal"
+},
+"a87": {
+"s": "brut_human_canoeing_carve_trailblazer_axe_no_infernal"
+},
+"a88": {
+"s": "human_harpoon_trailblazer_no_infernal"
+},
+"a179": {
+"s": "human_pray_loop"
+},
+"a189": {
+"s": "emote_yes_loop"
+},
+"a190": {
+"s": "emote_no_loop"
+},
+"a191": {
+"s": "emote_think_loop"
+},
+"a192": {
+"s": "emote_bow_loop"
+},
+"a193": {
+"s": "emote_angry_loop"
+},
+"a194": {
+"s": "emote_cry_loop"
+},
+"a195": {
+"s": "emote_laugh_loop"
+},
+"a196": {
+"s": "emote_cheer_loop"
+},
+"a197": {
+"s": "emote_wave_loop"
+},
+"a244": {
+"s": "wild_cave_chainmace_ready"
+},
+"a245": {
+"s": "wild_cave_chainmace_crush"
+},
+"a246": {
+"s": "wild_cave_chainmace_stab"
+},
+"a247": {
+"s": "wild_cave_chainmace_walk"
+},
+"a248": {
+"s": "wild_cave_chainmace_run"
+},
+"a334": {
+"s": "rockknocker_pretty"
+},
+"a335": {
+"s": "human_mining_dragon_pickaxe_pretty_wall"
+},
+"a346": {
+"s": "sitting_throne"
+},
+"a347": {
+"s": "sitting_throne_attack"
+},
+"a363": {
+"s": "human_herbing_vial"
+},
+"a364": {
+"s": "human_herbing_grind"
+},
+"a365": {
+"s": "human_explodingvial"
+},
+"a368": {
+"s": "human_blown_middle_priority"
+},
+"a376": {
+"s": "human_ddagger_lunge"
+},
+"a377": {
+"s": "human_ddagger_hack"
+},
+"a378": {
+"s": "human_ddagger_block"
+},
+"a379": {
+"s": "human_ddagger_def"
+},
+"a380": {
+"s": "human_dspear_slash"
+},
+"a381": {
+"s": "human_dspear_stab"
+},
+"a382": {
+"s": "human_dspear_lunge"
+},
+"a383": {
+"s": "human_dspear_block"
+},
+"a384": {
+"s": "human_dspear_def"
+},
+"a385": {
+"s": "human_throw"
+},
+"a386": {
+"s": "human_sword_stab"
+},
+"a387": {
+"s": "human_sword_block"
+},
+"a388": {
+"s": "human_sword_def"
+},
+"a389": {
+"s": "human_sword_transdef"
+},
+"a390": {
+"s": "human_sword_slash"
+},
+"a391": {
+"s": "human_sword_transslash"
+},
+"a392": {
+"s": "human_sword_lunge"
+},
+"a393": {
+"s": "human_axe_chop"
+},
+"a394": {
+"s": "human_trans_axe_chop"
+},
+"a395": {
+"s": "human_axe_hack"
+},
+"a396": {
+"s": "human_axe_smash"
+},
+"a397": {
+"s": "human_axe_block"
+},
+"a398": {
+"s": "human_axe_def"
+},
+"a399": {
+"s": "human_trans_axe_def"
+},
+"a400": {
+"s": "human_blunt_spike"
+},
+"a401": {
+"s": "human_blunt_pound"
+},
+"a402": {
+"s": "human_blunt_pummel"
+},
+"a403": {
+"s": "human_blunt_block"
+},
+"a404": {
+"s": "human_blunt_def"
+},
+"a405": {
+"s": "human_dhsword_stab"
+},
+"a406": {
+"s": "human_dhsword_chop"
+},
+"a407": {
+"s": "human_dhsword_slash"
+},
+"a408": {
+"s": "human_dhsword_lunge"
+},
+"a409": {
+"s": "human_dhsword_spin"
+},
+"a410": {
+"s": "human_dhsword_block"
+},
+"a411": {
+"s": "human_dhsword_def"
+},
+"a412": {
+"s": "human_staff_spike"
+},
+"a413": {
+"s": "human_staff_pound"
+},
+"a414": {
+"s": "human_staff_pummel"
+},
+"a415": {
+"s": "human_staff_block"
+},
+"a416": {
+"s": "human_staff_def"
+},
+"a417": {
+"s": "human_stafforb_spike"
+},
+"a418": {
+"s": "human_stafforb_pound"
+},
+"a419": {
+"s": "human_stafforb_pummel"
+},
+"a420": {
+"s": "human_stafforb_block"
+},
+"a421": {
+"s": "human_stafforb_def"
+},
+"a422": {
+"s": "human_unarmedpunch"
+},
+"a423": {
+"s": "human_unarmedkick"
+},
+"a424": {
+"s": "human_unarmedblock"
+},
+"a425": {
+"s": "human_unarmed_def"
+},
+"a426": {
+"s": "human_bow"
+},
+"a427": {
+"s": "human_crossbow"
+},
+"a428": {
+"s": "human_spear_spike"
+},
+"a429": {
+"s": "human_spear_lunge"
+},
+"a430": {
+"s": "human_spear_block"
+},
+"a431": {
+"s": "human_spear_def"
+},
+"a432": {
+"s": "human_spear_throw"
+},
+"a433": {
+"s": "human_farmersfork_stab"
+},
+"a434": {
+"s": "human_farmersfork_def"
+},
+"a435": {
+"s": "human_scythe_block"
+},
+"a436": {
+"s": "human_scythe_def"
+},
+"a437": {
+"s": "human_scythe_slash"
+},
+"a438": {
+"s": "human_scythe_lunge"
+},
+"a439": {
+"s": "human_scythe_spin"
+},
+"a440": {
+"s": "human_scythe_sweep"
+},
+"a528": {
+"s": "human_whirlpool"
+},
+"a529": {
+"s": "human_rockfall"
+},
+"a530": {
+"s": "human_swingingbouldertrap2"
+},
+"a531": {
+"s": "human_swingingbouldertrap"
+},
+"a532": {
+"s": "human_speartrap"
+},
+"a533": {
+"s": "human_springtrap"
+},
+"a534": {
+"s": "human_getup"
+},
+"a535": {
+"s": "human_closechest"
+},
+"a536": {
+"s": "human_openchest"
+},
+"a537": {
+"s": "human_lockedchest"
+},
+"a538": {
+"s": "human_opencupboard"
+},
+"a539": {
+"s": "human_closecupboard"
+},
+"a540": {
+"s": "human_lockedcupboard"
+},
+"a541": {
+"s": "human_closehighcupboard"
+},
+"a542": {
+"s": "human_openhighcupboard"
+},
+"a543": {
+"s": "human_lockedhighcupboard"
+},
+"a544": {
+"s": "human_closebigcupboard"
+},
+"a545": {
+"s": "human_openbigcupboard"
+},
+"a546": {
+"s": "human_lockedbigcupboard"
+},
+"a547": {
+"s": "human_opendoor"
+},
+"a548": {
+"s": "human_opendesertdoor"
+},
+"a549": {
+"s": "human_gothroughdesertdoor"
+},
+"a550": {
+"s": "human_opendoorl"
+},
+"a551": {
+"s": "human_opendoorr"
+},
+"a552": {
+"s": "human_closedoorl"
+},
+"a553": {
+"s": "human_closedoorr"
+},
+"a566": {
+"s": "shortchatneu1"
+},
+"a579": {
+"s": "chatidleneu1"
+},
+"a618": {
+"s": "human_harpoon"
+},
+"a619": {
+"s": "human_lobster"
+},
+"a620": {
+"s": "human_largenet"
+},
+"a621": {
+"s": "human_smallnet"
+},
+"a622": {
+"s": "human_fishing_casting"
+},
+"a623": {
+"s": "human_fish_onspot"
+},
+"a624": {
+"s": "human_mining_rune_pickaxe"
+},
+"a625": {
+"s": "human_mining_bronze_pickaxe"
+},
+"a626": {
+"s": "human_mining_iron_pickaxe"
+},
+"a627": {
+"s": "human_mining_steel_pickaxe"
+},
+"a628": {
+"s": "human_mining_adamant_pickaxe"
+},
+"a629": {
+"s": "human_mining_mithril_pickaxe"
+},
+"a637": {
+"s": "ii_human_walk_thru_wheat_fast_affinity"
+},
+"a642": {
+"s": "human_mining_dragon_pickaxe_pretty"
+},
+"a643": {
+"s": "human_mining_dragon_pickaxe_pretty_noreachforward"
+},
+"a644": {
+"s": "sang_mining_wall_dragon_pickaxe_pretty"
+},
+"a645": {
+"s": "human_pray"
+},
+"a707": {
+"s": "human_castzap"
+},
+"a708": {
+"s": "human_castibanblast"
+},
+"a709": {
+"s": "human_castheal"
+},
+"a710": {
+"s": "human_castentangle"
+},
+"a711": {
+"s": "human_caststrike"
+},
+"a712": {
+"s": "human_castlowlvlalchemy"
+},
+"a713": {
+"s": "human_casthighlvlalchemy"
+},
+"a714": {
+"s": "human_castteleport"
+},
+"a715": {
+"s": "human_castteleport_reverse"
+},
+"a716": {
+"s": "human_castconfuse"
+},
+"a717": {
+"s": "human_castweaken"
+},
+"a718": {
+"s": "human_castcurse"
+},
+"a719": {
+"s": "human_enchantamuletlvl1"
+},
+"a720": {
+"s": "human_enchantamuletlvl2"
+},
+"a721": {
+"s": "human_enchantamuletlvl3"
+},
+"a722": {
+"s": "human_castbonestobananas"
+},
+"a723": {
+"s": "human_casttelegrab"
+},
+"a724": {
+"s": "human_castcrumbleundead"
+},
+"a725": {
+"s": "human_castsuperheatitem"
+},
+"a726": {
+"s": "human_castchargeorb"
+},
+"a727": {
+"s": "human_castwave"
+},
+"a728": {
+"s": "human_castenfeeble"
+},
+"a729": {
+"s": "human_caststun"
+},
+"a733": {
+"s": "human_createfire"
+},
+"a734": {
+"s": "human_blown_start"
+},
+"a735": {
+"s": "human_blown_middle"
+},
+"a736": {
+"s": "human_blown_end_getup"
+},
+"a737": {
+"s": "human_climbing"
+},
+"a738": {
+"s": "human_climbing_ready"
+},
+"a739": {
+"s": "human_climbing_fall"
+},
+"a740": {
+"s": "human_climbing_down"
+},
+"a741": {
+"s": "human_spot_jump"
+},
+"a742": {
+"s": "human_monkeybars_on"
+},
+"a743": {
+"s": "human_monkeybars_off"
+},
+"a744": {
+"s": "human_monkeybars_walk"
+},
+"a745": {
+"s": "human_monkeybars_ready"
+},
+"a746": {
+"s": "human_pipesqueeze"
+},
+"a747": {
+"s": "human_pipesqueeze_ready"
+},
+"a748": {
+"s": "human_pipeunsqueeze"
+},
+"a749": {
+"s": "human_doublepipesqueeze"
+},
+"a750": {
+"s": "human_ropeswing"
+},
+"a751": {
+"s": "human_ropeswing_long"
+},
+"a752": {
+"s": "human_into_sidestep"
+},
+"a753": {
+"s": "human_into_sidestepl"
+},
+"a754": {
+"s": "human_walk_sidestep"
+},
+"a755": {
+"s": "human_ready_sidestep"
+},
+"a756": {
+"s": "human_walk_sidestepl"
+},
+"a757": {
+"s": "human_ready_sidestepl"
+},
+"a758": {
+"s": "human_outof_sidestep"
+},
+"a759": {
+"s": "human_outof_sidestepl"
+},
+"a760": {
+"s": "human_sidestep_fall"
+},
+"a761": {
+"s": "human_sidestep_falll"
+},
+"a762": {
+"s": "human_walk_logbalance"
+},
+"a763": {
+"s": "human_walk_logbalance_ready"
+},
+"a764": {
+"s": "human_walk_logbalance_stumble"
+},
+"a765": {
+"s": "human_drowning"
+},
+"a766": {
+"s": "human_falling"
+},
+"a767": {
+"s": "human_falling_end"
+},
+"a768": {
+"s": "human_falling_4"
+},
+"a769": {
+"s": "human_steppingstonejump"
+},
+"a770": {
+"s": "human_wobbleandfall_l"
+},
+"a771": {
+"s": "human_wobbleandfall_r"
+},
+"a772": {
+"s": "human_swim"
+},
+"a773": {
+"s": "human_swim_ready"
+},
+"a774": {
+"s": "human_throwrope"
+},
+"a775": {
+"s": "human_throwrope_up"
+},
+"a776": {
+"s": "human_wading"
+},
+"a777": {
+"s": "human_wading_ready"
+},
+"a778": {
+"s": "human_gnome_tackle"
+},
+"a779": {
+"s": "human_tackled"
+},
+"a780": {
+"s": "human_gnome_tackle_fail"
+},
+"a781": {
+"s": "human_gnome_tackle_ready"
+},
+"a782": {
+"s": "human_catch"
+},
+"a783": {
+"s": "human_throw_gnomeball"
+},
+"a784": {
+"s": "partyroom_dance"
+},
+"a785": {
+"s": "human_blown_end_getup_priority"
+},
+"a791": {
+"s": "human_runecraft"
+},
+"a792": {
+"s": "human_geni_walkandready"
+},
+"a793": {
+"s": "human_cast2_teleport"
+},
+"a794": {
+"s": "human_stamp"
+},
+"a795": {
+"s": "human_stumble_and_hang"
+},
+"a796": {
+"s": "human_stumble_and_hang_ready"
+},
+"a797": {
+"s": "human_stumble_and_hang_climbup"
+},
+"a798": {
+"s": "human_boxlever"
+},
+"a799": {
+"s": "cattleprod"
+},
+"a800": {
+"s": "caged"
+},
+"a801": {
+"s": "hazeel_coffin"
+},
+"a802": {
+"s": "human_fishsize"
+},
+"a803": {
+"s": "human_smokepuff_tele_appear"
+},
+"a804": {
+"s": "human_smokepuff_tele_disappear"
+},
+"a805": {
+"s": "human_mindtrick"
+},
+"a806": {
+"s": "human_stake"
+},
+"a807": {
+"s": "human_longjump"
+},
+"a808": {
+"s": "human_ready"
+},
+"a809": {
+"s": "human_ds_ready"
+},
+"a810": {
+"s": "human_push"
+},
+"a811": {
+"s": "human_casting"
+},
+"a812": {
+"s": "human_trans_casting"
+},
+"a813": {
+"s": "human_staffready"
+},
+"a814": {
+"s": "human_getinbed"
+},
+"a815": {
+"s": "human_getoutbed"
+},
+"a816": {
+"s": "human_getinbed_left"
+},
+"a817": {
+"s": "human_getoutbed_left"
+},
+"a818": {
+"s": "human_dancing"
+},
+"a819": {
+"s": "human_walk_f"
+},
+"a820": {
+"s": "human_walk_b"
+},
+"a821": {
+"s": "human_walk_l"
+},
+"a822": {
+"s": "human_walk_r"
+},
+"a823": {
+"s": "human_turnonspot"
+},
+"a824": {
+"s": "human_running"
+},
+"a825": {
+"s": "human_ready_dh"
+},
+"a826": {
+"s": "human_walk_f_dh"
+},
+"a827": {
+"s": "human_pickupfloor"
+},
+"a828": {
+"s": "human_reachforladder"
+},
+"a829": {
+"s": "human_eat"
+},
+"a830": {
+"s": "human_dig"
+},
+"a831": {
+"s": "human_dig_long"
+},
+"a832": {
+"s": "human_pickuptable"
+},
+"a833": {
+"s": "human_reachforladdertop"
+},
+"a834": {
+"s": "human_leverdown"
+},
+"a835": {
+"s": "human_leverup"
+},
+"a836": {
+"s": "human_death"
+},
+"a837": {
+"s": "human_death_backwards"
+},
+"a838": {
+"s": "human_unconscious"
+},
+"a839": {
+"s": "human_walk_style"
+},
+"a840": {
+"s": "human_walk_crumbledwall"
+},
+"a841": {
+"s": "human_transwalk_f"
+},
+"a842": {
+"s": "human_transready"
+},
+"a843": {
+"s": "human_transdeath"
+},
+"a844": {
+"s": "human_crawling"
+},
+"a845": {
+"s": "human_crawling_ready"
+},
+"a846": {
+"s": "human_stumble_back"
+},
+"a847": {
+"s": "human_ready_scythe"
+},
+"a848": {
+"s": "human_stunned"
+},
+"a849": {
+"s": "human_ledge_on_left"
+},
+"a850": {
+"s": "human_ledge_off_left"
+},
+"a851": {
+"s": "human_ledge_on_right"
+},
+"a852": {
+"s": "human_ledge_off_right"
+},
+"a853": {
+"s": "human_ledge_walk_left"
+},
+"a854": {
+"s": "human_ledge_walk_right"
+},
+"a855": {
+"s": "emote_yes"
+},
+"a856": {
+"s": "emote_no"
+},
+"a857": {
+"s": "emote_think"
+},
+"a858": {
+"s": "emote_bow"
+},
+"a859": {
+"s": "emote_angry"
+},
+"a860": {
+"s": "emote_cry"
+},
+"a861": {
+"s": "emote_laugh"
+},
+"a862": {
+"s": "emote_cheer"
+},
+"a863": {
+"s": "emote_wave"
+},
+"a864": {
+"s": "emote_beckon"
+},
+"a865": {
+"s": "emote_clap"
+},
+"a866": {
+"s": "emote_dance"
+},
+"a867": {
+"s": "human_woodcutting_rune_axe"
+},
+"a868": {
+"s": "emote_run_on_spot"
+},
+"a869": {
+"s": "human_woodcutting_adamant_axe"
+},
+"a870": {
+"s": "emote_starjump_5"
+},
+"a871": {
+"s": "human_woodcutting_mithril_axe"
+},
+"a872": {
+"s": "emote_pushups_5"
+},
+"a873": {
+"s": "human_woodcutting_black_axe"
+},
+"a874": {
+"s": "emote_situps_5"
+},
+"a875": {
+"s": "human_woodcutting_steel_axe"
+},
+"a877": {
+"s": "human_woodcutting_iron_axe"
+},
+"a878": {
+"s": "ahoy_ecto_teleport"
+},
+"a879": {
+"s": "human_woodcutting_bronze_axe"
+},
+"a881": {
+"s": "human_pickpocket"
+},
+"a882": {
+"s": "human_walk_fence_north"
+},
+"a883": {
+"s": "human_potterywheel"
+},
+"a884": {
+"s": "human_glassblowing"
+},
+"a885": {
+"s": "human_dragonstonecutting"
+},
+"a886": {
+"s": "human_diamondcutting"
+},
+"a887": {
+"s": "human_rubycutting"
+},
+"a888": {
+"s": "human_sapphirecutting"
+},
+"a889": {
+"s": "human_emeraldcutting"
+},
+"a890": {
+"s": "human_opalcutting"
+},
+"a891": {
+"s": "human_jadecutting"
+},
+"a892": {
+"s": "human_redtopazcutting"
+},
+"a893": {
+"s": "human_shearing"
+},
+"a894": {
+"s": "human_spinningwheel"
+},
+"a895": {
+"s": "human_fillbucket_sandpit"
+},
+"a896": {
+"s": "human_cooking"
+},
+"a897": {
+"s": "human_firecooking"
+},
+"a898": {
+"s": "human_smithing"
+},
+"a899": {
+"s": "human_furnace"
+},
+"a904": {
+"s": "human_upass_hang_ready"
+},
+"a905": {
+"s": "human_upass_stumble_into_hang"
+},
+"a906": {
+"s": "human_upass_climb_out_of_hang"
+},
+"a908": {
+"s": "human_bullroarer"
+},
+"a909": {
+"s": "human_mapping"
+},
+"a910": {
+"s": "human_machette_chop"
+},
+"a911": {
+"s": "human_knife_chop"
+},
+"a915": {
+"s": "human_lean"
+},
+"a916": {
+"s": "human_lean_ready"
+},
+"a918": {
+"s": "human_playhorsey_brown"
+},
+"a919": {
+"s": "human_playhorsey_white"
+},
+"a920": {
+"s": "human_playhorsey_black"
+},
+"a921": {
+"s": "human_playhorsey_grey"
+},
+"a923": {
+"s": "impale"
+},
+"a929": {
+"s": "human_stake2"
+},
+"a931": {
+"s": "human_cast_enchantring"
+},
+"a1026": {
+"s": "human_chompybird_ogrebellows"
+},
+"a1056": {
+"s": "rampage"
+},
+"a1057": {
+"s": "sanctuary"
+},
+"a1058": {
+"s": "cleave"
+},
+"a1060": {
+"s": "shatter"
+},
+"a1062": {
+"s": "puncture"
+},
+"a1064": {
+"s": "shove"
+},
+"a1067": {
+"s": "d_claws_punch"
+},
+"a1068": {
+"s": "chainhit"
+},
+"a1074": {
+"s": "snapshot"
+},
+"a1077": {
+"s": "throw_bucketofwater"
+},
+"a1078": {
+"s": "human_transform"
+},
+"a1084": {
+"s": "surok_surok_spell_casting"
+},
+"a1100": {
+"s": "druidicspirit_human_bloom"
+},
+"a1105": {
+"s": "human_ropeswing_long_miss"
+},
+"a1106": {
+"s": "human_lowwall_fail"
+},
+"a1110": {
+"s": "agilityarena_dartduck"
+},
+"a1113": {
+"s": "agilityarena_player_spiked"
+},
+"a1114": {
+"s": "agilityarena_player_spikedback"
+},
+"a1115": {
+"s": "agilityarena_dive_player"
+},
+"a1116": {
+"s": "agilityarena_land_player"
+},
+"a1117": {
+"s": "agilityarena_handholds_first"
+},
+"a1118": {
+"s": "agilityarena_handholds_middle"
+},
+"a1119": {
+"s": "agilityarena_handholds_middlefall"
+},
+"a1120": {
+"s": "agilityarena_handholds_last"
+},
+"a1121": {
+"s": "agilityarena_handholds_firstreverse"
+},
+"a1122": {
+"s": "agilityarena_handholds_middlereverse"
+},
+"a1123": {
+"s": "agilityarena_handholds_middlefallreverse"
+},
+"a1124": {
+"s": "agilityarena_handholds_lastreverse"
+},
+"a1125": {
+"s": "agilityarena_roofcollapse_hitandstumble"
+},
+"a1128": {
+"s": "emote_glass_wall"
+},
+"a1129": {
+"s": "emote_mime_lean"
+},
+"a1130": {
+"s": "emote_climbing_rope"
+},
+"a1131": {
+"s": "emote_glass_box"
+},
+"a1132": {
+"s": "saradomin_sword_special_player"
+},
+"a1133": {
+"s": "blessed_saradomin_sword_special_player"
+},
+"a1137": {
+"s": "human_sitting_chair"
+},
+"a1144": {
+"s": "sitting_ready"
+},
+"a1145": {
+"s": "sitting_eating"
+},
+"a1146": {
+"s": "walk_walkingstick"
+},
+"a1147": {
+"s": "wounded_sitting"
+},
+"a1148": {
+"s": "death_human_climbing_down"
+},
+"a1156": {
+"s": "human_shield_defence"
+},
+"a1157": {
+"s": "human_troll_flyback"
+},
+"a1161": {
+"s": "human_castentangle_staff"
+},
+"a1162": {
+"s": "human_caststrike_staff"
+},
+"a1163": {
+"s": "human_castconfuse_staff"
+},
+"a1164": {
+"s": "human_castweaken_staff"
+},
+"a1165": {
+"s": "human_castcurse_staff"
+},
+"a1166": {
+"s": "human_castcrumbleundead_staff"
+},
+"a1167": {
+"s": "human_castwave_staff"
+},
+"a1168": {
+"s": "human_castenfeeble_staff"
+},
+"a1169": {
+"s": "human_caststun_staff"
+},
+"a1179": {
+"s": "kalphite_queen_block"
+},
+"a1180": {
+"s": "kalphite_queen_still"
+},
+"a1181": {
+"s": "kalphite_queen_rising"
+},
+"a1191": {
+"s": "human_eat_banana"
+},
+"a1192": {
+"s": "banana_slicing"
+},
+"a1193": {
+"s": "human_octopus_pot"
+},
+"a1194": {
+"s": "human_drink_rum"
+},
+"a1195": {
+"s": "rum_stuffing"
+},
+"a1196": {
+"s": "human_wretch"
+},
+"a1203": {
+"s": "dragon_halberd_special_attack"
+},
+"a1205": {
+"s": "human_halberdwalk_f"
+},
+"a1206": {
+"s": "human_halberdwalk_b"
+},
+"a1207": {
+"s": "human_halberdwalk_l"
+},
+"a1208": {
+"s": "human_halberdwalk_r"
+},
+"a1209": {
+"s": "human_halberdturnonspot"
+},
+"a1210": {
+"s": "human_halberdrunning"
+},
+"a1236": {
+"s": "regicide_stepover"
+},
+"a1237": {
+"s": "regicide_tightfit"
+},
+"a1238": {
+"s": "regicide_useloom"
+},
+"a1239": {
+"s": "regicide_catapultwind"
+},
+"a1240": {
+"s": "regicide_catapault_trigger"
+},
+"a1241": {
+"s": "regicide_player_vanish"
+},
+"a1248": {
+"s": "human_fletching"
+},
+"a1249": {
+"s": "human_leather_crafting"
+},
+"a1252": {
+"s": "human_lowwall"
+},
+"a1254": {
+"s": "anma_chopping_failed_mithril_axe"
+},
+"a1255": {
+"s": "anma_chopping_failed_adamant_axe"
+},
+"a1256": {
+"s": "anma_chopping_failed_rune_axe"
+},
+"a1258": {
+"s": "eadgar_knockout"
+},
+"a1263": {
+"s": "vamp_bite"
+},
+"a1264": {
+"s": "vamp_claw"
+},
+"a1265": {
+"s": "vamp_land"
+},
+"a1266": {
+"s": "vamp_lifedrain"
+},
+"a1267": {
+"s": "vamp_weaken"
+},
+"a1268": {
+"s": "vamp_mistappear"
+},
+"a1275": {
+"s": "ghoul_ready"
+},
+"a1280": {
+"s": "human_snailshellcutting"
+},
+"a1306": {
+"s": "human_zombie_walk"
+},
+"a1307": {
+"s": "human_shade_defence"
+},
+"a1309": {
+"s": "human_limestonecutting"
+},
+"a1317": {
+"s": "potteryoven_quick"
+},
+"a1318": {
+"s": "viking_lyre_ready"
+},
+"a1319": {
+"s": "viking_lyre_putaway"
+},
+"a1320": {
+"s": "viking_lyre_play_once"
+},
+"a1321": {
+"s": "viking_lyre_playing_loop"
+},
+"a1322": {
+"s": "viking_drinking_ready"
+},
+"a1323": {
+"s": "human_walk_tankard_f"
+},
+"a1324": {
+"s": "human_walk_tankard_b"
+},
+"a1325": {
+"s": "human_walk_tankard_l"
+},
+"a1326": {
+"s": "human_walk_tankard_r"
+},
+"a1327": {
+"s": "viking_tankard_drink"
+},
+"a1328": {
+"s": "viking_keg_drink_start"
+},
+"a1329": {
+"s": "viking_keg_drink_finish"
+},
+"a1330": {
+"s": "viking_keg_drink_full"
+},
+"a1331": {
+"s": "viking_drop_to_knee"
+},
+"a1332": {
+"s": "viking_drop_to_knee_and_backtoready"
+},
+"a1333": {
+"s": "viking_pet_rock_stroke"
+},
+"a1335": {
+"s": "horror_preach_saradomin"
+},
+"a1336": {
+"s": "horror_preach_zamorak"
+},
+"a1337": {
+"s": "horror_preach_guthix"
+},
+"a1350": {
+"s": "human_readbook"
+},
+"a1351": {
+"s": "human_sittingdown_ready"
+},
+"a1352": {
+"s": "human_sittingdown_scratch"
+},
+"a1353": {
+"s": "human_sittingdown_think"
+},
+"a1354": {
+"s": "human_sittingdown_move"
+},
+"a1363": {
+"s": "misc_fish_onspot"
+},
+"a1364": {
+"s": "poh_smash_magic_tablet_spell"
+},
+"a1365": {
+"s": "misc_human_woodcutting_steel_axe"
+},
+"a1366": {
+"s": "misc_npc_herb_weeding_iron_sickle"
+},
+"a1367": {
+"s": "misc_sitting_fishing"
+},
+"a1368": {
+"s": "misc_blow_kiss"
+},
+"a1369": {
+"s": "misc_herb_weeding_iron_sickle"
+},
+"a1370": {
+"s": "misc_herb_weeding_silver_sickle"
+},
+"a1371": {
+"s": "misc_herb_weeding_silver_sickle_blessed"
+},
+"a1374": {
+"s": "emote_blow_kiss"
+},
+"a1376": {
+"s": "searchcape_pestle"
+},
+"a1377": {
+"s": "searchcape_grapple"
+},
+"a1378": {
+"s": "dragon_warhammer_sa_player"
+},
+"a1379": {
+"s": "human_mm_flyback"
+},
+"a1407": {
+"s": "m_human_catlike_land"
+},
+"a1408": {
+"s": "m_human_land"
+},
+"a1409": {
+"s": "m_human_land_getup"
+},
+"a1421": {
+"s": "human_bannerready"
+},
+"a1422": {
+"s": "human_bannerwalk_f"
+},
+"a1423": {
+"s": "human_bannerwalk_b"
+},
+"a1424": {
+"s": "human_bannerwalk_l"
+},
+"a1425": {
+"s": "human_bannerwalk_r"
+},
+"a1426": {
+"s": "human_bannerturnonspot"
+},
+"a1427": {
+"s": "human_bannerrunning"
+},
+"a1428": {
+"s": "human_banner_spike"
+},
+"a1429": {
+"s": "human_banner_block"
+},
+"a1440": {
+"s": "human_crawling_long"
+},
+"a1441": {
+"s": "human_stumble_back_continuous"
+},
+"a1457": {
+"s": "yoyo_updown"
+},
+"a1458": {
+"s": "yoyo_roundworld"
+},
+"a1459": {
+"s": "yoyo_walkdog"
+},
+"a1460": {
+"s": "yoyo_advanced"
+},
+"a1461": {
+"s": "trollromance_toboggan_ready"
+},
+"a1462": {
+"s": "trollromance_toboggan_moving"
+},
+"a1463": {
+"s": "trollromance_toboggan_flying"
+},
+"a1464": {
+"s": "trollromance_toboggan_crashing"
+},
+"a1465": {
+"s": "trollromance_toboggan_getup"
+},
+"a1466": {
+"s": "trollromance_toboggan_defend"
+},
+"a1467": {
+"s": "trollromance_toboggan_stunt"
+},
+"a1468": {
+"s": "trollromance_toboggan_walking"
+},
+"a1469": {
+"s": "trollromance_toboggan_eat"
+},
+"a1470": {
+"s": "trollromance_toboggan_waxing"
+},
+"a1481": {
+"s": "trollromance_emote_angry"
+},
+"a1482": {
+"s": "trollromance_emote_cheer"
+},
+"a1483": {
+"s": "trollromance_emote_wave"
+},
+"a1484": {
+"s": "trollromance_emote_beckon"
+},
+"a1485": {
+"s": "trollromance_emote_clap"
+},
+"a1486": {
+"s": "human_pickuptrollweiss_down"
+},
+"a1487": {
+"s": "human_pickuptrollweiss_up"
+},
+"a1499": {
+"s": "wings_unfold"
+},
+"a1500": {
+"s": "wings_launch"
+},
+"a1501": {
+"s": "wings_ready"
+},
+"a1502": {
+"s": "wings_summon"
+},
+"a1539": {
+"s": "demon_spawn_fly"
+},
+"a1540": {
+"s": "demon_spawn_attack"
+},
+"a1541": {
+"s": "demon_spawn_death"
+},
+"a1542": {
+"s": "demon_spawn_parry"
+},
+"a1572": {
+"s": "ears_bleed"
+},
+"a1574": {
+"s": "slayer_salt_sprinkle"
+},
+"a1576": {
+"s": "slayer_magicdart_cast"
+},
+"a1601": {
+"s": "zipline_bite"
+},
+"a1602": {
+"s": "zipline_slide"
+},
+"a1603": {
+"s": "human_jump_hurdle"
+},
+"a1604": {
+"s": "human_jump_stones"
+},
+"a1605": {
+"s": "goal_lazio"
+},
+"a1606": {
+"s": "kick_skull_ball"
+},
+"a1633": {
+"s": "fenk_human_poke"
+},
+"a1634": {
+"s": "fenk_human_poke_short"
+},
+"a1648": {
+"s": "ahoy_bone_grind"
+},
+"a1649": {
+"s": "ahoy_bone_dump"
+},
+"a1650": {
+"s": "ahoy_fillbucket_bonedust"
+},
+"a1651": {
+"s": "ahoy_prayer"
+},
+"a1652": {
+"s": "abyssal_bludgeon_ready"
+},
+"a1654": {
+"s": "ahoy_lean_right"
+},
+"a1655": {
+"s": "ahoy_lean_left"
+},
+"a1656": {
+"s": "ahoy_lean_centre"
+},
+"a1658": {
+"s": "slayer_abyssal_whip_attack"
+},
+"a1659": {
+"s": "slayer_abyssal_whip_defend"
+},
+"a1660": {
+"s": "slayer_abyssal_whip_walk"
+},
+"a1661": {
+"s": "slayer_abyssal_whip_run"
+},
+"a1662": {
+"s": "slayer_granite_maul_ready"
+},
+"a1663": {
+"s": "slayer_granite_maul_walk"
+},
+"a1664": {
+"s": "slayer_granite_maul_run"
+},
+"a1665": {
+"s": "slayer_granite_maul_attack"
+},
+"a1666": {
+"s": "slayer_granite_maul_defend"
+},
+"a1667": {
+"s": "slayer_granite_maul_special_attack"
+},
+"a1670": {
+"s": "favour_preach"
+},
+"a1671": {
+"s": "favour_preach_2"
+},
+"a1672": {
+"s": "favour_preach_3"
+},
+"a1673": {
+"s": "sitting_ready_backwards"
+},
+"a1696": {
+"s": "human_dodge_rf_a"
+},
+"a1697": {
+"s": "human_dodge_rf_b"
+},
+"a1698": {
+"s": "human_dodge_rf_c"
+},
+"a1699": {
+"s": "human_dodge_rf_d"
+},
+"a1700": {
+"s": "human_dodge_rf_e"
+},
+"a1701": {
+"s": "human_dodge_rf_f"
+},
+"a1702": {
+"s": "human_zamorakspear_turnonspot"
+},
+"a1703": {
+"s": "human_zamorakspear_walk_f"
+},
+"a1704": {
+"s": "human_zamorakspear_walk_b"
+},
+"a1705": {
+"s": "human_zamorakspear_walkright"
+},
+"a1706": {
+"s": "human_zamorakspear_walkleft"
+},
+"a1707": {
+"s": "human_zamorakspear_run"
+},
+"a1708": {
+"s": "hw07_arm_from_the_ground_emote"
+},
+"a1709": {
+"s": "human_zamorakspear_block"
+},
+"a1710": {
+"s": "human_zamorakspear_lunge"
+},
+"a1711": {
+"s": "human_zamorakspear_stab"
+},
+"a1712": {
+"s": "human_zamorakspear_slash"
+},
+"a1713": {
+"s": "human_zamorakspear_ready"
+},
+"a1719": {
+"s": "sotd_special_toxic_uncharged"
+},
+"a1720": {
+"s": "sotd_special_toxic_charged"
+},
+"a1728": {
+"s": "human_farming"
+},
+"a1739": {
+"s": "cape_seller_walk"
+},
+"a1740": {
+"s": "cape_seller_ready"
+},
+"a1743": {
+"s": "anger1"
+},
+"a1744": {
+"s": "anger2"
+},
+"a1745": {
+"s": "anger3"
+},
+"a1746": {
+"s": "anger4"
+},
+"a1755": {
+"s": "human_hammer_hit"
+},
+"a1762": {
+"s": "mdaughter_tree_climb"
+},
+"a1763": {
+"s": "mdaughter_tree_climb2"
+},
+"a1764": {
+"s": "mdaughter_tree_climb3"
+},
+"a1765": {
+"s": "mdaughter_tree_climb_combi"
+},
+"a1766": {
+"s": "mdaughter_pole_vault"
+},
+"a1767": {
+"s": "mdaughter_place_stone"
+},
+"a1768": {
+"s": "mdaughter_bury"
+},
+"a1769": {
+"s": "mdaughter_absail_lean"
+},
+"a1770": {
+"s": "mdaughter_absail_jump"
+},
+"a1771": {
+"s": "mdaughter_absail_combi_old"
+},
+"a1772": {
+"s": "mdaughter_absail_combi"
+},
+"a1774": {
+"s": "cave_bug_walks"
+},
+"a1775": {
+"s": "cave_bug_defend"
+},
+"a1779": {
+"s": "cave_bug_fade_in"
+},
+"a1780": {
+"s": "cave_bug_fade_out"
+},
+"a1809": {
+"s": "human_wall_beast_specialattack_start"
+},
+"a1810": {
+"s": "human_wall_beast_specialattack_ready"
+},
+"a1811": {
+"s": "human_wall_beast_specialattack_end"
+},
+"a1816": {
+"s": "human_teleport_other_impact"
+},
+"a1818": {
+"s": "human_teleport_other_casting"
+},
+"a1819": {
+"s": "human_casting_tele_block"
+},
+"a1820": {
+"s": "human_casting_tele_block_staff"
+},
+"a1824": {
+"s": "oddskull_ready"
+},
+"a1825": {
+"s": "oddskull_run"
+},
+"a1826": {
+"s": "oddskull_turnonspot"
+},
+"a1827": {
+"s": "oddskull_walk"
+},
+"a1830": {
+"s": "human_rubber_chicken_walk"
+},
+"a1831": {
+"s": "human_rubber_chicken_running"
+},
+"a1832": {
+"s": "human_rubber_chicken_ready"
+},
+"a1833": {
+"s": "human_rubber_chicken_attack"
+},
+"a1834": {
+"s": "human_rubber_chicken_block"
+},
+"a1835": {
+"s": "human_chicken_dance"
+},
+"a1836": {
+"s": "human_skipping_walk"
+},
+"a1837": {
+"s": "human_skipping_ready"
+},
+"a1850": {
+"s": "dwarfrock_cannon_incannon"
+},
+"a1851": {
+"s": "dwarfrock_cannon_flying"
+},
+"a1852": {
+"s": "dwarfrock_cannon_fly_getup"
+},
+"a1871": {
+"s": "misc_herb_weeding_npc_loop"
+},
+"a1872": {
+"s": "sp_attack_dragon_scimitar"
+},
+"a1877": {
+"s": "snake_charming"
+},
+"a1878": {
+"s": "charming_loop"
+},
+"a1879": {
+"s": "snakecharmer_charming"
+},
+"a1880": {
+"s": "snakecharmer_ready"
+},
+"a1894": {
+"s": "feud_poisoning_beer"
+},
+"a1895": {
+"s": "feud_hot_sauce_poisoning"
+},
+"a1897": {
+"s": "feud_crawling_ready"
+},
+"a1902": {
+"s": "start_spinning_plate"
+},
+"a1903": {
+"s": "start_spinning_plate_f"
+},
+"a1904": {
+"s": "stop_spinning_plate"
+},
+"a1905": {
+"s": "stop_spinning_plate_f"
+},
+"a1906": {
+"s": "drop_spinning_plate"
+},
+"a1907": {
+"s": "drop_spinning_plate_f"
+},
+"a1914": {
+"s": "vampire_summonbats"
+},
+"a1950": {
+"s": "desert_comedy_fall"
+},
+"a1952": {
+"s": "sitting_ready_east"
+},
+"a1953": {
+"s": "sitting_ready_north"
+},
+"a1954": {
+"s": "sitting_ready_west"
+},
+"a1955": {
+"s": "sitting_ready_south"
+},
+"a1972": {
+"s": "blood_barrage_impact"
+},
+"a1978": {
+"s": "zaros_casting"
+},
+"a1979": {
+"s": "zaros_vertical_casting"
+},
+"a1989": {
+"s": "human_chocolate_fletching"
+},
+"a1992": {
+"s": "ic_pit_jump"
+},
+"a1993": {
+"s": "ic_up_ons"
+},
+"a1994": {
+"s": "ic_pit_fall"
+},
+"a1995": {
+"s": "ic_running"
+},
+"a1996": {
+"s": "ic_flyout"
+},
+"a2009": {
+"s": "human_collect_sap"
+},
+"a2010": {
+"s": "scrape_salt"
+},
+"a2040": {
+"s": "tog_ready_bowl"
+},
+"a2041": {
+"s": "tog_walk_bowl"
+},
+"a2042": {
+"s": "tog_run_bowl"
+},
+"a2043": {
+"s": "tog_lean_forward_bowl"
+},
+"a2044": {
+"s": "tog_lean_back_bowl"
+},
+"a2045": {
+"s": "tog_drink_bowl"
+},
+"a2046": {
+"s": "tog_player_float_up"
+},
+"a2047": {
+"s": "tog_player_float_down"
+},
+"a2048": {
+"s": "tog_player_float_across"
+},
+"a2049": {
+"s": "tog_climb_slope_up"
+},
+"a2050": {
+"s": "tog_climb_slope_down"
+},
+"a2059": {
+"s": "human_readbook_posh"
+},
+"a2060": {
+"s": "barrow_guthan_walk"
+},
+"a2061": {
+"s": "barrow_guthan_ready"
+},
+"a2062": {
+"s": "barrow_guthan_crush"
+},
+"a2063": {
+"s": "barrow_guthan_defend"
+},
+"a2064": {
+"s": "barrow_dharok_walk"
+},
+"a2065": {
+"s": "barrow_dharok_ready"
+},
+"a2066": {
+"s": "barrow_dharok_slash"
+},
+"a2067": {
+"s": "barrow_dharok_crush"
+},
+"a2068": {
+"s": "barrow_torag_crush"
+},
+"a2074": {
+"s": "barrows_repeating_crossbow_ready"
+},
+"a2075": {
+"s": "barrows_repeating_crossbow_fire"
+},
+"a2076": {
+"s": "barrows_repeating_crossbow_walk"
+},
+"a2077": {
+"s": "barrows_repeating_crossbow_run"
+},
+"a2078": {
+"s": "barrows_quarterstaff_attack"
+},
+"a2079": {
+"s": "barrows_quarterstaff_defend"
+},
+"a2080": {
+"s": "barrows_war_spear_stab"
+},
+"a2081": {
+"s": "barrows_war_spear_slash"
+},
+"a2082": {
+"s": "barrows_war_spear_crush"
+},
+"a2092": {
+"s": "desease_rough"
+},
+"a2093": {
+"s": "human_openingchest_start"
+},
+"a2094": {
+"s": "human_openingchest_mid"
+},
+"a2095": {
+"s": "human_openingchest_end"
+},
+"a2096": {
+"s": "human_pick_wall_start"
+},
+"a2097": {
+"s": "human_pick_wall_middle"
+},
+"a2098": {
+"s": "human_pick_wall_end"
+},
+"a2105": {
+"s": "emote_panic"
+},
+"a2106": {
+"s": "emote_dance_scottish"
+},
+"a2107": {
+"s": "emote_dance_spin"
+},
+"a2108": {
+"s": "emote_dance_headbang"
+},
+"a2109": {
+"s": "emote_jump_with_joy"
+},
+"a2110": {
+"s": "emote_ya_boo_sucks"
+},
+"a2111": {
+"s": "emote_yawn"
+},
+"a2112": {
+"s": "emote_fremmenik_salute"
+},
+"a2113": {
+"s": "emote_shrug"
+},
+"a2114": {
+"s": "anma_chopping_failed_dragon_axe"
+},
+"a2115": {
+"s": "anma_chopping_failed_infernal_axe"
+},
+"a2116": {
+"s": "human_canoeing_carve_infernal_axe"
+},
+"a2117": {
+"s": "human_woodcutting_infernal_axe"
+},
+"a2127": {
+"s": "human_cave_goblin_bow"
+},
+"a2128": {
+"s": "human_cave_goblin_dance"
+},
+"a2139": {
+"s": "macro_lever_switch_up"
+},
+"a2140": {
+"s": "macro_lever_switch_down"
+},
+"a2141": {
+"s": "lever_switch_up_down"
+},
+"a2142": {
+"s": "keldagrim_fill_machine"
+},
+"a2143": {
+"s": "keldagrim_ignite_machine"
+},
+"a2144": {
+"s": "keldagrim_crafting_sapphires_blunt"
+},
+"a2145": {
+"s": "keldagrim_crafting_sapphires_sharp"
+},
+"a2146": {
+"s": "human_climbing_bookcase"
+},
+"a2147": {
+"s": "human_climbing_bookcase_fail"
+},
+"a2148": {
+"s": "human_minecart_anim"
+},
+"a2149": {
+"s": "human_geni_bowing"
+},
+"a2163": {
+"s": "spade_ready"
+},
+"a2164": {
+"s": "spade_walk"
+},
+"a2171": {
+"s": "human_use_wom_telecope"
+},
+"a2239": {
+"s": "roguesden_spring_trap"
+},
+"a2240": {
+"s": "roguesden_contortion"
+},
+"a2241": {
+"s": "roguesden_player_poison_choke"
+},
+"a2242": {
+"s": "roguesden_player_explosion"
+},
+"a2243": {
+"s": "roguesden_player_enchant_door"
+},
+"a2244": {
+"s": "roguesden_player_disarm_floor"
+},
+"a2245": {
+"s": "roguesden_player_disarm_wall_right"
+},
+"a2246": {
+"s": "roguesden_player_disarm_wall_infront"
+},
+"a2247": {
+"s": "rogue_player_crack_safe_start"
+},
+"a2248": {
+"s": "rogue_player_crack_safe_mid"
+},
+"a2249": {
+"s": "rogue_player_crack_safe_end"
+},
+"a2250": {
+"s": "roguesden_camp_walk"
+},
+"a2251": {
+"s": "rd_fox_run"
+},
+"a2252": {
+"s": "rd_sitting_at_bench"
+},
+"a2253": {
+"s": "rd_knight_relaxed_ready"
+},
+"a2254": {
+"s": "rd_knight_walk"
+},
+"a2255": {
+"s": "rd_throne_sit"
+},
+"a2256": {
+"s": "rd_knight_crossed_arms"
+},
+"a2257": {
+"s": "rd_carry_fox_ready"
+},
+"a2258": {
+"s": "rd_carry_fox_walk"
+},
+"a2259": {
+"s": "rd_pour_vial"
+},
+"a2262": {
+"s": "carpet_raise"
+},
+"a2263": {
+"s": "carpet_land"
+},
+"a2264": {
+"s": "carpet_bank_right"
+},
+"a2265": {
+"s": "carpet_bank_left"
+},
+"a2266": {
+"s": "carpet_sit_down"
+},
+"a2269": {
+"s": "farming_slice_watermelon"
+},
+"a2270": {
+"s": "farming_useloom"
+},
+"a2271": {
+"s": "farming_trowel_dig"
+},
+"a2272": {
+"s": "farming_trowel_digging"
+},
+"a2273": {
+"s": "farming_raking"
+},
+"a2274": {
+"s": "pruning_all"
+},
+"a2275": {
+"s": "pruning_mid_high"
+},
+"a2276": {
+"s": "pruning_mid_low"
+},
+"a2277": {
+"s": "pruning_high"
+},
+"a2278": {
+"s": "pruning_mid"
+},
+"a2279": {
+"s": "pruning_low"
+},
+"a2280": {
+"s": "picking_high"
+},
+"a2281": {
+"s": "picking_mid"
+},
+"a2282": {
+"s": "picking_low"
+},
+"a2283": {
+"s": "farming_pour_water"
+},
+"a2284": {
+"s": "farming_fill_keg"
+},
+"a2285": {
+"s": "farming_fill_glass"
+},
+"a2286": {
+"s": "farming_turn_valve"
+},
+"a2287": {
+"s": "farming_filling_plantpot"
+},
+"a2288": {
+"s": "farming_plant_cure"
+},
+"a2289": {
+"s": "farming_keg_drink"
+},
+"a2290": {
+"s": "farming_keg_scoop"
+},
+"a2291": {
+"s": "farming_seed_dibbing"
+},
+"a2292": {
+"s": "farming_pick_mushroom"
+},
+"a2293": {
+"s": "farming_watering"
+},
+"a2295": {
+"s": "farming_ingredient_sprinkle"
+},
+"a2304": {
+"s": "macro_sandwich_lady_knockout"
+},
+"a2305": {
+"s": "milkit"
+},
+"a2306": {
+"s": "human_applecrush"
+},
+"a2310": {
+"s": "slayer_infernalmage_caststrike"
+},
+"a2311": {
+"s": "ics_comedy_fall"
+},
+"a2316": {
+"s": "human_toadcannon_ready"
+},
+"a2317": {
+"s": "human_toadcannon_walk_f"
+},
+"a2318": {
+"s": "human_toadcannon_walk_b"
+},
+"a2319": {
+"s": "human_toadcannon_walk_l"
+},
+"a2320": {
+"s": "human_toadcannon_walk_r"
+},
+"a2321": {
+"s": "human_toadcannon_turnonspot"
+},
+"a2322": {
+"s": "human_toadcannon_running"
+},
+"a2323": {
+"s": "human_toadcannon_attack"
+},
+"a2324": {
+"s": "human_toadcannon_parry"
+},
+"a2325": {
+"s": "human_toadcannon_prepare"
+},
+"a2326": {
+"s": "human_toadcannon_fire"
+},
+"a2327": {
+"s": "human_woodcrafting_axe_bronze"
+},
+"a2332": {
+"s": "mourning_player_tickle"
+},
+"a2333": {
+"s": "human_secret_ghost_transwalk_f"
+},
+"a2334": {
+"s": "human_secret_ghost_transready"
+},
+"a2338": {
+"s": "human_crawl_ready_for_forget"
+},
+"a2339": {
+"s": "human_sitting_drunk_ready"
+},
+"a2340": {
+"s": "human_sitting_drunk_fall"
+},
+"a2343": {
+"s": "human_clink_beerglass"
+},
+"a2376": {
+"s": "human_frog_kiss"
+},
+"a2377": {
+"s": "human_change_into_frog"
+},
+"a2378": {
+"s": "quiz_sit"
+},
+"a2382": {
+"s": "tbw_cleanup_player_hack"
+},
+"a2383": {
+"s": "tbw_cleanup_player_hack_stall"
+},
+"a2384": {
+"s": "tbw_cleanup_player_fixfence_start"
+},
+"a2385": {
+"s": "tbw_cleanup_player_fixfence_mid"
+},
+"a2386": {
+"s": "tbw_cleanup_player_fixfence_end"
+},
+"a2387": {
+"s": "tbw_cleanup_player_hack_success"
+},
+"a2388": {
+"s": "tbw_cleanup_player_hack_fail"
+},
+"a2389": {
+"s": "tbw_cleanup_player_prepare_wood"
+},
+"a2390": {
+"s": "tbw_cleanup_player_surprise_stepback"
+},
+"a2393": {
+"s": "tbw_cleanup_player_spider_on_stick"
+},
+"a2394": {
+"s": "human_use_insect_repellant"
+},
+"a2400": {
+"s": "tbw_cleanup_tribesmen_surprise"
+},
+"a2401": {
+"s": "tbw_broodoo_dance"
+},
+"a2402": {
+"s": "change_jekyll_hyde1"
+},
+"a2403": {
+"s": "tbw_broodoo_shield_block"
+},
+"a2409": {
+"s": "human_shield_crafting_combat"
+},
+"a2410": {
+"s": "human_shield_crafting_poison"
+},
+"a2411": {
+"s": "human_shield_crafting_disease"
+},
+"a2412": {
+"s": "change_jekyll_hyde2"
+},
+"a2418": {
+"s": "fedora_tip"
+},
+"a2420": {
+"s": "tbw_cleanup_player_fixfence_start_opal"
+},
+"a2421": {
+"s": "tbw_cleanup_player_fixfence_mid_opal"
+},
+"a2422": {
+"s": "tbw_cleanup_player_fixfence_end_opal"
+},
+"a2423": {
+"s": "tbw_cleanup_player_fixfence_start_jade"
+},
+"a2424": {
+"s": "tbw_cleanup_player_fixfence_mid_jade"
+},
+"a2425": {
+"s": "tbw_cleanup_player_fixfence_end_jade"
+},
+"a2426": {
+"s": "tbw_cleanup_player_fixfence_start_redtopaz"
+},
+"a2427": {
+"s": "tbw_cleanup_player_fixfence_mid_redtopaz"
+},
+"a2428": {
+"s": "tbw_cleanup_player_fixfence_end_redtopaz"
+},
+"a2429": {
+"s": "tbw_cleanup_player_prepare_wood_opal"
+},
+"a2430": {
+"s": "tbw_cleanup_player_prepare_wood_jade"
+},
+"a2431": {
+"s": "tbw_cleanup_player_prepare_wood_redtopaz"
+},
+"a2432": {
+"s": "blast_furnace_human_air_pump"
+},
+"a2433": {
+"s": "blast_furnace_human_conveyer_cycle"
+},
+"a2441": {
+"s": "human_shovel_coke_up"
+},
+"a2442": {
+"s": "human_shovel_coke_down"
+},
+"a2443": {
+"s": "human_shovel_coke_fin"
+},
+"a2450": {
+"s": "human_throw_bucket"
+},
+"a2553": {
+"s": "human_become_skeleton_death"
+},
+"a2554": {
+"s": "skeleton_become_skeleton_death"
+},
+"a2555": {
+"s": "wom_kung_fu_attack"
+},
+"a2556": {
+"s": "wom_recoil"
+},
+"a2557": {
+"s": "wom_watchman_death"
+},
+"a2561": {
+"s": "human_dh_weapon_ready"
+},
+"a2562": {
+"s": "human_dh_weapon_walk"
+},
+"a2563": {
+"s": "human_dh_weapon_run"
+},
+"a2565": {
+"s": "garden_push_trolley"
+},
+"a2566": {
+"s": "garden_pull_trolley"
+},
+"a2569": {
+"s": "garden_apply_potion"
+},
+"a2570": {
+"s": "garden_cut_shoot"
+},
+"a2572": {
+"s": "garden_statue_push"
+},
+"a2573": {
+"s": "garden_laugh_with_shield"
+},
+"a2574": {
+"s": "garden_statue_push_for_cutscene"
+},
+"a2575": {
+"s": "garden_cast_well"
+},
+"a2576": {
+"s": "garden_fish_well"
+},
+"a2577": {
+"s": "garden_picking"
+},
+"a2578": {
+"s": "garden_queen_ready"
+},
+"a2579": {
+"s": "garden_queen_slap"
+},
+"a2580": {
+"s": "garden_slap_hit"
+},
+"a2581": {
+"s": "human_wobbleandfall_short_l"
+},
+"a2582": {
+"s": "human_wobbleandfall_short_r"
+},
+"a2583": {
+"s": "agility_shortcut_wall_jump"
+},
+"a2584": {
+"s": "agility_shortcut_wall_jump_static"
+},
+"a2585": {
+"s": "agility_shortcut_wall_jump2"
+},
+"a2586": {
+"s": "agility_shortcut_wall_jumpdown"
+},
+"a2587": {
+"s": "agility_shortcut_wall_jumpdown_static"
+},
+"a2588": {
+"s": "agility_shortcut_wall_jumpdown2"
+},
+"a2589": {
+"s": "agilty_shortcut_enter_hole"
+},
+"a2590": {
+"s": "agilty_shortcut_tunnel_walk"
+},
+"a2591": {
+"s": "agilty_shortcut_exit_hole"
+},
+"a2592": {
+"s": "side_hurt"
+},
+"a2593": {
+"s": "side_hurtl"
+},
+"a2594": {
+"s": "agility_shortcut_crack_enter"
+},
+"a2595": {
+"s": "agility_shortcut_crack_leave"
+},
+"a2614": {
+"s": "thzarr_ring_chuck"
+},
+"a2661": {
+"s": "dragon_pickaxe_anim"
+},
+"a2685": {
+"s": "ds2_fleet_whiteknight_steeringwheel"
+},
+"a2691": {
+"s": "emote_beckon_loop"
+},
+"a2692": {
+"s": "mousetoy_walk"
+},
+"a2693": {
+"s": "mousetoy_ready"
+},
+"a2695": {
+"s": "human_shearing_unferth"
+},
+"a2696": {
+"s": "roberts_death"
+},
+"a2697": {
+"s": "human_twocats_got_wood"
+},
+"a2698": {
+"s": "human_twocats_ignite_wood"
+},
+"a2700": {
+"s": "prison_guard_sleep"
+},
+"a2701": {
+"s": "prisoner_ready_angry"
+},
+"a2702": {
+"s": "prisoner_ready_crying"
+},
+"a2709": {
+"s": "diary_emote_playeranim"
+},
+"a2710": {
+"s": "human_pull_magearena_lever"
+},
+"a2712": {
+"s": "ready_drinking"
+},
+"a2713": {
+"s": "ready_playing_cards"
+},
+"a2717": {
+"s": "human_onyxcutting"
+},
+"a2720": {
+"s": "wanted_solus_summon"
+},
+"a2721": {
+"s": "wanted_crystal_ball_scan"
+},
+"a2724": {
+"s": "wanted_human_injured_cutscene"
+},
+"a2726": {
+"s": "wanted_prayer_anim"
+},
+"a2727": {
+"s": "wanted_interrupt_teleport"
+},
+"a2728": {
+"s": "wanted_ranger_ready"
+},
+"a2741": {
+"s": "player_tickle"
+},
+"a2750": {
+"s": "overlog"
+},
+"a2751": {
+"s": "underlog"
+},
+"a2752": {
+"s": "undernet"
+},
+"a2753": {
+"s": "overnet"
+},
+"a2754": {
+"s": "starjump"
+},
+"a2756": {
+"s": "pushups"
+},
+"a2757": {
+"s": "human_ledge_walk_left_looped"
+},
+"a2758": {
+"s": "situps_getdown"
+},
+"a2759": {
+"s": "situps"
+},
+"a2760": {
+"s": "situps_getup"
+},
+"a2761": {
+"s": "starjump_5"
+},
+"a2762": {
+"s": "pushups_5"
+},
+"a2763": {
+"s": "situps_5"
+},
+"a2764": {
+"s": "run_on_spot"
+},
+"a2769": {
+"s": "drunk_player_walk"
+},
+"a2770": {
+"s": "drunk_player_ready"
+},
+"a2771": {
+"s": "skip_throw_bucketofwater"
+},
+"a2779": {
+"s": "human_chinchompa_attack"
+},
+"a2780": {
+"s": "human_play_with_pet_fish_blue"
+},
+"a2781": {
+"s": "human_feed_pet_fish_blue"
+},
+"a2782": {
+"s": "human_talk_to_pet_fish_blue"
+},
+"a2783": {
+"s": "human_play_with_pet_fish_green"
+},
+"a2784": {
+"s": "human_feed_pet_fish_green"
+},
+"a2785": {
+"s": "human_talk_to_pet_fish_green"
+},
+"a2786": {
+"s": "human_play_with_pet_fish_spine"
+},
+"a2787": {
+"s": "human_feed_pet_fish_spine"
+},
+"a2788": {
+"s": "human_talk_to_pet_fish_spine"
+},
+"a2793": {
+"s": "player_churns_milk_short"
+},
+"a2794": {
+"s": "player_churns_milk_medium"
+},
+"a2795": {
+"s": "player_churns_milk_long"
+},
+"a2796": {
+"s": "human_longcrawl"
+},
+"a2797": {
+"s": "human_protest_ready"
+},
+"a2801": {
+"s": "half_wood_walk"
+},
+"a2810": {
+"s": "deal_smite_control"
+},
+"a2811": {
+"s": "deal_wrench_flourish"
+},
+"a2812": {
+"s": "deal_fillbucket_stagnent"
+},
+"a2813": {
+"s": "deal_bowl_fish"
+},
+"a2815": {
+"s": "zombie_torso_walk"
+},
+"a2816": {
+"s": "zombie_torso_ready"
+},
+"a2817": {
+"s": "zombie_torso_death"
+},
+"a2818": {
+"s": "zombie_head_walk"
+},
+"a2819": {
+"s": "zombie_head_death"
+},
+"a2820": {
+"s": "zombie_death_melt"
+},
+"a2829": {
+"s": "split_mid"
+},
+"a2831": {
+"s": "split_head"
+},
+"a2833": {
+"s": "split_hip"
+},
+"a2835": {
+"s": "steam_head_play"
+},
+"a2836": {
+"s": "terrified_emote"
+},
+"a2837": {
+"s": "hamlet_head_start"
+},
+"a2838": {
+"s": "hamlet_head_loop"
+},
+"a2839": {
+"s": "hamlet_head_stop"
+},
+"a2840": {
+"s": "hamlet_head_all"
+},
+"a2843": {
+"s": "zombie_head_dig"
+},
+"a2844": {
+"s": "scare_kid_zombie"
+},
+"a2845": {
+"s": "tbw_broodoo_mask_eat"
+},
+"a2846": {
+"s": "human_woodcutting_dragon_axe"
+},
+"a2847": {
+"s": "abyssal_bludgeon_run"
+},
+"a2876": {
+"s": "dragon_smallaxe_anim"
+},
+"a2879": {
+"s": "summon_summon_start"
+},
+"a2880": {
+"s": "summon_summon"
+},
+"a2881": {
+"s": "ntk_human_tele"
+},
+"a2888": {
+"s": "denath_leave"
+},
+"a2890": {
+"s": "dark_spec_player"
+},
+"a2891": {
+"s": "summon_point"
+},
+"a2902": {
+"s": "ratcatcher_create_smoke"
+},
+"a2903": {
+"s": "ratcatcher_walk_with_flute"
+},
+"a2909": {
+"s": "elid_climb_rope"
+},
+"a2910": {
+"s": "elid_rope_lasso"
+},
+"a2911": {
+"s": "elid_choc_ice_seller_ready"
+},
+"a2912": {
+"s": "elid_choc_ice_walk"
+},
+"a2913": {
+"s": "elid_robetop_crafting"
+},
+"a2914": {
+"s": "elid_robebottoms_crafting"
+},
+"a2925": {
+"s": "champions_zombie_death"
+},
+"a2926": {
+"s": "champions_zombie_defend"
+},
+"a2927": {
+"s": "champions_zombie_catcrush"
+},
+"a2928": {
+"s": "champions_zombie_ready"
+},
+"a2929": {
+"s": "champions_zombie_walk"
+},
+"a2939": {
+"s": "champions_throne_sit"
+},
+"a2940": {
+"s": "elf_throne_sit"
+},
+"a2966": {
+"s": "champions_ghoul_ready"
+},
+"a2967": {
+"s": "champions_ghoul_club"
+},
+"a2968": {
+"s": "champions_ghoul_throw"
+},
+"a2993": {
+"s": "devious_relic_ready"
+},
+"a2994": {
+"s": "devious_relic_walk"
+},
+"a2995": {
+"s": "devious_dead"
+},
+"a2999": {
+"s": "devious_human_whetstone"
+},
+"a3000": {
+"s": "human_ball_attack"
+},
+"a3001": {
+"s": "human_ball_kick_attack"
+},
+"a3002": {
+"s": "human_ball_defend"
+},
+"a3003": {
+"s": "human_marionette_jump"
+},
+"a3004": {
+"s": "human_marionette_walk"
+},
+"a3005": {
+"s": "human_marionette_bow"
+},
+"a3006": {
+"s": "human_marionette_dance"
+},
+"a3011": {
+"s": "oddskull_walkleft"
+},
+"a3012": {
+"s": "oddskull_walkright"
+},
+"a3013": {
+"s": "oddskull_walkback"
+},
+"a3015": {
+"s": "snakeboss_fletching"
+},
+"a3025": {
+"s": "slayer_tots_i_charge"
+},
+"a3032": {
+"s": "human_magictraining_open_cupboard"
+},
+"a3036": {
+"s": "handsand_sandy_lookready"
+},
+"a3039": {
+"s": "drunk_holditem_walk"
+},
+"a3040": {
+"s": "drunk_holditem_ready"
+},
+"a3041": {
+"s": "human_shrink"
+},
+"a3042": {
+"s": "macro_sandwich_lady_walk"
+},
+"a3043": {
+"s": "macro_sandwich_lady_ready"
+},
+"a3044": {
+"s": "macro_sandwich_lady_parry"
+},
+"a3045": {
+"s": "macro_sandwich_lady_attack"
+},
+"a3046": {
+"s": "macro_sandwich_lady_death"
+},
+"a3053": {
+"s": "agility_pyramid_ledge_on_left"
+},
+"a3054": {
+"s": "agility_pyramid_ledge_off_left"
+},
+"a3055": {
+"s": "agility_pyramid_ledge_fall_left"
+},
+"a3056": {
+"s": "agility_pyramid_ledge_fall_right"
+},
+"a3057": {
+"s": "agility_pyramid_ledge_on_right"
+},
+"a3058": {
+"s": "agility_pyramid_ledge_off_right"
+},
+"a3059": {
+"s": "agility_pyramid_ledge_walk_left"
+},
+"a3060": {
+"s": "agility_pyramid_ledge_walk_right"
+},
+"a3061": {
+"s": "agility_pyramid_sidestep_fall"
+},
+"a3062": {
+"s": "agility_pyramid_sidestep_falll"
+},
+"a3063": {
+"s": "agility_pyramid_top_climb"
+},
+"a3064": {
+"s": "agility_pyramid_tilt_fall"
+},
+"a3065": {
+"s": "agility_pyramid_block_push_1"
+},
+"a3066": {
+"s": "agility_pyramid_block_push_2"
+},
+"a3067": {
+"s": "agility_pyramid_gap_jump"
+},
+"a3068": {
+"s": "agility_pyramid_gap_jump_fall"
+},
+"a3069": {
+"s": "agility_pyramid_logfall_r"
+},
+"a3071": {
+"s": "human_dwarf_recieve"
+},
+"a3090": {
+"s": "enakhenakhra_transform_start"
+},
+"a3091": {
+"s": "enakhenakhra_transform_finish"
+},
+"a3094": {
+"s": "enakh_fall_hole"
+},
+"a3102": {
+"s": "enakh_player_chisel"
+},
+"a3103": {
+"s": "enakh_player_get_up"
+},
+"a3114": {
+"s": "vampireslayer_arise"
+},
+"a3115": {
+"s": "vampireslayer_travel"
+},
+"a3116": {
+"s": "vampireslayer_give_beer"
+},
+"a3128": {
+"s": "fever_player_rope_swing_start"
+},
+"a3129": {
+"s": "fever_player_rope_swing_base_anim"
+},
+"a3130": {
+"s": "fever_player_rope_swing_land_success"
+},
+"a3131": {
+"s": "fever_player_rope_swing_land_fail"
+},
+"a3132": {
+"s": "fever_rope_tie"
+},
+"a3133": {
+"s": "fever_load_cannon1_cannister"
+},
+"a3134": {
+"s": "fever_load_cannon1"
+},
+"a3135": {
+"s": "fever_load_cannon2"
+},
+"a3136": {
+"s": "fever_prod_cannon1"
+},
+"a3137": {
+"s": "fever_nail_plank"
+},
+"a3140": {
+"s": "human_readbook_turnright"
+},
+"a3141": {
+"s": "human_readbook_turnleft"
+},
+"a3142": {
+"s": "human_readbook_posh_turnright"
+},
+"a3143": {
+"s": "human_readbook_posh_turnleft"
+},
+"a3157": {
+"s": "dragon_two_handed_sword"
+},
+"a3170": {
+"s": "human_killerwatt_electricshock"
+},
+"a3171": {
+"s": "skeleton_killerwatt_electricshock"
+},
+"a3175": {
+"s": "human_chinchompa_ready"
+},
+"a3176": {
+"s": "human_chinchompa_defend"
+},
+"a3177": {
+"s": "human_chinchompa_walk"
+},
+"a3178": {
+"s": "human_chinchompa_run"
+},
+"a3181": {
+"s": "spit_anim_player"
+},
+"a3182": {
+"s": "spit_end_anim_player"
+},
+"a3183": {
+"s": "human_woodcrafting_axe_infernal"
+},
+"a3184": {
+"s": "brut_human_canoeing_carve_infernal_axe"
+},
+"a3185": {
+"s": "gasmask_application"
+},
+"a3186": {
+"s": "hangover_drink"
+},
+"a3187": {
+"s": "lift_and_pull"
+},
+"a3191": {
+"s": "rope_tie"
+},
+"a3192": {
+"s": "pull_on_pipe"
+},
+"a3193": {
+"s": "emote_clap_loop"
+},
+"a3194": {
+"s": "bravek_ready"
+},
+"a3195": {
+"s": "plaguecity_human_doublepipesqueeze"
+},
+"a3238": {
+"s": "barbarian_unarmedblock"
+},
+"a3239": {
+"s": "barbarian_sword_block"
+},
+"a3240": {
+"s": "barbarian_blunt_block"
+},
+"a3243": {
+"s": "human_fai_furnace"
+},
+"a3256": {
+"s": "human_fairy_kneel_and_offer"
+},
+"a3257": {
+"s": "human_fairy_take_and_hold_up"
+},
+"a3265": {
+"s": "human_fairy_vanish"
+},
+"a3266": {
+"s": "human_fairy_appear"
+},
+"a3268": {
+"s": "human_speartrap_into_sidestep"
+},
+"a3269": {
+"s": "human_speartrap_into_sidestepl"
+},
+"a3270": {
+"s": "human_speartrap_walk_sidestep"
+},
+"a3271": {
+"s": "human_speartrap_ready_sidestep"
+},
+"a3272": {
+"s": "human_speartrap_walk_sidestepl"
+},
+"a3273": {
+"s": "human_speartrap_ready_sidestepl"
+},
+"a3274": {
+"s": "human_speartrap_outof_sidestep"
+},
+"a3275": {
+"s": "human_speartrap_outof_sidestepl"
+},
+"a3276": {
+"s": "human_speartrap_walk_sidestep_long_l"
+},
+"a3277": {
+"s": "human_speartrap_walk_sidestep_long"
+},
+"a3278": {
+"s": "human_speartrap_walk_sidestep_caught_l"
+},
+"a3279": {
+"s": "human_speartrap_walk_sidestep_caught"
+},
+"a3280": {
+"s": "human_dead"
+},
+"a3281": {
+"s": "romeo_juliet_pew_ready"
+},
+"a3282": {
+"s": "romeo_juliet_pew_ready2"
+},
+"a3283": {
+"s": "human_apothecary_create_potion"
+},
+"a3284": {
+"s": "human_drink_from_vial_cadava"
+},
+"a3285": {
+"s": "human_canoeing_carve_rune_axe"
+},
+"a3286": {
+"s": "human_canoeing_carve_adamant_axe"
+},
+"a3287": {
+"s": "human_canoeing_carve_mithril_axe"
+},
+"a3288": {
+"s": "human_canoeing_carve_black_axe"
+},
+"a3289": {
+"s": "human_canoeing_carve_steel_axe"
+},
+"a3290": {
+"s": "human_canoeing_carve_iron_axe"
+},
+"a3291": {
+"s": "human_canoeing_carve_bronze_axe"
+},
+"a3292": {
+"s": "human_canoeing_carve_dragon_axe"
+},
+"a3293": {
+"s": "abyssal_bludgeon_walk"
+},
+"a3294": {
+"s": "abyssal_dagger_hack"
+},
+"a3295": {
+"s": "abyssal_dagger_block"
+},
+"a3296": {
+"s": "abyssal_dagger_idle"
+},
+"a3297": {
+"s": "abyssal_dagger_lunge"
+},
+"a3298": {
+"s": "abyssal_bludgeon_crush"
+},
+"a3299": {
+"s": "abyssal_bludgeon_special_attack"
+},
+"a3300": {
+"s": "abyssal_dagger_special"
+},
+"a3301": {
+"s": "canoeing_pushing_into_water"
+},
+"a3302": {
+"s": "canoeing_rowing"
+},
+"a3303": {
+"s": "canoeing_getting_in"
+},
+"a3331": {
+"s": "human_fungicide_pump_attack"
+},
+"a3332": {
+"s": "human_fungicide_pump_ready"
+},
+"a3333": {
+"s": "human_fungicide_pump_defend"
+},
+"a3334": {
+"s": "human_fungicide_pump_walk"
+},
+"a3335": {
+"s": "human_fungicide_pick_zygomite"
+},
+"a3337": {
+"s": "pruning_all_fairy"
+},
+"a3338": {
+"s": "pruning_mid_high_fairy"
+},
+"a3339": {
+"s": "pruning_mid_low_fairy"
+},
+"a3340": {
+"s": "pruning_high_fairy"
+},
+"a3341": {
+"s": "pruning_mid_fairy"
+},
+"a3342": {
+"s": "pruning_low_fairy"
+},
+"a3348": {
+"s": "brulee_cooking"
+},
+"a3353": {
+"s": "book_chuck"
+},
+"a3356": {
+"s": "big_final"
+},
+"a3358": {
+"s": "100_osman_freeze"
+},
+"a3359": {
+"s": "100_osman_froze"
+},
+"a3360": {
+"s": "100_osman_unfreeze"
+},
+"a3361": {
+"s": "100_guide_freeze"
+},
+"a3362": {
+"s": "100_guide_froze"
+},
+"a3363": {
+"s": "100_guide_unfreeze"
+},
+"a3364": {
+"s": "100_cul_freeze"
+},
+"a3365": {
+"s": "100_cul_froze"
+},
+"a3366": {
+"s": "100_cul_unfreeze"
+},
+"a3367": {
+"s": "100_dave_freeze"
+},
+"a3368": {
+"s": "100_dave_froze"
+},
+"a3369": {
+"s": "100_dave_unfreeze"
+},
+"a3370": {
+"s": "100_sir_freeze"
+},
+"a3371": {
+"s": "100_sir_froze"
+},
+"a3372": {
+"s": "100_sir_unfreeze"
+},
+"a3373": {
+"s": "100_pirate_freeze"
+},
+"a3374": {
+"s": "100_pirate_froze"
+},
+"a3375": {
+"s": "100_pirate_unfreeze"
+},
+"a3396": {
+"s": "100_sit_ready_chair"
+},
+"a3397": {
+"s": "100_gypsy_freeze"
+},
+"a3399": {
+"s": "hot_cake_juggle"
+},
+"a3410": {
+"s": "rockknocker_infernal"
+},
+"a3413": {
+"s": "human_play_wwf_lion"
+},
+"a3414": {
+"s": "human_play_wwf_tiger"
+},
+"a3415": {
+"s": "human_real_swimming"
+},
+"a3416": {
+"s": "human_real_swimming_into_ready"
+},
+"a3417": {
+"s": "human_ready_into_real_swimming"
+},
+"a3418": {
+"s": "human_real_swimming_ready"
+},
+"a3419": {
+"s": "human_real_swimming_death"
+},
+"a3420": {
+"s": "human_real_swimming_pickup_floor"
+},
+"a3421": {
+"s": "human_real_swimming_climb_anchor"
+},
+"a3422": {
+"s": "human_real_swimming_bombdive"
+},
+"a3423": {
+"s": "human_real_swimming_into_bombdive"
+},
+"a3450": {
+"s": "exit_egg_hero"
+},
+"a3451": {
+"s": "exit_egg_muscles"
+},
+"a3452": {
+"s": "exit_egg_backward"
+},
+"a3471": {
+"s": "100_jubbly_toad_inflating"
+},
+"a3475": {
+"s": "100_jubbly_root_chopping"
+},
+"a3495": {
+"s": "100_ilm_human_slicing_banana"
+},
+"a3496": {
+"s": "100_meat_tenderiser"
+},
+"a3497": {
+"s": "100_egg_whisk"
+},
+"a3541": {
+"s": "human_play_wwf_snow_leopard"
+},
+"a3543": {
+"s": "zombie_dance"
+},
+"a3544": {
+"s": "zombie_walk_emote"
+},
+"a3547": {
+"s": "burgh_human_holding_cast"
+},
+"a3550": {
+"s": "burgh_human_holding_capture_start"
+},
+"a3551": {
+"s": "burgh_human_holding_capture_loop"
+},
+"a3552": {
+"s": "burgh_human_holding_capture_end"
+},
+"a3553": {
+"s": "burgh_human_capture_pour"
+},
+"a3555": {
+"s": "burgh_dust_human_start"
+},
+"a3557": {
+"s": "rat_eat_ready"
+},
+"a3563": {
+"s": "burgh_gadderanks_fall_over"
+},
+"a3564": {
+"s": "burgh_pot_scoop"
+},
+"a3565": {
+"s": "burgh_gadderanks_stumble"
+},
+"a3566": {
+"s": "burgh_human_quest_enchanting_rod"
+},
+"a3571": {
+"s": "qip_cook_hopper_leaver"
+},
+"a3572": {
+"s": "qip_cook_hopper_grain"
+},
+"a3592": {
+"s": "jester_jumps_out"
+},
+"a3593": {
+"s": "jester_jumps_in"
+},
+"a3594": {
+"s": "balance_beam_ready"
+},
+"a3595": {
+"s": "balance_beam_bash"
+},
+"a3596": {
+"s": "balance_beam_block"
+},
+"a3597": {
+"s": "balance_beam_falloff"
+},
+"a3598": {
+"s": "balance_beam_jumpoff"
+},
+"a3599": {
+"s": "balance_beam_getup"
+},
+"a3600": {
+"s": "balance_beam_walk"
+},
+"a3602": {
+"s": "human_throw_hoop1"
+},
+"a3603": {
+"s": "human_throw_hoop2"
+},
+"a3605": {
+"s": "human_throw_dart1"
+},
+"a3606": {
+"s": "human_throw_dart2"
+},
+"a3608": {
+"s": "human_throw_arrow1"
+},
+"a3609": {
+"s": "human_throw_arrow2"
+},
+"a3611": {
+"s": "human_pull_lever"
+},
+"a3621": {
+"s": "reach_forward_high"
+},
+"a3622": {
+"s": "human_sink_activate"
+},
+"a3623": {
+"s": "human_sink_stepback"
+},
+"a3624": {
+"s": "human_pump_sink"
+},
+"a3625": {
+"s": "human_pump_sink_kettle"
+},
+"a3626": {
+"s": "human_spike_trap_hit"
+},
+"a3627": {
+"s": "human_spike_trap_miss"
+},
+"a3630": {
+"s": "human_man_trap_hit"
+},
+"a3634": {
+"s": "human_plant_trap_hit_start"
+},
+"a3635": {
+"s": "human_plant_trap_hit_end"
+},
+"a3636": {
+"s": "human_plant_trap_hit_loop"
+},
+"a3639": {
+"s": "human_marble_trap_hit"
+},
+"a3640": {
+"s": "human_fall_from_sky"
+},
+"a3641": {
+"s": "human_fall_from_sky_water"
+},
+"a3645": {
+"s": "human_use_scrying_pool"
+},
+"a3649": {
+"s": "human_use_telescope"
+},
+"a3651": {
+"s": "human_use_crystalball"
+},
+"a3652": {
+"s": "staff_of_balance_special"
+},
+"a3653": {
+"s": "human_study_ready"
+},
+"a3654": {
+"s": "human_use_armour_repair_stand"
+},
+"a3655": {
+"s": "human_use_painting_stand"
+},
+"a3656": {
+"s": "human_use_banner_stand"
+},
+"a3657": {
+"s": "poh_human_whetstone"
+},
+"a3658": {
+"s": "poh_fireplace_light"
+},
+"a3659": {
+"s": "poh_larder_examine"
+},
+"a3660": {
+"s": "poh_barrel_use1"
+},
+"a3661": {
+"s": "poh_barrel_use2_beer"
+},
+"a3662": {
+"s": "poh_barrel_use2_asgarnian_ale"
+},
+"a3663": {
+"s": "poh_barrel_use2_greenmans_ale"
+},
+"a3664": {
+"s": "poh_barrel_use2_dragon_bitter"
+},
+"a3665": {
+"s": "poh_barrel_use2_moonlight_mead"
+},
+"a3666": {
+"s": "poh_barrel_use2_cider"
+},
+"a3667": {
+"s": "poh_bell_use_crude"
+},
+"a3668": {
+"s": "poh_bell_use_posh"
+},
+"a3669": {
+"s": "poh_shave_at_stand"
+},
+"a3670": {
+"s": "poh_pose_at_dresser"
+},
+"a3671": {
+"s": "poh_wardrobe_inspect"
+},
+"a3672": {
+"s": "poh_wardrobe_wooden_inspect"
+},
+"a3673": {
+"s": "poh_drawers_inspect"
+},
+"a3674": {
+"s": "human_use_windchimes"
+},
+"a3675": {
+"s": "human_use_chapel_organ"
+},
+"a3676": {
+"s": "human_poh_build"
+},
+"a3677": {
+"s": "human_boxing_ready"
+},
+"a3678": {
+"s": "human_boxing_jab"
+},
+"a3679": {
+"s": "human_boxing_block"
+},
+"a3680": {
+"s": "human_boxing_walk"
+},
+"a3683": {
+"s": "human_poh_build_floor"
+},
+"a3684": {
+"s": "human_poh_build_wall"
+},
+"a3685": {
+"s": "human_throw_away"
+},
+"a3686": {
+"s": "human_sit_eat"
+},
+"a3687": {
+"s": "human_light_torch"
+},
+"a3688": {
+"s": "human_get_over_combatring_nogloves"
+},
+"a3689": {
+"s": "human_get_over_combatring_redgloves"
+},
+"a3690": {
+"s": "human_get_over_combatring_bluegloves"
+},
+"a3691": {
+"s": "human_picklock_chest"
+},
+"a3692": {
+"s": "human_picklock_cagedoor"
+},
+"a3693": {
+"s": "human_forcelock_cagedoor"
+},
+"a3694": {
+"s": "human_picklock_cagedoor_inwater"
+},
+"a3695": {
+"s": "human_forcelock_cagedoor_inwater"
+},
+"a3696": {
+"s": "human_use_pizzaoven"
+},
+"a3697": {
+"s": "human_use_toolrack"
+},
+"a3701": {
+"s": "human_rub_fairy_house"
+},
+"a3702": {
+"s": "human_drink_from_teacup_clay"
+},
+"a3703": {
+"s": "human_drink_from_teacup_china"
+},
+"a3704": {
+"s": "human_drink_from_teacup_giltchina"
+},
+"a3705": {
+"s": "human_bone_sacrifice"
+},
+"a3719": {
+"s": "chair_ready_herald"
+},
+"a3734": {
+"s": "templetrek_bog_prodding"
+},
+"a3735": {
+"s": "templetrek_sinking_anim"
+},
+"a3739": {
+"s": "templetrek_rope_lasso"
+},
+"a3740": {
+"s": "templetrek_making_vine_rope"
+},
+"a3741": {
+"s": "human_trek_bridge_repair_axe"
+},
+"a3745": {
+"s": "trek_healing_spell"
+},
+"a3747": {
+"s": "human_knife_slash"
+},
+"a3803": {
+"s": "emote_blow_kiss_loop"
+},
+"a3804": {
+"s": "anger_special_play"
+},
+"a3806": {
+"s": "player_jumphole"
+},
+"a3807": {
+"s": "wake_up"
+},
+"a3838": {
+"s": "climb_down_soul"
+},
+"a3839": {
+"s": "human_play_wwf_amur_leopard"
+},
+"a3844": {
+"s": "railing_squeeze"
+},
+"a3845": {
+"s": "aide_fisherman_ready"
+},
+"a3846": {
+"s": "book_chuck_ready"
+},
+"a3850": {
+"s": "blast_furnace_npc_air_pump"
+},
+"a3851": {
+"s": "blast_furnace_npc_conveyer_cycle"
+},
+"a3852": {
+"s": "battleaxe_crush"
+},
+"a3854": {
+"s": "rc_zmi_runner"
+},
+"a3858": {
+"s": "slayer_tots_charge_toxic"
+},
+"a3859": {
+"s": "easter07_flapping_emote"
+},
+"a3864": {
+"s": "teleport_scroll_open"
+},
+"a3865": {
+"s": "arceuus_necromancy_anim"
+},
+"a3866": {
+"s": "human_mining_black_pickaxe_wall"
+},
+"a3867": {
+"s": "teleport_rune_human"
+},
+"a3869": {
+"s": "teleport_cabbage_human"
+},
+"a3872": {
+"s": "teleport_nardah_human"
+},
+"a3873": {
+"s": "human_mining_black_pickaxe"
+},
+"a3874": {
+"s": "teleport_slime_human"
+},
+"a3926": {
+"s": "pest_void_knight_casting"
+},
+"a3931": {
+"s": "pest_repair"
+},
+"a3945": {
+"s": "human_wilderness_portal"
+},
+"a3950": {
+"s": "qip_cook_milkmaid"
+},
+"a3970": {
+"s": "swan_infinitedeath"
+},
+"a3971": {
+"s": "swan_hammer"
+},
+"a3972": {
+"s": "swan_pot_open"
+},
+"a3973": {
+"s": "swan_machine_use"
+},
+"a3996": {
+"s": "elemental_equip_left_human_ready"
+},
+"a3997": {
+"s": "qip_cook_milkmaid_walk"
+},
+"a3999": {
+"s": "grab_evil_twin_in_claw_ready"
+},
+"a4001": {
+"s": "grab_evil_twin_getting_grab"
+},
+"a4003": {
+"s": "grab_evil_twin_falling"
+},
+"a4004": {
+"s": "grab_evil_twin_reaching_control"
+},
+"a4017": {
+"s": "restless_skeleton_get_up"
+},
+"a4018": {
+"s": "restless_ghost_vanish"
+},
+"a4019": {
+"s": "restless_ghost_appear"
+},
+"a4023": {
+"s": "royal_human_platform_lift"
+},
+"a4024": {
+"s": "royal_human_platform_lift_reversed"
+},
+"a4028": {
+"s": "royal_human_steam_plume"
+},
+"a4029": {
+"s": "royal_human_slip_up"
+},
+"a4030": {
+"s": "royal_human_slip_fall"
+},
+"a4031": {
+"s": "royal_human_slip_up_only"
+},
+"a4036": {
+"s": "royal_show_diary"
+},
+"a4043": {
+"s": "human_use_staff_with_crystalball1_air"
+},
+"a4044": {
+"s": "human_use_staff_with_crystalball2_air"
+},
+"a4045": {
+"s": "human_use_staff_with_crystalball1_earth"
+},
+"a4046": {
+"s": "human_use_staff_with_crystalball2_earth"
+},
+"a4047": {
+"s": "human_use_staff_with_crystalball1_water"
+},
+"a4048": {
+"s": "human_use_staff_with_crystalball2_water"
+},
+"a4049": {
+"s": "human_use_staff_with_crystalball1_fire"
+},
+"a4050": {
+"s": "human_use_staff_with_crystalball2_fire"
+},
+"a4051": {
+"s": "human_use_staff_with_crystalball1_air_battlestaff"
+},
+"a4052": {
+"s": "human_use_staff_with_crystalball2_air_battlestaff"
+},
+"a4053": {
+"s": "human_use_staff_with_crystalball1_earth_battlestaff"
+},
+"a4054": {
+"s": "human_use_staff_with_crystalball2_earth_battlestaff"
+},
+"a4055": {
+"s": "human_use_staff_with_crystalball1_water_battlestaff"
+},
+"a4056": {
+"s": "human_use_staff_with_crystalball2_water_battlestaff"
+},
+"a4057": {
+"s": "human_use_staff_with_crystalball1_fire_battlestaff"
+},
+"a4058": {
+"s": "human_use_staff_with_crystalball2_fire_battlestaff"
+},
+"a4059": {
+"s": "human_use_staff_with_crystalball1_mystic_air_staff"
+},
+"a4060": {
+"s": "human_use_staff_with_crystalball2_mystic_air_staff"
+},
+"a4061": {
+"s": "human_use_staff_with_crystalball1_mystic_earth_staff"
+},
+"a4062": {
+"s": "human_use_staff_with_crystalball2_mystic_earth_staff"
+},
+"a4063": {
+"s": "human_use_staff_with_crystalball1_mystic_water_staff"
+},
+"a4064": {
+"s": "human_use_staff_with_crystalball2_mystic_water_staff"
+},
+"a4065": {
+"s": "human_use_staff_with_crystalball1_mystic_fire_staff"
+},
+"a4066": {
+"s": "human_use_staff_with_crystalball2_mystic_fire_staff"
+},
+"a4067": {
+"s": "poh_create_magic_tablet"
+},
+"a4068": {
+"s": "poh_create_magic_tablet_withstaff"
+},
+"a4069": {
+"s": "poh_smash_magic_tablet"
+},
+"a4071": {
+"s": "poh_absorb_tablet_teleport"
+},
+"a4073": {
+"s": "chair_sit_ready_chair1"
+},
+"a4074": {
+"s": "chair_ready_diagonal_chair1"
+},
+"a4075": {
+"s": "chair_sit_ready_chair2"
+},
+"a4076": {
+"s": "chair_ready_diagonal_chair2"
+},
+"a4077": {
+"s": "chair_sit_ready_chair3"
+},
+"a4078": {
+"s": "chair_ready_diagonal_chair3"
+},
+"a4079": {
+"s": "chair_sit_ready_rocking_chair3"
+},
+"a4080": {
+"s": "chair_ready_diagonal_rocking_chair3"
+},
+"a4081": {
+"s": "chair_sit_ready_chair4"
+},
+"a4082": {
+"s": "chair_ready_diagonal_chair4"
+},
+"a4083": {
+"s": "chair_sit_ready_chair5"
+},
+"a4084": {
+"s": "chair_ready_diagonal_chair5"
+},
+"a4085": {
+"s": "chair_sit_ready_chair6"
+},
+"a4086": {
+"s": "chair_ready_diagonal_chair6"
+},
+"a4087": {
+"s": "chair_sit_ready_chair7"
+},
+"a4088": {
+"s": "chair_ready_diagonal_chair7"
+},
+"a4089": {
+"s": "chair_sit_ready_diningchairs_1"
+},
+"a4090": {
+"s": "chair_eat_diningchairs_1"
+},
+"a4091": {
+"s": "chair_sit_ready_diningchairs_2"
+},
+"a4092": {
+"s": "chair_eat_diningchairs_2"
+},
+"a4093": {
+"s": "chair_sit_ready_diningchairs_3"
+},
+"a4094": {
+"s": "chair_eat_diningchairs_3"
+},
+"a4095": {
+"s": "chair_sit_ready_diningchairs_4"
+},
+"a4096": {
+"s": "chair_eat_diningchairs_4"
+},
+"a4097": {
+"s": "chair_sit_ready_diningchairs_5"
+},
+"a4098": {
+"s": "chair_eat_diningchairs_5"
+},
+"a4099": {
+"s": "chair_sit_ready_diningchairs_6"
+},
+"a4100": {
+"s": "chair_eat_diningchairs_6"
+},
+"a4101": {
+"s": "chair_sit_ready_diningchairs_7"
+},
+"a4102": {
+"s": "chair_eat_diningchairs_7"
+},
+"a4103": {
+"s": "chair_sit"
+},
+"a4104": {
+"s": "chair_sit_diagonal_right"
+},
+"a4105": {
+"s": "chair_get_up"
+},
+"a4106": {
+"s": "chair_get_up_diagonal_right"
+},
+"a4107": {
+"s": "chair_sit_ready_stool_1"
+},
+"a4108": {
+"s": "chair_sit_ready_stool_2"
+},
+"a4109": {
+"s": "human_use_workbench_stool_1"
+},
+"a4110": {
+"s": "human_use_workbench_stool_2"
+},
+"a4111": {
+"s": "chair_sit_ready_throne_1"
+},
+"a4112": {
+"s": "chair_sit_ready_throne_2"
+},
+"a4113": {
+"s": "chair_sit_ready_throne_3"
+},
+"a4114": {
+"s": "chair_sit_ready_throne_4"
+},
+"a4115": {
+"s": "chair_sit_ready_throne_5"
+},
+"a4116": {
+"s": "chair_sit_ready_throne_6"
+},
+"a4117": {
+"s": "chair_sit_ready_throne_7"
+},
+"a4136": {
+"s": "human_sit_eat_diag"
+},
+"a4141": {
+"s": "chair_eat_chair1"
+},
+"a4142": {
+"s": "chair_eat_diagonal_chair1"
+},
+"a4143": {
+"s": "chair_eat_chair2"
+},
+"a4144": {
+"s": "chair_eat_diagonal_chair2"
+},
+"a4145": {
+"s": "chair_eat_chair3"
+},
+"a4146": {
+"s": "chair_eat_diagonal_chair3"
+},
+"a4147": {
+"s": "chair_eat_chair4"
+},
+"a4148": {
+"s": "chair_eat_diagonal_chair4"
+},
+"a4149": {
+"s": "chair_eat_chair5"
+},
+"a4150": {
+"s": "chair_eat_diagonal_chair5"
+},
+"a4151": {
+"s": "chair_eat_chair6"
+},
+"a4152": {
+"s": "chair_eat_diagonal_chair6"
+},
+"a4153": {
+"s": "chair_eat_chair7"
+},
+"a4154": {
+"s": "chair_eat_diagonal_chair7"
+},
+"a4166": {
+"s": "warguild_animate"
+},
+"a4167": {
+"s": "warguild_animate_reverse"
+},
+"a4168": {
+"s": "warguild_blunt_def"
+},
+"a4169": {
+"s": "warguild_spike_def"
+},
+"a4170": {
+"s": "warguild_blade_def"
+},
+"a4171": {
+"s": "warguild_mage_def"
+},
+"a4172": {
+"s": "warguild_blunt_fail"
+},
+"a4173": {
+"s": "warguild_spike_fail"
+},
+"a4174": {
+"s": "warguild_blade_fail"
+},
+"a4175": {
+"s": "warguild_mage_fail"
+},
+"a4177": {
+"s": "warguild_parry_defend"
+},
+"a4178": {
+"s": "balance_walk"
+},
+"a4179": {
+"s": "balance_ready"
+},
+"a4180": {
+"s": "balance_pickup"
+},
+"a4181": {
+"s": "standing_shot"
+},
+"a4182": {
+"s": "running_shot"
+},
+"a4183": {
+"s": "spinning_shot"
+},
+"a4184": {
+"s": "ref_duck"
+},
+"a4185": {
+"s": "dust_hands_play"
+},
+"a4188": {
+"s": "barrel_fall_play"
+},
+"a4190": {
+"s": "mcannon_hammer_anim"
+},
+"a4191": {
+"s": "quest_lunar_stand_from_face_down"
+},
+"a4192": {
+"s": "dttd_player_through_crack"
+},
+"a4193": {
+"s": "dttd_carrying_crate_ready"
+},
+"a4194": {
+"s": "dttd_carrying_crate_walk"
+},
+"a4195": {
+"s": "dttd_bend_to_listen_at_door"
+},
+"a4196": {
+"s": "dttd_bent_to_listen_at_door_idle"
+},
+"a4197": {
+"s": "dttd_standing_after_listen_at_door"
+},
+"a4198": {
+"s": "dttd_player_stab_bone_dagger"
+},
+"a4199": {
+"s": "dttd_player_fire_bone_crossbow"
+},
+"a4200": {
+"s": "dttd_ham_cut_scene_death"
+},
+"a4207": {
+"s": "dttd_ham_guard_pointing"
+},
+"a4208": {
+"s": "dttd_ham_meeting_ready"
+},
+"a4209": {
+"s": "dttd_ham_meeting_toasting"
+},
+"a4226": {
+"s": "xbows_human_walk_f"
+},
+"a4227": {
+"s": "xbows_human_walk_b"
+},
+"a4228": {
+"s": "xbows_human_run"
+},
+"a4230": {
+"s": "xbows_human_fire_and_reload"
+},
+"a4238": {
+"s": "brew_use_barley"
+},
+"a4250": {
+"s": "brew_bitternut_human_caught"
+},
+"a4254": {
+"s": "brew_human_steam_pump"
+},
+"a4255": {
+"s": "brew_bucket_throw"
+},
+"a4256": {
+"s": "brew_jimmy_walk"
+},
+"a4257": {
+"s": "brew_jimmy_ready"
+},
+"a4258": {
+"s": "brew_fire_starter"
+},
+"a4275": {
+"s": "emote_slap_head"
+},
+"a4276": {
+"s": "emote_lightbulb"
+},
+"a4278": {
+"s": "emote_stampfeet"
+},
+"a4280": {
+"s": "emote_panic_flap"
+},
+"a4282": {
+"s": "sos_security_door_drag"
+},
+"a4283": {
+"s": "sos_security_door_appear"
+},
+"a4285": {
+"s": "qip_imp_catcher_wizard"
+},
+"a4316": {
+"s": "human_fairy2_kneel_and_pour"
+},
+"a4329": {
+"s": "human_drink_red_rum"
+},
+"a4330": {
+"s": "human_drink_blue_rum"
+},
+"a4340": {
+"s": "urn_search"
+},
+"a4341": {
+"s": "urn_search_bit"
+},
+"a4342": {
+"s": "urn_search_success"
+},
+"a4343": {
+"s": "ntk_tomb_search"
+},
+"a4344": {
+"s": "ntk_tomb_push_loop"
+},
+"a4345": {
+"s": "ntk_tomb_open"
+},
+"a4348": {
+"s": "mixing_dyes_red+blue"
+},
+"a4349": {
+"s": "mixing_dyes_red+yellow"
+},
+"a4350": {
+"s": "mixing_dyes_blue+yellow"
+},
+"a4352": {
+"s": "aggie_dye_making"
+},
+"a4365": {
+"s": "quest_lunar_ejector_thrown"
+},
+"a4366": {
+"s": "quest_lunar_falling_on_platform"
+},
+"a4367": {
+"s": "quest_lunar_landing_on_face"
+},
+"a4368": {
+"s": "quest_lunar_look_high_lantern"
+},
+"a4369": {
+"s": "quest_lunar_look_low_lantern"
+},
+"a4370": {
+"s": "quest_lunar_floating_mirror_look"
+},
+"a4371": {
+"s": "quest_lunar_watering_plants"
+},
+"a4378": {
+"s": "moonclan_staff_cast"
+},
+"a4379": {
+"s": "quest_luna_cast_magic"
+},
+"a4380": {
+"s": "quest_lunar_dreamland_jump_hurdle"
+},
+"a4381": {
+"s": "quest_lunar_dreamland_jump_hurdle_shock"
+},
+"a4382": {
+"s": "quest_lunar_dreamland_hurdle_shock_spotanimation"
+},
+"a4400": {
+"s": "lunar_scratch"
+},
+"a4401": {
+"s": "lunar_telescope"
+},
+"a4402": {
+"s": "lunar_hand_hit"
+},
+"a4406": {
+"s": "quest_lunar_staff_ruins"
+},
+"a4409": {
+"s": "quest_lunar_spell_cast_spell_on_group"
+},
+"a4411": {
+"s": "quest_lunar_pushing_magic_animation"
+},
+"a4412": {
+"s": "lunar_human_magic_summon1"
+},
+"a4413": {
+"s": "lunar_human_magic_summon2"
+},
+"a4424": {
+"s": "human_moonclan_ready"
+},
+"a4425": {
+"s": "human_moonclan_turnonspot"
+},
+"a4426": {
+"s": "human_moonclan_walk_f"
+},
+"a4427": {
+"s": "human_moonclan_walk_b"
+},
+"a4428": {
+"s": "human_moonclan_walk_l"
+},
+"a4429": {
+"s": "human_moonclan_walk_r"
+},
+"a4430": {
+"s": "human_moonclan_run"
+},
+"a4432": {
+"s": "quest_lunar_cure_plant"
+},
+"a4433": {
+"s": "human_ogre_fletching"
+},
+"a4434": {
+"s": "area_harmless_ear_cover"
+},
+"a4435": {
+"s": "human_climbing_loop"
+},
+"a4436": {
+"s": "xbows_fletching_wood_bronze"
+},
+"a4437": {
+"s": "xbows_fletching_oak_blurite"
+},
+"a4438": {
+"s": "xbows_fletching_willow_iron"
+},
+"a4439": {
+"s": "xbows_fletching_teak_steel"
+},
+"a4440": {
+"s": "xbows_fletching_maple_mithril"
+},
+"a4441": {
+"s": "xbows_fletching_mahogany_adamantite"
+},
+"a4442": {
+"s": "xbows_fletching_yew_runite"
+},
+"a4455": {
+"s": "xbows_human_fire_and_climb_grapple"
+},
+"a4456": {
+"s": "xbows_human_climb_grapple_uphill"
+},
+"a4457": {
+"s": "xbows_human_climb_grapple_downhill"
+},
+"a4458": {
+"s": "xbows_human_hook_grapple_to_rock_part1"
+},
+"a4459": {
+"s": "xbows_human_hook_grapple_to_rock_part2"
+},
+"a4460": {
+"s": "xbows_human_shoot_grapple_up_cliff"
+},
+"a4462": {
+"s": "human_xbow_enchant_arrowtip"
+},
+"a4464": {
+"s": "xbows_karamja_north_swimming_anim"
+},
+"a4465": {
+"s": "xbows_karamja_south_swimming_anim"
+},
+"a4466": {
+"s": "xbows_lumbridge_east_swimming_anim"
+},
+"a4467": {
+"s": "xbows_lumbridge_west_swimming_anim"
+},
+"a4468": {
+"s": "xbows_water_obelisk_swimming_anim"
+},
+"a4470": {
+"s": "xbows_fletching_pearl"
+},
+"a4471": {
+"s": "quest_ahoy_human_filling_bucket"
+},
+"a4480": {
+"s": "sang_mining_wall_infernal_pickaxe"
+},
+"a4481": {
+"s": "human_mining_infernal_pickaxe_wall"
+},
+"a4482": {
+"s": "human_mining_infernal_pickaxe"
+},
+"a4483": {
+"s": "human_mining_infernal_pickaxe_noreachforward"
+},
+"a4503": {
+"s": "human_inquisitors_mace_crush"
+},
+"a4504": {
+"s": "human_nightmare_staff_ready"
+},
+"a4505": {
+"s": "human_nightmare_staff_crush"
+},
+"a4506": {
+"s": "human_turn_iron_winch"
+},
+"a4511": {
+"s": "smouderstone_charge_axe"
+},
+"a4512": {
+"s": "smouderstone_recharge_axe"
+},
+"a4513": {
+"s": "smouderstone_charge_pickaxe"
+},
+"a4514": {
+"s": "smouderstone_recharge_pickaxe"
+},
+"a4519": {
+"s": "keykeeper"
+},
+"a4540": {
+"s": "aluft_player_handing_over"
+},
+"a4544": {
+"s": "aluft_human_plant_teleport"
+},
+"a4546": {
+"s": "aluft_human_plant_teleport_revers"
+},
+"a4547": {
+"s": "aluft_human_activate_seed_pod"
+},
+"a4549": {
+"s": "reading_dossier"
+},
+"a4551": {
+"s": "exploding_dossier"
+},
+"a4552": {
+"s": "bkf_bent_to_listen_at_door_idle"
+},
+"a4553": {
+"s": "bkf_throw_cabbage"
+},
+"a4558": {
+"s": "eyeglo_singing_bowl_human"
+},
+"a4581": {
+"s": "eyeglo_reaching_for_machine_controls"
+},
+"a4586": {
+"s": "eyeglo_mind_meld_player"
+},
+"a4591": {
+"s": "xbows_human_ready"
+},
+"a4592": {
+"s": "qip_digisite_rockpick_anim"
+},
+"a4593": {
+"s": "qip_digsite_panning_01"
+},
+"a4594": {
+"s": "qip_digsite_panning_02"
+},
+"a4597": {
+"s": "demon_silverlight_open"
+},
+"a4598": {
+"s": "demon_silverlight_take"
+},
+"a4602": {
+"s": "qip_ds_bones_wizard_anim"
+},
+"a4603": {
+"s": "qip_ds_wally_cutscene"
+},
+"a4604": {
+"s": "qip_ds_recieving_silverlight"
+},
+"a4606": {
+"s": "qip_ds_presenting_silverlight_start"
+},
+"a4607": {
+"s": "qip_ds_presenting_sword_middle"
+},
+"a4608": {
+"s": "qip_ds_presenting_sword_end"
+},
+"a4614": {
+"s": "qip_ds_attaining_crystalball"
+},
+"a4615": {
+"s": "qip_ds_returning_crystalball"
+},
+"a4616": {
+"s": "qip_ds_reading_crystalball"
+},
+"a4617": {
+"s": "qip_ds_dark_wizard_chanting"
+},
+"a4626": {
+"s": "qip_ds_sneaky_walk"
+},
+"a4646": {
+"s": "human_ape_idle"
+},
+"a4682": {
+"s": "human_ape_walk_f"
+},
+"a4709": {
+"s": "myq3_mining_wall"
+},
+"a4710": {
+"s": "myq3_mining_ready"
+},
+"a4712": {
+"s": "myq3_citizen_huddled"
+},
+"a4713": {
+"s": "myq3_citizen_look_out"
+},
+"a4718": {
+"s": "myq3_vanstrom_klause_special_punch_player_knockout"
+},
+"a4719": {
+"s": "myq3_vanstrom_klause_player_regaining_conciousness"
+},
+"a4720": {
+"s": "myq3_area_sanguine_outer_wall_climb"
+},
+"a4721": {
+"s": "myq3_double_square_jump"
+},
+"a4722": {
+"s": "myq3_shelf_climb"
+},
+"a4723": {
+"s": "myq3_breached_wall_crossing_first"
+},
+"a4724": {
+"s": "myq3_breached_wall_crossing_second"
+},
+"a4726": {
+"s": "myq3_ready_to_crawl_crawl_crawl_to_ready"
+},
+"a4727": {
+"s": "myq3_outcrop_wall_climb"
+},
+"a4728": {
+"s": "myq3_outcrop_wall_slide_down"
+},
+"a4731": {
+"s": "myq3_player_teleport_spell"
+},
+"a4750": {
+"s": "myq3_stamp"
+},
+"a4751": {
+"s": "emote_air_guitar"
+},
+"a4757": {
+"s": "sang_repair_boat"
+},
+"a4758": {
+"s": "sang_crawling_ready"
+},
+"a4759": {
+"s": "sang_crawling"
+},
+"a4760": {
+"s": "sang_mining_wall_rune_pickaxe"
+},
+"a4761": {
+"s": "sang_mining_wall_bronze_pickaxe"
+},
+"a4762": {
+"s": "sang_mining_wall_iron_pickaxe"
+},
+"a4763": {
+"s": "sang_mining_wall_steel_pickaxe"
+},
+"a4764": {
+"s": "sang_mining_wall_adamant_pickaxe"
+},
+"a4765": {
+"s": "sang_mining_wall_mithril_pickaxe"
+},
+"a4766": {
+"s": "sang_mining_wall_dragon_pickaxe"
+},
+"a4771": {
+"s": "myq3_human_neck_bitten"
+},
+"a4772": {
+"s": "myq3_human_tightrope"
+},
+"a4779": {
+"s": "slug2_walk_stage_one"
+},
+"a4780": {
+"s": "slug2_human_rocking"
+},
+"a4785": {
+"s": "seaslug_falling"
+},
+"a4786": {
+"s": "seaslug_boat_repair"
+},
+"a4787": {
+"s": "seaslug_water_in"
+},
+"a4788": {
+"s": "seaslug_water_ready"
+},
+"a4789": {
+"s": "seaslug_ken_leap"
+},
+"a4790": {
+"s": "seaslug_water_out"
+},
+"a4791": {
+"s": "seaslug_torch_possessed"
+},
+"a4793": {
+"s": "seaslug_torch_slug"
+},
+"a4795": {
+"s": "seaslug_controls_right"
+},
+"a4797": {
+"s": "seaslug_controls_left"
+},
+"a4804": {
+"s": "seaslug_human_kick"
+},
+"a4805": {
+"s": "seaslug_ready_to_crawl_crawl_crawl_to_ready"
+},
+"a4806": {
+"s": "seaslug_human_waving"
+},
+"a4807": {
+"s": "seaslug_grab_n_destroy"
+},
+"a4809": {
+"s": "seaslug_player_drying_sticks"
+},
+"a4824": {
+"s": "slug2_walk_stage_two"
+},
+"a4825": {
+"s": "slug2_ready_stage_one"
+},
+"a4826": {
+"s": "slug2_human_blob_stuck"
+},
+"a4834": {
+"s": "slug2_human_handing_over"
+},
+"a4835": {
+"s": "slug2_human_stumble_back"
+},
+"a4838": {
+"s": "slug2_sir_tiffy_drink_tea"
+},
+"a4839": {
+"s": "slug2_crystal_ball_scan"
+},
+"a4841": {
+"s": "slug2_death_blow"
+},
+"a4847": {
+"s": "aide_drawing_chalk_circle"
+},
+"a4850": {
+"s": "aide_sitting_down_crosslegged"
+},
+"a4851": {
+"s": "aide_sitting_crosslegged_ready"
+},
+"a4852": {
+"s": "aide_standing_up"
+},
+"a4853": {
+"s": "aide_player_getting_book"
+},
+"a4855": {
+"s": "aide_reciting_incantation"
+},
+"a4857": {
+"s": "aide_player_teleporting"
+},
+"a4859": {
+"s": "glassblowing_ready"
+},
+"a4861": {
+"s": "elem1_qip_turn_valve"
+},
+"a4862": {
+"s": "elem1_qip_fill_bowl"
+},
+"a4863": {
+"s": "elem1_qip_bellow_repair"
+},
+"a4884": {
+"s": "elem2_extractor_chair_whole_anim"
+},
+"a4885": {
+"s": "elem2_extractor_chair_player_electrocution"
+},
+"a4905": {
+"s": "human_elem2_corkscrew"
+},
+"a4909": {
+"s": "human_elem2_lever_3way_right"
+},
+"a4911": {
+"s": "human_elem2_lever_3way_left"
+},
+"a4937": {
+"s": "skillcapes_player_fletching_bow"
+},
+"a4939": {
+"s": "skillcapes_player_magic"
+},
+"a4941": {
+"s": "skillcapes_player_mining"
+},
+"a4943": {
+"s": "skillcapes_player_smithing"
+},
+"a4945": {
+"s": "skillcapes_player_quest_cape"
+},
+"a4947": {
+"s": "skillcapes_player_runecrafting"
+},
+"a4949": {
+"s": "skillcapes_crafting_player_anim"
+},
+"a4951": {
+"s": "skillcapes_fishing_player_anim"
+},
+"a4953": {
+"s": "skillcapes_construction_player_anim"
+},
+"a4955": {
+"s": "skillcapes_cooking_player_anim"
+},
+"a4957": {
+"s": "skillcapes_woodcutting_player_anim"
+},
+"a4959": {
+"s": "skill_cape_attack"
+},
+"a4961": {
+"s": "skill_cape_defend"
+},
+"a4963": {
+"s": "skillcape_farming"
+},
+"a4965": {
+"s": "skill_cape_thieving"
+},
+"a4967": {
+"s": "skill_cape_slayer"
+},
+"a4969": {
+"s": "skillcapes_human_herblore"
+},
+"a4971": {
+"s": "skillcapes_human_hitpoints"
+},
+"a4973": {
+"s": "skillcapes_human_range"
+},
+"a4975": {
+"s": "skillcapes_human_firemaking"
+},
+"a4977": {
+"s": "skillcapes_human_agility"
+},
+"a4979": {
+"s": "skillcapes_human_prayer"
+},
+"a4981": {
+"s": "skillcapes_human_strength"
+},
+"a5006": {
+"s": "myarm_human_players_vile"
+},
+"a5015": {
+"s": "myarm_human_bucket"
+},
+"a5037": {
+"s": "tourtrap_qip_bend_bars"
+},
+"a5038": {
+"s": "tourtrap_qip_escape_through_bars"
+},
+"a5039": {
+"s": "tourtrap_qip_climb_cliff_pt1"
+},
+"a5040": {
+"s": "tourtrap_qip_cliff_drop_pt1"
+},
+"a5041": {
+"s": "tourtrap_qip_scrabble_success"
+},
+"a5042": {
+"s": "tourtrap_qip_scrabble_fail_part1"
+},
+"a5043": {
+"s": "tourtrap_qip_climb_cliff_fail_pt1"
+},
+"a5046": {
+"s": "tourtrap_qip_cart_failure_a"
+},
+"a5047": {
+"s": "tourtrap_qip_cart_failure_b"
+},
+"a5048": {
+"s": "tourtrap_qip_cart_failure_c"
+},
+"a5049": {
+"s": "tourtrap_qip_cart_success"
+},
+"a5050": {
+"s": "tourtrap_qip_loading_barrel_a"
+},
+"a5051": {
+"s": "tourtrap_qip_loading_barrel_b"
+},
+"a5052": {
+"s": "tourtrap_qip_loading_barrel_c"
+},
+"a5054": {
+"s": "tourtrap_qip_human_winching"
+},
+"a5056": {
+"s": "tourtrap_qip_get_up_dust_off"
+},
+"a5057": {
+"s": "shove_1h"
+},
+"a5059": {
+"s": "gub_reindeer_emote"
+},
+"a5061": {
+"s": "snakeboss_blowpipe_attack"
+},
+"a5063": {
+"s": "gub_xmas_human_snowball_throw"
+},
+"a5067": {
+"s": "gub_xmas_human_snowball_making"
+},
+"a5079": {
+"s": "barbassault_turret_interact"
+},
+"a5080": {
+"s": "barbassault_stomp_egg"
+},
+"a5081": {
+"s": "barbassault_turret_ready"
+},
+"a5108": {
+"s": "human_harpoon_barbed"
+},
+"a5140": {
+"s": "zep_making_balloon"
+},
+"a5142": {
+"s": "zep_set_off_balloon"
+},
+"a5146": {
+"s": "zep_peasant_ready1"
+},
+"a5147": {
+"s": "zep_peasant_ready2"
+},
+"a5148": {
+"s": "zep_peasant_ready3"
+},
+"a5149": {
+"s": "zep_peasant_ready4"
+},
+"a5150": {
+"s": "zep_peasant_walk1"
+},
+"a5151": {
+"s": "zep_peasant_walk2"
+},
+"a5152": {
+"s": "zep_peasant_walk3"
+},
+"a5153": {
+"s": "zep_peasant_walk4"
+},
+"a5155": {
+"s": "zep_fill_sandbag"
+},
+"a5158": {
+"s": "skillcapes_human_hunting"
+},
+"a5160": {
+"s": "human_falconer_ready"
+},
+"a5161": {
+"s": "human_falconer_turnonspot"
+},
+"a5162": {
+"s": "human_falconer_attack"
+},
+"a5163": {
+"s": "human_falconer_defend"
+},
+"a5164": {
+"s": "human_falconer_walk_f"
+},
+"a5165": {
+"s": "human_falconer_walk_b"
+},
+"a5166": {
+"s": "human_falconer_walk_l"
+},
+"a5167": {
+"s": "human_falconer_walk_r"
+},
+"a5168": {
+"s": "human_falconer_run"
+},
+"a5206": {
+"s": "human_priority_stumble_back"
+},
+"a5207": {
+"s": "human_hunting_dismantle_net"
+},
+"a5208": {
+"s": "human_laytrap"
+},
+"a5209": {
+"s": "human_butterflynet_swing"
+},
+"a5210": {
+"s": "swing_lasso"
+},
+"a5211": {
+"s": "hang_on_lasso"
+},
+"a5212": {
+"s": "hunting_setting_trap_small"
+},
+"a5213": {
+"s": "hunting_opening_butterfly_jar"
+},
+"a5215": {
+"s": "hunting_setting_sapling_trap"
+},
+"a5216": {
+"s": "hunting_searching_bushes"
+},
+"a5217": {
+"s": "hunting_baiting_small_traps"
+},
+"a5236": {
+"s": "hunting_teasing_animal"
+},
+"a5243": {
+"s": "human_crafting_spikedvambraces"
+},
+"a5244": {
+"s": "human_fletching_huntingbolts"
+},
+"a5245": {
+"s": "human_walkforward_salamander"
+},
+"a5246": {
+"s": "human_ready_salamander"
+},
+"a5247": {
+"s": "human_attack_salamander"
+},
+"a5248": {
+"s": "human_walkother_salamander"
+},
+"a5249": {
+"s": "human_salamander_tar_grind"
+},
+"a5250": {
+"s": "hunting_noose_walk_f"
+},
+"a5251": {
+"s": "hunting_noose_walk_b"
+},
+"a5252": {
+"s": "hunting_noose_turnonspot"
+},
+"a5253": {
+"s": "hunting_noose_run"
+},
+"a5254": {
+"s": "hunting_noose_ready"
+},
+"a5255": {
+"s": "hunting_noose_catch"
+},
+"a5256": {
+"s": "hunting_noose_polar"
+},
+"a5257": {
+"s": "hunting_noose_desert"
+},
+"a5258": {
+"s": "hunting_noose_jungle"
+},
+"a5259": {
+"s": "hunting_noose_wood"
+},
+"a5283": {
+"s": "dragon_claws"
+},
+"a5293": {
+"s": "eaglepeak_stumbleback"
+},
+"a5298": {
+"s": "eaglepeak_stumble_fall"
+},
+"a5299": {
+"s": "eaglepeak_winch"
+},
+"a5300": {
+"s": "eaglepeak_feeder"
+},
+"a5311": {
+"s": "eaglepeak_desert_boulder_push"
+},
+"a5312": {
+"s": "trail_bow_emote"
+},
+"a5313": {
+"s": "trail_yawn_emote"
+},
+"a5315": {
+"s": "trail_angry_emote"
+},
+"a5316": {
+"s": "trail_dance_emote"
+},
+"a5349": {
+"s": "hunting_noose_razorback"
+},
+"a5352": {
+"s": "qip_watchtower_wizard_relic"
+},
+"a5354": {
+"s": "qip_watchtower_read_scroll"
+},
+"a5355": {
+"s": "qip_watchtower_double_square_jump"
+},
+"a5361": {
+"s": "qip_watchtower_pour_vial"
+},
+"a5362": {
+"s": "qip_watchtower_getup"
+},
+"a5363": {
+"s": "anma_human_ready_sack"
+},
+"a5364": {
+"s": "anma_human_walk_sack"
+},
+"a5365": {
+"s": "anma_hammer_iron"
+},
+"a5370": {
+"s": "anma_ghost_ready"
+},
+"a5371": {
+"s": "anma_ghost_ready_sack_empty"
+},
+"a5372": {
+"s": "anma_ghost_walk"
+},
+"a5373": {
+"s": "anma_ghost_walk_sack_empty"
+},
+"a5374": {
+"s": "anma_ghost_ready_sack_full"
+},
+"a5375": {
+"s": "anma_ghost_walk_sack_full"
+},
+"a5376": {
+"s": "anma_ghost_grab_chicken"
+},
+"a5377": {
+"s": "anma_ghost_chase_chicken"
+},
+"a5378": {
+"s": "anma_ghost_confused"
+},
+"a5379": {
+"s": "anma_wear_amulet"
+},
+"a5383": {
+"s": "human_woodcutting_blessed_axe"
+},
+"a5384": {
+"s": "human_woodcutting_blessed_axe_miss"
+},
+"a5400": {
+"s": "barbassault_vial_scoop"
+},
+"a5407": {
+"s": "barbassault_drink_from_spring"
+},
+"a5416": {
+"s": "barbassault_trap_door_build"
+},
+"a5417": {
+"s": "barbassault_cave_barricade_build"
+},
+"a5418": {
+"s": "barbassault_cave_barricade_smash"
+},
+"a5419": {
+"s": "barbassault_player_vending_arm_pull"
+},
+"a5428": {
+"s": "barbassault_egg_cannon_human_fire"
+},
+"a5436": {
+"s": "barbassault_human_use_horn"
+},
+"a5438": {
+"s": "anma_human_walk_sack_b"
+},
+"a5439": {
+"s": "anma_human_sack_attack"
+},
+"a5440": {
+"s": "anma_human_sack_kick"
+},
+"a5441": {
+"s": "anma_human_sack_block"
+},
+"a5442": {
+"s": "contact_extinguish_light"
+},
+"a5443": {
+"s": "contact_offensive_spell"
+},
+"a5444": {
+"s": "contact_summon_swarm"
+},
+"a5471": {
+"s": "osman_limp_forward"
+},
+"a5472": {
+"s": "osman_limp_backward"
+},
+"a5473": {
+"s": "osman_limp_left"
+},
+"a5474": {
+"s": "osman_limp_right"
+},
+"a5475": {
+"s": "osman_ready_limp"
+},
+"a5476": {
+"s": "contact_fall"
+},
+"a5524": {
+"s": "skeleton_update_human_become_skeleton"
+},
+"a5525": {
+"s": "skeleton_update_skeleton_become_skeleton"
+},
+"a5602": {
+"s": "lotr_human_walk_f"
+},
+"a5608": {
+"s": "lotr_tarn_razorlor_human_summon_spell"
+},
+"a5609": {
+"s": "lotr_tarn_razorlor_change_to_mutant_part1"
+},
+"a5611": {
+"s": "lotr_tarn_razorlor_change_to_mutant_part2"
+},
+"a5620": {
+"s": "lotr_tarn_human_mutant_to_ghost_transform"
+},
+"a5633": {
+"s": "surok_zaff_spell_casting"
+},
+"a5637": {
+"s": "lotr_enchant_amulet_player_anim"
+},
+"a5714": {
+"s": "peng_human_transmogrify"
+},
+"a5716": {
+"s": "peng_human_detransmogrify"
+},
+"a5718": {
+"s": "peng_larry_hide"
+},
+"a5746": {
+"s": "peng_human_shovel_snow"
+},
+"a5752": {
+"s": "wake_up_ready"
+},
+"a5753": {
+"s": "barb_assault_egg_place"
+},
+"a5754": {
+"s": "human_woodcrafting_hammer"
+},
+"a5756": {
+"s": "human_woodcrafting_knife"
+},
+"a5759": {
+"s": "human_juggling"
+},
+"a5760": {
+"s": "fris_human_jig"
+},
+"a5761": {
+"s": "human_fris_skip"
+},
+"a5762": {
+"s": "human_fris_talk"
+},
+"a5763": {
+"s": "fris_human_pie"
+},
+"a5776": {
+"s": "fris_human_dead_king_reach"
+},
+"a5777": {
+"s": "fris_human_dead_king_hold_aloft"
+},
+"a5778": {
+"s": "fris_human_dead_king_hold_aloft_short"
+},
+"a5796": {
+"s": "100_osman_fountain_drink"
+},
+"a5799": {
+"s": "fai_varrock_brooming"
+},
+"a5800": {
+"s": "fai_varrock_broom_ready"
+},
+"a5812": {
+"s": "shadow_maj_severed_leg_human_throw"
+},
+"a5814": {
+"s": "tol_lazy_builder01"
+},
+"a5815": {
+"s": "tol_lazy_builder02"
+},
+"a5816": {
+"s": "tol_lazy_builder03"
+},
+"a5817": {
+"s": "tol_lazy_builder03_north"
+},
+"a5818": {
+"s": "tol_lazy_builder04"
+},
+"a5819": {
+"s": "tol_player_rummage01"
+},
+"a5821": {
+"s": "tol_player_whistle01"
+},
+"a5822": {
+"s": "tol_mage_walk01"
+},
+"a5823": {
+"s": "tol_mage_ready01"
+},
+"a5827": {
+"s": "tol_player_drink_tea01"
+},
+"a5845": {
+"s": "tol_player_whistle_beckon"
+},
+"a5846": {
+"s": "tol_player_fix_machine"
+},
+"a5860": {
+"s": "brain_robbery_player_pull_statue"
+},
+"a5862": {
+"s": "brain_player_gas_death"
+},
+"a5863": {
+"s": "brain_player_blow_whistle"
+},
+"a5864": {
+"s": "brain_player_pray"
+},
+"a5865": {
+"s": "brain_player_anchor_attack"
+},
+"a5866": {
+"s": "brain_player_anchor_defend"
+},
+"a5867": {
+"s": "brain_player_anchor_walk"
+},
+"a5868": {
+"s": "brain_player_anchor_run"
+},
+"a5869": {
+"s": "brain_player_anchor_ready"
+},
+"a5870": {
+"s": "brain_player_anchor_special_attack"
+},
+"a5907": {
+"s": "brain_stairs_fix"
+},
+"a6063": {
+"s": "dorgesh_light_change_human"
+},
+"a6064": {
+"s": "dorgesh_artifact_spell_human"
+},
+"a6066": {
+"s": "dorgesh_xbow_launch"
+},
+"a6067": {
+"s": "dorgesh_xbow_swing"
+},
+"a6068": {
+"s": "dorgesh_xbow_swing_fail"
+},
+"a6075": {
+"s": "dorgesh_magic_scan_ready"
+},
+"a6076": {
+"s": "dorgesh_magic_scan_walk"
+},
+"a6083": {
+"s": "molanisk_player_ring_bell"
+},
+"a6085": {
+"s": "tbw_cleanup_player_hack_opal"
+},
+"a6086": {
+"s": "tbw_cleanup_player_hack_jade"
+},
+"a6087": {
+"s": "tbw_cleanup_player_hack_redtopaz"
+},
+"a6095": {
+"s": "stab_wolbanedagger"
+},
+"a6096": {
+"s": "surok_surok_document_burning"
+},
+"a6098": {
+"s": "surok_king_roald_collapse"
+},
+"a6099": {
+"s": "surok_king_roald_new_collapse"
+},
+"a6100": {
+"s": "surok_king_roald_impact"
+},
+"a6101": {
+"s": "surok_king_roald_attack"
+},
+"a6102": {
+"s": "surok_player_pickaxe_swing"
+},
+"a6103": {
+"s": "surok_player_climbing_into_tunnel"
+},
+"a6104": {
+"s": "surok_player_rune_combine"
+},
+"a6106": {
+"s": "fai_varrock_bench_sit"
+},
+"a6108": {
+"s": "human_mining_black_pickaxe_noreachforward"
+},
+"a6109": {
+"s": "sang_mining_wall_black_pickaxe"
+},
+"a6111": {
+"s": "rabbit_emote"
+},
+"a6112": {
+"s": "olaf2_undead_walk"
+},
+"a6113": {
+"s": "olaf2_undead_ready"
+},
+"a6118": {
+"s": "olaf2_brine_sabre_special"
+},
+"a6122": {
+"s": "olaf2_head_hit"
+},
+"a6124": {
+"s": "olaf2_fall_off_barrel"
+},
+"a6128": {
+"s": "olaf2_undead_sword_lunge"
+},
+"a6129": {
+"s": "olaf2_undead_sword_def"
+},
+"a6130": {
+"s": "olaf2_human_boulder_push_side"
+},
+"a6131": {
+"s": "olaf2_human_boulder_push"
+},
+"a6132": {
+"s": "wild_ditch_jump"
+},
+"a6143": {
+"s": "slice_ham_agent_arrow_launch"
+},
+"a6146": {
+"s": "slice_player_thrown_out_anim"
+},
+"a6147": {
+"s": "slice_player_mace_special_attack"
+},
+"a6198": {
+"s": "slice_player_hide_stand"
+},
+"a6209": {
+"s": "slice_player_untie_zanik"
+},
+"a6213": {
+"s": "slice_player_train_blast_past"
+},
+"a6217": {
+"s": "vm_player_use_specimen_brush"
+},
+"a6268": {
+"s": "human_ape_walk_l"
+},
+"a6275": {
+"s": "human_ape_walk_r"
+},
+"a6276": {
+"s": "human_ape_walk_b"
+},
+"a6277": {
+"s": "human_ape_run"
+},
+"a6278": {
+"s": "human_ape_attack"
+},
+"a6279": {
+"s": "human_ape_defend"
+},
+"a6280": {
+"s": "dream_cyrisus_unconscious"
+},
+"a6281": {
+"s": "dream_cyrisus_barely_conscious_transition"
+},
+"a6282": {
+"s": "dream_cyrisus_barely_conscious"
+},
+"a6283": {
+"s": "dream_cyrisus_sit_up_transition"
+},
+"a6284": {
+"s": "dream_cyrisus_sitting_up"
+},
+"a6285": {
+"s": "dream_player_help_cyrisus_stand_up"
+},
+"a6286": {
+"s": "dream_cyrisus_stand_up_transition"
+},
+"a6287": {
+"s": "dream_cyrisus_admire_himself"
+},
+"a6288": {
+"s": "dream_cyrisus_recieve_food_sitting"
+},
+"a6289": {
+"s": "dream_player_feed_cyrisus_sitting"
+},
+"a6290": {
+"s": "dream_player_feed_cyrisus_lying"
+},
+"a6291": {
+"s": "dream_player_feed_cyrisus_standing"
+},
+"a6292": {
+"s": "dream_cyrisus_recieve_food_standing"
+},
+"a6293": {
+"s": "dream_player_monsterexam_statspy"
+},
+"a6294": {
+"s": "dream_player_humidify_spell"
+},
+"a6295": {
+"s": "human_amethystcutting"
+},
+"a6296": {
+"s": "dream_player_dream_spell_ready"
+},
+"a6297": {
+"s": "human_ready_fan"
+},
+"a6298": {
+"s": "dream_player_make_plank_spell"
+},
+"a6299": {
+"s": "dream_player_spellbook_swap"
+},
+"a6300": {
+"s": "dream_crouch"
+},
+"a6301": {
+"s": "dream_cyrisus_stomp"
+},
+"a6303": {
+"s": "dream_player_hunter_box_spell"
+},
+"a6304": {
+"s": "dream_reverse_teleport"
+},
+"a6305": {
+"s": "dream_player_points"
+},
+"a6361": {
+"s": "human_woodcrafting_axe_rune"
+},
+"a6362": {
+"s": "human_woodcrafting_axe_adamant"
+},
+"a6363": {
+"s": "human_woodcrafting_axe_mithril"
+},
+"a6364": {
+"s": "human_woodcrafting_axe_black"
+},
+"a6365": {
+"s": "human_woodcrafting_axe_steel"
+},
+"a6366": {
+"s": "human_woodcrafting_axe_iron"
+},
+"a6367": {
+"s": "human_woodcrafting_axe_dragon"
+},
+"a6378": {
+"s": "fai_varrock_drunk_walk"
+},
+"a6379": {
+"s": "fai_varrock_drunk_ready"
+},
+"a6380": {
+"s": "vm_quiz_ready"
+},
+"a6381": {
+"s": "vm_quiz_lost_disappointment"
+},
+"a6382": {
+"s": "vm_quiz_celebration"
+},
+"a6383": {
+"s": "vm_display_case_ponder"
+},
+"a6384": {
+"s": "vm_painting_ponder"
+},
+"a6385": {
+"s": "vm_painting_ponder_var_1"
+},
+"a6386": {
+"s": "vm_painting_ponder_var_2"
+},
+"a6387": {
+"s": "vm_human_display_case_item_place"
+},
+"a6388": {
+"s": "vm_art_critic_walk"
+},
+"a6389": {
+"s": "vm_art_critic_ready"
+},
+"a6390": {
+"s": "vm_museum_guard_ready"
+},
+"a6391": {
+"s": "vm_museum_guard_gate"
+},
+"a6392": {
+"s": "vm_museum_guard_gate_mirrored"
+},
+"a6393": {
+"s": "vm_natural_historian_ready"
+},
+"a6394": {
+"s": "vm_natural_historian_ready_var"
+},
+"a6395": {
+"s": "vm_natural_historian_walk"
+},
+"a6396": {
+"s": "vm_natural_historian_dragon_flap"
+},
+"a6397": {
+"s": "vm_natural_historian_penguin_waddle"
+},
+"a6398": {
+"s": "vm_natural_historian_snail_antenna"
+},
+"a6399": {
+"s": "vm_natural_historian_lizard_hop"
+},
+"a6400": {
+"s": "vm_natural_historian_monkey_hop"
+},
+"a6401": {
+"s": "vm_natural_historian_snake_twist"
+},
+"a6402": {
+"s": "vm_natural_historian_mole_tunnel"
+},
+"a6403": {
+"s": "vm_natural_historian_camel_hump"
+},
+"a6404": {
+"s": "vm_natural_historian_wyvern"
+},
+"a6405": {
+"s": "vm_natural_historian_leech_twist"
+},
+"a6406": {
+"s": "vm_natural_historian_seaslug_twist"
+},
+"a6407": {
+"s": "vm_natural_historian_kalphite_queen_pincers"
+},
+"a6408": {
+"s": "vm_natural_historian_battle_tortoise"
+},
+"a6409": {
+"s": "vm_natural_historian_terror_bird"
+},
+"a6424": {
+"s": "vm_wheelbarrow_loader"
+},
+"a6425": {
+"s": "vm_wheelbarrow_loader_ready"
+},
+"a6459": {
+"s": "vm_player_use_rockpick"
+},
+"a6462": {
+"s": "vm_player_button_push"
+},
+"a6464": {
+"s": "vm_outside_gate_guard_ready"
+},
+"a6465": {
+"s": "vm_outside_gate_guard_shaking_head"
+},
+"a6468": {
+"s": "fai_varrock_limp_walk"
+},
+"a6469": {
+"s": "fai_varrock_ikov_lucien_ready"
+},
+"a6478": {
+"s": "varrock_granny_rocking"
+},
+"a6479": {
+"s": "varrock_tramp_walk"
+},
+"a6480": {
+"s": "varrock_tramp_ready"
+},
+"a6486": {
+"s": "fai_varrock_guard_walk"
+},
+"a6487": {
+"s": "fai_varrock_guard_ready"
+},
+"a6488": {
+"s": "fai_varrock_guard_defend"
+},
+"a6489": {
+"s": "fai_varrock_guard_attack"
+},
+"a6490": {
+"s": "fai_varrock_guard_death"
+},
+"a6525": {
+"s": "grim_spitting"
+},
+"a6526": {
+"s": "grim_story_telling"
+},
+"a6527": {
+"s": "grim_player_gramaphone_windup"
+},
+"a6528": {
+"s": "grim_player_kicking_gramaphone"
+},
+"a6529": {
+"s": "grim_player_shrinking"
+},
+"a6530": {
+"s": "grim_player_growing"
+},
+"a6531": {
+"s": "grim_woman_long_skirt_walk"
+},
+"a6532": {
+"s": "grim_woman_long_skirt_walk_backwards"
+},
+"a6554": {
+"s": "werewolf_update_transform_human"
+},
+"a6575": {
+"s": "human_spellcast_arceuus_teleport"
+},
+"a6584": {
+"s": "grim_farming_seed_dibbing"
+},
+"a6592": {
+"s": "ii_player_use_jar_maker"
+},
+"a6593": {
+"s": "ii_human_walk_thru_wheat_fast"
+},
+"a6594": {
+"s": "ii_human_walk_thru_wheat_mid_speed"
+},
+"a6595": {
+"s": "ii_human_walk_thru_wheat_slowly"
+},
+"a6600": {
+"s": "ii_human_dart_throw"
+},
+"a6601": {
+"s": "ii_human_teleport"
+},
+"a6603": {
+"s": "ii_human_net_run"
+},
+"a6604": {
+"s": "ii_human_net_ready"
+},
+"a6605": {
+"s": "ii_human_net_throw"
+},
+"a6606": {
+"s": "ii_human_net_throw_oldnet"
+},
+"a6607": {
+"s": "ii_human_net_walkforward"
+},
+"a6608": {
+"s": "ii_human_net_walkbackwards"
+},
+"a6609": {
+"s": "ii_human_net_walkright"
+},
+"a6610": {
+"s": "ii_human_net_walkleft"
+},
+"a6611": {
+"s": "ii_human_net_turnonspot"
+},
+"a6631": {
+"s": "dragon_slayer_qip_death1"
+},
+"a6632": {
+"s": "dragon_slayer_qip_death2"
+},
+"a6633": {
+"s": "dragon_slayer_qip_death3"
+},
+"a6634": {
+"s": "dragon_slayer_qip_skel_death"
+},
+"a6649": {
+"s": "dragon_slayer_qip_jen_scared"
+},
+"a6650": {
+"s": "dragon_slayer_qip_melzar1"
+},
+"a6651": {
+"s": "dragon_slayer_qip_melzar2"
+},
+"a6654": {
+"s": "dragon_slayer_qip_remove_head_part1"
+},
+"a6655": {
+"s": "dragon_slayer_qip_remove_head_part2"
+},
+"a6657": {
+"s": "petrock_human_ready"
+},
+"a6658": {
+"s": "petrock_human_walk"
+},
+"a6659": {
+"s": "petrock_human_walk_b"
+},
+"a6660": {
+"s": "petrock_human_running"
+},
+"a6661": {
+"s": "petrock_human_turnonspot"
+},
+"a6662": {
+"s": "petrock_human_walk_l"
+},
+"a6663": {
+"s": "petrock_human_walk_r"
+},
+"a6664": {
+"s": "petrock_human_stay"
+},
+"a6665": {
+"s": "petrock_human_stick"
+},
+"a6671": {
+"s": "xbows_stringing_crossbow_bronze"
+},
+"a6672": {
+"s": "xbows_stringing_crossbow_blurite"
+},
+"a6673": {
+"s": "xbows_stringing_crossbow_iron"
+},
+"a6674": {
+"s": "xbows_stringing_crossbow_steel"
+},
+"a6675": {
+"s": "xbows_stringing_crossbow_mithril"
+},
+"a6676": {
+"s": "xbows_stringing_crossbow_adamantite"
+},
+"a6677": {
+"s": "xbows_stringing_crossbow_runite"
+},
+"a6678": {
+"s": "stringing_shortbow"
+},
+"a6679": {
+"s": "stringing_oak_shortbow"
+},
+"a6680": {
+"s": "stringing_willow_shortbow"
+},
+"a6681": {
+"s": "stringing_maple_shortbow"
+},
+"a6682": {
+"s": "stringing_yew_shortbow"
+},
+"a6683": {
+"s": "stringing_magic_shortbow"
+},
+"a6684": {
+"s": "stringing_longbow"
+},
+"a6685": {
+"s": "stringing_oak_longbow"
+},
+"a6686": {
+"s": "stringing_willow_longbow"
+},
+"a6687": {
+"s": "stringing_maple_longbow"
+},
+"a6688": {
+"s": "stringing_yew_longbow"
+},
+"a6689": {
+"s": "stringing_magic_longbow"
+},
+"a6695": {
+"s": "qip_dragon_slayer_player_absorbing_fire"
+},
+"a6696": {
+"s": "qip_dragon_slayer_player_unleashing_fire"
+},
+"a6700": {
+"s": "qip_dragon_slayer_player_releasing_charge"
+},
+"a6702": {
+"s": "brut_human_knifeuse"
+},
+"a6703": {
+"s": "brut_player_hand_fishing_start"
+},
+"a6704": {
+"s": "brut_player_hand_fishing_ready"
+},
+"a6705": {
+"s": "brut_player_hand_fishing_end_shark_2"
+},
+"a6706": {
+"s": "brut_player_hand_fishing_end_shark_1"
+},
+"a6707": {
+"s": "brut_player_hand_fishing_end_swordfish_1"
+},
+"a6708": {
+"s": "brut_player_hand_fishing_end_swordfish_2"
+},
+"a6709": {
+"s": "brut_player_hand_fishing_end_blank"
+},
+"a6710": {
+"s": "brut_player_hand_fishing_end_tuna_1"
+},
+"a6711": {
+"s": "brut_player_hand_fishing_end_tuna_2"
+},
+"a6712": {
+"s": "brut_human_smithing"
+},
+"a6713": {
+"s": "brut_player_firemaking_aide_shortbow"
+},
+"a6714": {
+"s": "brut_player_firemaking_shortbow"
+},
+"a6715": {
+"s": "brut_player_firemaking_oak_shortbow"
+},
+"a6716": {
+"s": "brut_player_firemaking_willow_shortbow"
+},
+"a6717": {
+"s": "brut_player_firemaking_maple_shortbow"
+},
+"a6718": {
+"s": "brut_player_firemaking_yew_shortbow"
+},
+"a6719": {
+"s": "brut_player_firemaking_magic_shortbow"
+},
+"a6720": {
+"s": "brut_player_firemaking_daganoth_bow"
+},
+"a6723": {
+"s": "brut_player_jump_whirlpool"
+},
+"a6724": {
+"s": "brut_ascending_spirit"
+},
+"a6738": {
+"s": "brut_human_canoeing_carve_rune_axe"
+},
+"a6739": {
+"s": "brut_human_canoeing_carve_adamant_axe"
+},
+"a6740": {
+"s": "brut_human_canoeing_carve_mithril_axe"
+},
+"a6741": {
+"s": "brut_human_canoeing_carve_black_axe"
+},
+"a6742": {
+"s": "brut_human_canoeing_carve_steel_axe"
+},
+"a6743": {
+"s": "brut_human_canoeing_carve_iron_axe"
+},
+"a6744": {
+"s": "brut_human_canoeing_carve_bronze_axe"
+},
+"a6745": {
+"s": "brut_human_canoeing_carve_dragon_axe"
+},
+"a6746": {
+"s": "human_mining_rune_pickaxe_noreachforward"
+},
+"a6747": {
+"s": "human_mining_bronze_pickaxe_noreachforward"
+},
+"a6748": {
+"s": "human_mining_iron_pickaxe_noreachforward"
+},
+"a6749": {
+"s": "human_mining_steel_pickaxe_noreachforward"
+},
+"a6750": {
+"s": "human_mining_adamant_pickaxe_noreachforward"
+},
+"a6751": {
+"s": "human_mining_mithril_pickaxe_noreachforward"
+},
+"a6752": {
+"s": "human_mining_rune_pickaxe_wall"
+},
+"a6753": {
+"s": "human_mining_bronze_pickaxe_wall"
+},
+"a6754": {
+"s": "human_mining_iron_pickaxe_wall"
+},
+"a6755": {
+"s": "human_mining_steel_pickaxe_wall"
+},
+"a6756": {
+"s": "human_mining_adamant_pickaxe_wall"
+},
+"a6757": {
+"s": "human_mining_mithril_pickaxe_wall"
+},
+"a6758": {
+"s": "human_mining_dragon_pickaxe_wall"
+},
+"a6838": {
+"s": "human_kicks_chest_open"
+},
+"a6839": {
+"s": "qip_observatory_human_wakes_up_goblin"
+},
+"a6840": {
+"s": "generic_look_and_search"
+},
+"a6841": {
+"s": "astronomers_assistant_works_at_desk"
+},
+"a6842": {
+"s": "human_wakes_up_goblin"
+},
+"a6843": {
+"s": "walk_up_stairs_static"
+},
+"a6844": {
+"s": "professor_fixing_scope_scratch_head"
+},
+"a6845": {
+"s": "professor_fixing_scope_screw_driver"
+},
+"a6846": {
+"s": "professor_fixing_scope_pull_lever"
+},
+"a6847": {
+"s": "professor_fixing_scope_hammer_time"
+},
+"a6848": {
+"s": "professor_fitting_lens"
+},
+"a6849": {
+"s": "look_through_scope"
+},
+"a6863": {
+"s": "town_crier_scratch_head"
+},
+"a6864": {
+"s": "town_crier_ready"
+},
+"a6865": {
+"s": "town_crier_bell_ring"
+},
+"a6866": {
+"s": "town_crier_show_book"
+},
+"a6867": {
+"s": "town_crier_walk"
+},
+"a6887": {
+"s": "pest_magic_attack"
+},
+"a6896": {
+"s": "kr_npc_coshing_player"
+},
+"a6897": {
+"s": "kr_player_ko"
+},
+"a6912": {
+"s": "kr_cam_knights_jail_ready_lucan"
+},
+"a6913": {
+"s": "kr_cam_knights_jail_ready_palomedes"
+},
+"a6914": {
+"s": "kr_cam_knights_jail_ready_lancelot"
+},
+"a6915": {
+"s": "kr_cam_knights_jail_ready_bedivere"
+},
+"a6918": {
+"s": "kr_keep_knight_posing"
+},
+"a6919": {
+"s": "kr_sincalir_family_pacing"
+},
+"a6922": {
+"s": "kr_player_pulling_statue_arm"
+},
+"a6923": {
+"s": "kr_human_smashing_glass"
+},
+"a6926": {
+"s": "kr_sinclair_family_pacing_male_tweaked"
+},
+"a6927": {
+"s": "kr_keep_le_faye_guard_ready"
+},
+"a6928": {
+"s": "kr_keep_le_faye_guard_walk"
+},
+"a6929": {
+"s": "kr_keep_le_faye_guard_defend"
+},
+"a6932": {
+"s": "human_fishing_casting_pearl_oily"
+},
+"a6933": {
+"s": "falador_partyroom_wall_lever"
+},
+"a6936": {
+"s": "carpet_flying"
+},
+"a6937": {
+"s": "castlewars_pray_start"
+},
+"a6938": {
+"s": "castlewars_pray_end"
+},
+"a6941": {
+"s": "nzone_barrel_use1"
+},
+"a6942": {
+"s": "nzone_barrel_use2_nzone4dose2rangerspotion"
+},
+"a6943": {
+"s": "nzone_barrel_use2_nzone4dose2magicpotion"
+},
+"a6944": {
+"s": "nzone_barrel_use2_nzone4doseoverloadpotion"
+},
+"a6945": {
+"s": "nzone_barrel_use2_nzone4doseabsorptionpotion"
+},
+"a6983": {
+"s": "godwars_ea_player_move_boulder"
+},
+"a6984": {
+"s": "godwars_ea_player_move_boulder_south"
+},
+"a6993": {
+"s": "godwars_human_swim_double"
+},
+"a6994": {
+"s": "godwars_surface_swim"
+},
+"a6995": {
+"s": "godwars_swim_forward"
+},
+"a6996": {
+"s": "godwars_swim_ready"
+},
+"a6997": {
+"s": "godwars_swim_attack"
+},
+"a6998": {
+"s": "godwars_swim_defend"
+},
+"a6999": {
+"s": "godwars_swim_death"
+},
+"a7004": {
+"s": "godwars_godsword_zamorak_player"
+},
+"a7012": {
+"s": "100_dave_spectate"
+},
+"a7013": {
+"s": "godwars_dying_paladin_ready"
+},
+"a7014": {
+"s": "godwars_dying_paladin_death"
+},
+"a7015": {
+"s": "godwars_dying_paladin_dead"
+},
+"a7041": {
+"s": "godwars_human_crawling"
+},
+"a7043": {
+"s": "dh_sword_update_run"
+},
+"a7044": {
+"s": "dh_sword_update_turnonspot"
+},
+"a7045": {
+"s": "dh_sword_update_slash"
+},
+"a7046": {
+"s": "dh_sword_update_chop"
+},
+"a7047": {
+"s": "dh_sword_update_walk_right"
+},
+"a7048": {
+"s": "dh_sword_update_walk_left"
+},
+"a7049": {
+"s": "human_poh_build_dwh"
+},
+"a7052": {
+"s": "dh_sword_update_walk"
+},
+"a7053": {
+"s": "dh_sword_update_ready"
+},
+"a7054": {
+"s": "dh_sword_update_smash"
+},
+"a7055": {
+"s": "dh_sword_update_block"
+},
+"a7056": {
+"s": "dh_sword_update_defend"
+},
+"a7057": {
+"s": "birdhouse_make"
+},
+"a7059": {
+"s": "chair_eat_stool_1"
+},
+"a7066": {
+"s": "dh_sword_update_dragon_special_player"
+},
+"a7083": {
+"s": "sotd_special"
+},
+"a7087": {
+"s": "chair_eat_stool_2"
+},
+"a7088": {
+"s": "chair_eat_throne_1"
+},
+"a7089": {
+"s": "chair_eat_throne_2"
+},
+"a7090": {
+"s": "chair_eat_throne_3"
+},
+"a7091": {
+"s": "chair_eat_throne_4"
+},
+"a7092": {
+"s": "chair_eat_throne_5"
+},
+"a7093": {
+"s": "chair_eat_throne_6"
+},
+"a7094": {
+"s": "chair_eat_throne_7"
+},
+"a7118": {
+"s": "lunar_human_magic_geomancy"
+},
+"a7121": {
+"s": "max_cape_player_anim"
+},
+"a7122": {
+"s": "max_get_up"
+},
+"a7131": {
+"s": "ash_emote"
+},
+"a7132": {
+"s": "rooftops_pole_vault"
+},
+"a7133": {
+"s": "agility_shortcut_wall_jumpdown_noreachforward"
+},
+"a7134": {
+"s": "human_walk_logbalance_loop"
+},
+"a7136": {
+"s": "wounded_dead"
+},
+"a7137": {
+"s": "slayer_tots_charge"
+},
+"a7138": {
+"s": "rockknocker"
+},
+"a7139": {
+"s": "human_mining_dragon_pickaxe"
+},
+"a7140": {
+"s": "human_mining_dragon_pickaxe_noreachforward"
+},
+"a7142": {
+"s": "human_ledge_walk_right_looped"
+},
+"a7143": {
+"s": "kastori_harvester_walk_f"
+},
+"a7144": {
+"s": "kastori_harvester_ready"
+},
+"a7151": {
+"s": "snakeboss_sliceeel"
+},
+"a7153": {
+"s": "horror_preach_bandos"
+},
+"a7154": {
+"s": "horror_preach_armadyl"
+},
+"a7155": {
+"s": "horror_preach_zaros"
+},
+"a7163": {
+"s": "res_necromancy_plant_spell"
+},
+"a7171": {
+"s": "hunting_impling_catch"
+},
+"a7172": {
+"s": "xbows_fletching_blank"
+},
+"a7174": {
+"s": "wint_light_brazier_bruma"
+},
+"a7185": {
+"s": "human_zenytecutting"
+},
+"a7186": {
+"s": "chair_eat_stool_1_delayoffset"
+},
+"a7187": {
+"s": "dream_cyrisus_sit_up_transition_reverse"
+},
+"a7188": {
+"s": "starjump_short"
+},
+"a7189": {
+"s": "pushup_short"
+},
+"a7190": {
+"s": "situp_short"
+},
+"a7197": {
+"s": "hosidius_plough_fix"
+},
+"a7198": {
+"s": "arceuus_necromancy_playeranim"
+},
+"a7199": {
+"s": "pisc_repair_hammer"
+},
+"a7200": {
+"s": "wild_cave_chainmace_defend"
+},
+"a7201": {
+"s": "arceuus_chisel_essence"
+},
+"a7202": {
+"s": "arceuus_chisel_essenceblock"
+},
+"a7203": {
+"s": "human_fish_onspot_pearl_oily"
+},
+"a7208": {
+"s": "human_levitate"
+},
+"a7209": {
+"s": "eoc_pick_strength_success"
+},
+"a7210": {
+"s": "human_knockdown"
+},
+"a7211": {
+"s": "human_knockdown_loop"
+},
+"a7212": {
+"s": "human_rockfall_merge"
+},
+"a7214": {
+"s": "godwars_hammer_gong_hammer"
+},
+"a7215": {
+"s": "godwars_hammer_gong_dwh"
+},
+"a7218": {
+"s": "ballista_attack"
+},
+"a7219": {
+"s": "ballista_defend"
+},
+"a7220": {
+"s": "ballista_ready"
+},
+"a7221": {
+"s": "ballista_run"
+},
+"a7222": {
+"s": "ballista_special_attack"
+},
+"a7223": {
+"s": "ballista_walk"
+},
+"a7245": {
+"s": "human_blown_end"
+},
+"a7262": {
+"s": "anma_chopping_failed_3a_axe"
+},
+"a7263": {
+"s": "human_canoeing_carve_3a_axe"
+},
+"a7264": {
+"s": "human_woodcutting_3a_axe"
+},
+"a7265": {
+"s": "human_woodcrafting_axe_3a"
+},
+"a7266": {
+"s": "brut_human_canoeing_carve_3a_axe"
+},
+"a7267": {
+"s": "rockknocker_3a"
+},
+"a7268": {
+"s": "player_town_crier_bell_ring"
+},
+"a7271": {
+"s": "ready_clue_scroll"
+},
+"a7272": {
+"s": "walk_forward_clue_scroll"
+},
+"a7273": {
+"s": "running_clue_scroll"
+},
+"a7274": {
+"s": "running_casket"
+},
+"a7275": {
+"s": "attacking_casket"
+},
+"a7276": {
+"s": "blocking_casket"
+},
+"a7278": {
+"s": "emote_uri_briefcase"
+},
+"a7279": {
+"s": "emote_uri_invisible"
+},
+"a7281": {
+"s": "sang_mining_wall_3a_pickaxe"
+},
+"a7282": {
+"s": "human_mining_3a_pickaxe_wall"
+},
+"a7283": {
+"s": "human_mining_3a_pickaxe"
+},
+"a7284": {
+"s": "human_mining_3a_pickaxe_noreachforward"
+},
+"a7285": {
+"s": "chair_sit_ready_garden_bench_teak_left"
+},
+"a7286": {
+"s": "chair_eat_garden_bench_teak_left"
+},
+"a7287": {
+"s": "chair_sit_ready_garden_bench_teak_right"
+},
+"a7288": {
+"s": "chair_eat_garden_bench_teak_right"
+},
+"a7289": {
+"s": "chair_sit_ready_garden_bench_gnome_left"
+},
+"a7290": {
+"s": "chair_eat_garden_bench_gnome_left"
+},
+"a7291": {
+"s": "chair_sit_ready_garden_bench_gnome_right"
+},
+"a7292": {
+"s": "chair_eat_garden_bench_gnome_right"
+},
+"a7293": {
+"s": "chair_sit_ready_garden_bench_marble_left"
+},
+"a7294": {
+"s": "chair_eat_garden_bench_marble_left"
+},
+"a7295": {
+"s": "chair_sit_ready_garden_bench_marble_right"
+},
+"a7296": {
+"s": "chair_eat_garden_bench_marble_right"
+},
+"a7297": {
+"s": "chair_sit_ready_garden_bench_obsidian_left"
+},
+"a7298": {
+"s": "chair_eat_garden_bench_obsidian_left"
+},
+"a7299": {
+"s": "chair_sit_ready_garden_bench_obsidian_right"
+},
+"a7300": {
+"s": "chair_eat_garden_bench_obsidian_right"
+},
+"a7305": {
+"s": "poh_pool_drink"
+},
+"a7319": {
+"s": "human_herbing_grind_npc"
+},
+"a7327": {
+"s": "hween16_knife_walk"
+},
+"a7328": {
+"s": "hween16_slash"
+},
+"a7329": {
+"s": "hween16_hostage"
+},
+"a7330": {
+"s": "human_death_reverse"
+},
+"a7331": {
+"s": "hween16_remove_mask"
+},
+"a7332": {
+"s": "human_ready_sheathed"
+},
+"a7384": {
+"s": "rock_bash"
+},
+"a7386": {
+"s": "human_shield_crafting_leather"
+},
+"a7387": {
+"s": "human_shield_crafting_snakeskin"
+},
+"a7388": {
+"s": "xmas16_snowglobe_shake"
+},
+"a7391": {
+"s": "human_rockhammer_hit"
+},
+"a7392": {
+"s": "human_rockpick_hit"
+},
+"a7393": {
+"s": "fishstabber"
+},
+"a7394": {
+"s": "fishstabber_infernal"
+},
+"a7401": {
+"s": "human_harpoon_dragon"
+},
+"a7402": {
+"s": "human_harpoon_infernal"
+},
+"a7403": {
+"s": "qip_watchtower_read_scroll_and_stop"
+},
+"a7405": {
+"s": "smouderstone_charge_harpoon"
+},
+"a7406": {
+"s": "smouderstone_recharge_harpoon"
+},
+"a7507": {
+"s": "human_dinhs_bulwark_crush"
+},
+"a7508": {
+"s": "human_dinhs_bulwark_ready"
+},
+"a7509": {
+"s": "human_dinhs_bulwark_run"
+},
+"a7510": {
+"s": "human_dinhs_bulwark_walk"
+},
+"a7511": {
+"s": "human_dinhs_bulwark_bash"
+},
+"a7512": {
+"s": "human_dinhs_bulwark_block"
+},
+"a7514": {
+"s": "human_dragon_claws_spec"
+},
+"a7515": {
+"s": "human_dragon_sword_spec"
+},
+"a7516": {
+"s": "human_elder_maul_attack"
+},
+"a7517": {
+"s": "human_elder_maul_block"
+},
+"a7518": {
+"s": "human_elder_maul_ready"
+},
+"a7519": {
+"s": "human_elder_maul_run"
+},
+"a7520": {
+"s": "human_elder_maul_walk"
+},
+"a7521": {
+"s": "human_dragon_taxe_spec"
+},
+"a7526": {
+"s": "human_staffready_statue"
+},
+"a7527": {
+"s": "dclaws_human_attack"
+},
+"a7528": {
+"s": "raids_barehanded_batcatch"
+},
+"a7529": {
+"s": "human_make_wine"
+},
+"a7531": {
+"s": "human_battlestaff_crafting"
+},
+"a7533": {
+"s": "bday17_bling"
+},
+"a7534": {
+"s": "bday17_chacha"
+},
+"a7535": {
+"s": "bday17_phone"
+},
+"a7536": {
+"s": "bday17_style"
+},
+"a7537": {
+"s": "bday17_lasso"
+},
+"a7538": {
+"s": "bday17_balloon_idle"
+},
+"a7539": {
+"s": "bday17_balloon_walk"
+},
+"a7540": {
+"s": "bday17_balloon_run"
+},
+"a7541": {
+"s": "bday17_balloon_attack"
+},
+"a7542": {
+"s": "bday17_lute_play"
+},
+"a7544": {
+"s": "osb4_walk_cheer"
+},
+"a7551": {
+"s": "qip_watchtower_stop_reading_scroll"
+},
+"a7552": {
+"s": "xbows_human_fire_and_reload_pvn"
+},
+"a7553": {
+"s": "infernaleel_break"
+},
+"a7554": {
+"s": "ii_human_dart_throw_pvn"
+},
+"a7555": {
+"s": "ballista_attack_pvn"
+},
+"a7556": {
+"s": "ballista_special_attack_pvn"
+},
+"a7557": {
+"s": "dttd_player_fire_bone_crossbow_pvn"
+},
+"a7558": {
+"s": "thzarr_ring_chuck_pvn"
+},
+"a7617": {
+"s": "human_stake2_pvn"
+},
+"a7618": {
+"s": "human_chinchompa_attack_pvn"
+},
+"a7619": {
+"s": "godwars_hammer_gong_bronzewarhammer"
+},
+"a7620": {
+"s": "godwars_hammer_gong_ironwarhammer"
+},
+"a7621": {
+"s": "godwars_hammer_gong_steelwarhammer"
+},
+"a7622": {
+"s": "godwars_hammer_gong_blackwarhammer"
+},
+"a7623": {
+"s": "godwars_hammer_gong_whitewarhammer"
+},
+"a7624": {
+"s": "godwars_hammer_gong_mithrilwarhammer"
+},
+"a7625": {
+"s": "godwars_hammer_gong_adamantwarhammer"
+},
+"a7626": {
+"s": "godwars_hammer_gong_runewarhammer"
+},
+"a7627": {
+"s": "dream_spell_start"
+},
+"a7628": {
+"s": "dream_spell_end"
+},
+"a7629": {
+"s": "human_walk_f_fan"
+},
+"a7630": {
+"s": "human_walk_b_fan"
+},
+"a7631": {
+"s": "human_walk_l_fan"
+},
+"a7632": {
+"s": "human_walk_r_fan"
+},
+"a7633": {
+"s": "human_running_fan"
+},
+"a7638": {
+"s": "zgs_special_player"
+},
+"a7639": {
+"s": "zgs_special_ornate_player"
+},
+"a7640": {
+"s": "sgs_special_player"
+},
+"a7641": {
+"s": "sgs_special_ornate_player"
+},
+"a7642": {
+"s": "bgs_special_player"
+},
+"a7643": {
+"s": "bgs_special_ornate_player"
+},
+"a7644": {
+"s": "ags_special_player"
+},
+"a7645": {
+"s": "ags_special_ornate_player"
+},
+"a7697": {
+"s": "fossil_npc_fetal"
+},
+"a7699": {
+"s": "ultracompost_make"
+},
+"a7700": {
+"s": "fossil_wyvern_shield_release_charge"
+},
+"a7701": {
+"s": "human_inhale_pufferfish"
+},
+"a7702": {
+"s": "human_swim_cavewall"
+},
+"a7703": {
+"s": "human_swim_fast"
+},
+"a7704": {
+"s": "human_swim_shipwall"
+},
+"a7705": {
+"s": "human_swim_hole_enter"
+},
+"a7706": {
+"s": "human_swim_hole_leave"
+},
+"a7707": {
+"s": "human_swim_steal"
+},
+"a7708": {
+"s": "human_swim_steal_fail"
+},
+"a7709": {
+"s": "human_swim_steal_success"
+},
+"a7710": {
+"s": "human_swim_steal_fail_end"
+},
+"a7738": {
+"s": "human_fling_water"
+},
+"a7739": {
+"s": "human_fail_pufferfish"
+},
+"a7741": {
+"s": "human_fossil_volcano_teleport"
+},
+"a7745": {
+"s": "human_fossil_drink_stump"
+},
+"a7746": {
+"s": "human_fossil_sleep_stool"
+},
+"a7747": {
+"s": "human_fossil_volcano_land"
+},
+"a7751": {
+"s": "premier_club_emote"
+},
+"a7753": {
+"s": "zaros_vertical_casting_priority"
+},
+"a7754": {
+"s": "human_casting_tele_block_staff_priority"
+},
+"a7825": {
+"s": "human_use_wom_telecope_start"
+},
+"a7826": {
+"s": "human_use_wom_telecope_middle"
+},
+"a7827": {
+"s": "human_use_wom_telecope_end"
+},
+"a7831": {
+"s": "human_shield_crafting_green_dhide"
+},
+"a7832": {
+"s": "human_shield_crafting_blue_dhide"
+},
+"a7833": {
+"s": "human_shield_crafting_red_dhide"
+},
+"a7834": {
+"s": "human_shield_crafting_black_dhide"
+},
+"a7836": {
+"s": "slayer_tots_i_charge_toxic"
+},
+"a7855": {
+"s": "human_cast_surge"
+},
+"a7860": {
+"s": "xbows_fletching_yew_dragon"
+},
+"a7873": {
+"s": "dragonfire_ward_releasing_charge"
+},
+"a7886": {
+"s": "ds2_robert_special"
+},
+"a7893": {
+"s": "ds2_robert_bow_charge"
+},
+"a7934": {
+"s": "human_bobrun"
+},
+"a7941": {
+"s": "ds2_dead_pose_1"
+},
+"a7942": {
+"s": "ds2_dead_pose_2"
+},
+"a7943": {
+"s": "ds2_dead_pose_3"
+},
+"a7944": {
+"s": "ds2_dead_pose_4"
+},
+"a7945": {
+"s": "ds2_dead_pose_5"
+},
+"a7961": {
+"s": "xbows_stringing_crossbow_dragon"
+},
+"a7967": {
+"s": "staff_of_light_special"
+},
+"a7968": {
+"s": "osb5_human_5_slash"
+},
+"a7972": {
+"s": "osb5_human_rs_slash"
+},
+"a7981": {
+"s": "nature_staff_make"
+},
+"a7994": {
+"s": "human_throw_egg_sara"
+},
+"a7995": {
+"s": "human_throw_egg_guthix"
+},
+"a7996": {
+"s": "human_throw_egg_zam"
+},
+"a8007": {
+"s": "druidicspirit_human_bloom_emerald"
+},
+"a8008": {
+"s": "druidicspirit_human_bloom_flail"
+},
+"a8009": {
+"s": "ivandis_flail_ready"
+},
+"a8010": {
+"s": "ivandis_flail_attack"
+},
+"a8011": {
+"s": "ivandis_flail_walk_f"
+},
+"a8012": {
+"s": "ivandis_flail_walk_b"
+},
+"a8013": {
+"s": "ivandis_flail_walk_l"
+},
+"a8014": {
+"s": "ivandis_flail_walk_r"
+},
+"a8015": {
+"s": "ivandis_flail_turnonspot"
+},
+"a8016": {
+"s": "ivandis_flail_run"
+},
+"a8017": {
+"s": "ivandis_flail_defend"
+},
+"a8042": {
+"s": "myq4_knockback"
+},
+"a8043": {
+"s": "myq4_stunned_transition"
+},
+"a8044": {
+"s": "myq4_safalaan_trance"
+},
+"a8045": {
+"s": "myq4_safalaan_rest"
+},
+"a8048": {
+"s": "slepe_chair_slouch"
+},
+"a8049": {
+"s": "slepe_sleeping"
+},
+"a8050": {
+"s": "human_ready_loop"
+},
+"a8056": {
+"s": "scythe_of_vitur_attack"
+},
+"a8057": {
+"s": "scythe_of_vitur_ready"
+},
+"a8070": {
+"s": "tob_purgatory_stance"
+},
+"a8145": {
+"s": "ghrazi_rapier_attack"
+},
+"a8172": {
+"s": "my2arm_fire_teleport_human"
+},
+"a8181": {
+"s": "human_swim_get_in"
+},
+"a8182": {
+"s": "human_swim_get_out"
+},
+"a8184": {
+"s": "human_spear_wall_spec"
+},
+"a8188": {
+"s": "human_fishing_casting_pearl"
+},
+"a8189": {
+"s": "human_fishing_casting_pearl_fly"
+},
+"a8190": {
+"s": "human_fishing_casting_pearl_brut"
+},
+"a8191": {
+"s": "human_fish_onspot_pearl"
+},
+"a8192": {
+"s": "human_fish_onspot_pearl_fly"
+},
+"a8193": {
+"s": "human_fish_onspot_pearl_brut"
+},
+"a8194": {
+"s": "human_dragon_knife"
+},
+"a8195": {
+"s": "human_dragon_knife_p"
+},
+"a8197": {
+"s": "farming_pour_water_bottomlessbucket"
+},
+"a8208": {
+"s": "golden_tench_ready"
+},
+"a8209": {
+"s": "golden_tench_attack"
+},
+"a8288": {
+"s": "human_dhunter_lance_attack"
+},
+"a8289": {
+"s": "human_dhunter_lance_slash"
+},
+"a8290": {
+"s": "human_dhunter_lance_crush"
+},
+"a8291": {
+"s": "human_dragon_tknives_spec"
+},
+"a8292": {
+"s": "human_dragon_tknives_spec_poison"
+},
+"a8301": {
+"s": "anma_chopping_failed_gilded_axe"
+},
+"a8302": {
+"s": "human_canoeing_carve_gilded_axe"
+},
+"a8303": {
+"s": "human_woodcutting_gilded_axe"
+},
+"a8304": {
+"s": "human_woodcrafting_axe_gilded"
+},
+"a8305": {
+"s": "brut_human_canoeing_carve_gilded_axe"
+},
+"a8311": {
+"s": "sang_mining_wall_gilded_pickaxe"
+},
+"a8312": {
+"s": "human_mining_gilded_pickaxe_wall"
+},
+"a8313": {
+"s": "human_mining_gilded_pickaxe"
+},
+"a8314": {
+"s": "human_mining_gilded_pickaxe_noreachforward"
+},
+"a8315": {
+"s": "viking_lyre_enchant"
+},
+"a8316": {
+"s": "vengeance_spell_anim_nostalling"
+},
+"a8317": {
+"s": "vengeance_spell_anim_stalling"
+},
+"a8321": {
+"s": "human_sun_prayer"
+},
+"a8322": {
+"s": "anma_chopping_failed_crystal_axe"
+},
+"a8323": {
+"s": "human_canoeing_carve_crystal_axe"
+},
+"a8324": {
+"s": "human_woodcutting_crystal_axe"
+},
+"a8325": {
+"s": "human_woodcutting_gauntlet_axe_hm"
+},
+"a8326": {
+"s": "human_woodcrafting_axe_crystal"
+},
+"a8327": {
+"s": "brut_human_canoeing_carve_crystal_axe"
+},
+"a8328": {
+"s": "human_getup_priority_10"
+},
+"a8329": {
+"s": "rockknocker_crystal"
+},
+"a8330": {
+"s": "rockknocker_zalcano"
+},
+"a8332": {
+"s": "easter19_egg_emote_human"
+},
+"a8333": {
+"s": "fishstabber_crystal"
+},
+"a8336": {
+"s": "human_harpoon_crystal"
+},
+"a8337": {
+"s": "human_harpoon_gauntlet_hm"
+},
+"a8342": {
+"s": "sang_mining_wall_zalcano_pickaxe"
+},
+"a8343": {
+"s": "sang_mining_wall_crystal_pickaxe"
+},
+"a8344": {
+"s": "human_mining_zalcano_pickaxe_wall"
+},
+"a8345": {
+"s": "human_mining_crystal_pickaxe_wall"
+},
+"a8346": {
+"s": "human_mining_zalcano_pickaxe"
+},
+"a8347": {
+"s": "human_mining_crystal_pickaxe"
+},
+"a8348": {
+"s": "human_mining_gauntlet_pickaxe_hm"
+},
+"a8349": {
+"s": "human_mining_zalcano_pickaxe_noreachforward"
+},
+"a8350": {
+"s": "human_mining_crystal_pickaxe_noreachforward"
+},
+"a8351": {
+"s": "human_mining_zalcano_bronze_pickaxe"
+},
+"a8352": {
+"s": "human_mining_zalcano_iron_pickaxe"
+},
+"a8353": {
+"s": "human_mining_zalcano_black_pickaxe"
+},
+"a8354": {
+"s": "human_mining_zalcano_steel_pickaxe"
+},
+"a8355": {
+"s": "human_mining_zalcano_mithril_pickaxe"
+},
+"a8356": {
+"s": "human_mining_zalcano_adamant_pickaxe"
+},
+"a8357": {
+"s": "human_mining_zalcano_rune_pickaxe"
+},
+"a8358": {
+"s": "human_mining_zalcano_gilded_pickaxe"
+},
+"a8359": {
+"s": "human_mining_zalcano_dragon_pickaxe"
+},
+"a8360": {
+"s": "human_mining_zalcano_dragon_pickaxe_pretty"
+},
+"a8361": {
+"s": "human_mining_zalcano_zalcano_pickaxe"
+},
+"a8362": {
+"s": "human_mining_zalcano_infernal_pickaxe"
+},
+"a8363": {
+"s": "human_mining_zalcano_3a_pickaxe"
+},
+"a8364": {
+"s": "human_mining_zalcano_crystal_pickaxe"
+},
+"a8398": {
+"s": "sote_human_stabbed"
+},
+"a8400": {
+"s": "sote_raise_orb"
+},
+"a8401": {
+"s": "sote_raise_orb_injured"
+},
+"a8402": {
+"s": "sote_raise_orb_dying"
+},
+"a8403": {
+"s": "sote_raise_orb_dead"
+},
+"a8404": {
+"s": "sote_dead_elf_pose_a"
+},
+"a8405": {
+"s": "sote_dead_elf_pose_b"
+},
+"a8406": {
+"s": "sote_dead_elf_pose_c"
+},
+"a8407": {
+"s": "sote_dead_elf_pose_d"
+},
+"a8408": {
+"s": "sote_dead_elf_pose_e"
+},
+"a8409": {
+"s": "sote_elena_sitting_up"
+},
+"a8441": {
+"s": "zalcano_flyback"
+},
+"a8443": {
+"s": "zalcano_furnace"
+},
+"a8444": {
+"s": "zalcano_runecraft"
+},
+"a8459": {
+"s": "prif_crystal_singing"
+},
+"a8462": {
+"s": "human_walk_b_long"
+},
+"a8463": {
+"s": "human_fletching_add_bolt_feathers_bronze"
+},
+"a8464": {
+"s": "human_fletching_add_bolt_feathers_iron"
+},
+"a8465": {
+"s": "human_fletching_add_bolt_feathers_silver"
+},
+"a8466": {
+"s": "human_fletching_add_bolt_feathers_blurite"
+},
+"a8467": {
+"s": "human_fletching_add_bolt_feathers_steel"
+},
+"a8468": {
+"s": "human_fletching_add_bolt_feathers_mithril"
+},
+"a8469": {
+"s": "human_fletching_add_bolt_feathers_adamant"
+},
+"a8470": {
+"s": "human_fletching_add_bolt_feathers_rune"
+},
+"a8471": {
+"s": "human_fletching_add_bolt_feathers_dragon"
+},
+"a8472": {
+"s": "human_fletching_add_bolt_tips_bronze"
+},
+"a8473": {
+"s": "human_fletching_add_bolt_tips_iron"
+},
+"a8474": {
+"s": "human_fletching_add_bolt_tips_blurite"
+},
+"a8475": {
+"s": "human_fletching_add_bolt_tips_steel"
+},
+"a8476": {
+"s": "human_fletching_add_bolt_tips_mithril"
+},
+"a8477": {
+"s": "human_fletching_add_bolt_tips_adamant"
+},
+"a8478": {
+"s": "human_fletching_add_bolt_tips_rune"
+},
+"a8479": {
+"s": "human_fletching_add_bolt_tips_dragon"
+},
+"a8480": {
+"s": "human_fletching_add_arrow_tips"
+},
+"a8481": {
+"s": "human_fletching_add_feather"
+},
+"a8482": {
+"s": "human_fletching_add_dart_feathers_bronze"
+},
+"a8483": {
+"s": "human_fletching_add_dart_feathers_iron"
+},
+"a8484": {
+"s": "human_fletching_add_dart_feathers_steel"
+},
+"a8485": {
+"s": "human_fletching_add_dart_feathers_mithril"
+},
+"a8486": {
+"s": "human_fletching_add_dart_feathers_adamant"
+},
+"a8487": {
+"s": "human_fletching_add_dart_feathers_rune"
+},
+"a8488": {
+"s": "human_fletching_add_dart_feathers_dragon"
+},
+"a8489": {
+"s": "aide_resting_on_sword"
+},
+"a8491": {
+"s": "human_use_lectern"
+},
+"a8492": {
+"s": "hw19_spooky_walk"
+},
+"a8503": {
+"s": "human_jormungand_stun"
+},
+"a8504": {
+"s": "human_jormungand_stunned_01"
+},
+"a8505": {
+"s": "human_jormungand_stunned_02"
+},
+"a8506": {
+"s": "human_jormungand_stunned_03"
+},
+"a8507": {
+"s": "human_jormungand_freed"
+},
+"a8521": {
+"s": "hw19_spooky_idle"
+},
+"a8522": {
+"s": "hw19_costume_crafting"
+},
+"a8524": {
+"s": "human_relic_unlock"
+},
+"a8525": {
+"s": "league_twisted_drawing_chalk_circle"
+},
+"a8532": {
+"s": "nightmare_staff_special"
+},
+"a8534": {
+"s": "sleepwalker_walk"
+},
+"a8535": {
+"s": "league_twisted_scroll_read"
+},
+"a8536": {
+"s": "league_trophy_emote_small"
+},
+"a8537": {
+"s": "league_trophy_emote_large"
+},
+"a8541": {
+"s": "emote_explore"
+},
+"a8557": {
+"s": "nightmare_parasite_vomit"
+},
+"a8568": {
+"s": "sleepwalker_idle"
+},
+"a8569": {
+"s": "sleepwalker_ready"
+},
+"a8570": {
+"s": "sleepwalker_death"
+},
+"a8571": {
+"s": "sleepwalker_absorb"
+},
+"a8572": {
+"s": "sleepwalker_spawn"
+},
+"a8583": {
+"s": "human_nightmare_wake"
+},
+"a8584": {
+"s": "human_nightmare_sleep"
+},
+"a8638": {
+"s": "human_sword_slash_withdagger"
+},
+"a8640": {
+"s": "human_carrot_sword_attack"
+},
+"a8642": {
+"s": "human_carrot_sword_ready"
+},
+"a8644": {
+"s": "drakan_incinerate_death"
+},
+"a8645": {
+"s": "myq5_knockback"
+},
+"a8647": {
+"s": "druidicspirit_human_bloom_ruby"
+},
+"a8648": {
+"s": "druidicspirit_human_bloom_blisterwood_sickle"
+},
+"a8649": {
+"s": "druidicspirit_human_bloom_blisterwood_flail"
+},
+"a8653": {
+"s": "hallowed_hammer_swing"
+},
+"a8691": {
+"s": "hallowed_coffin_open"
+},
+"a8692": {
+"s": "hallowed_human_running"
+},
+"a8696": {
+"s": "hallowed_human_smithing"
+},
+"a8698": {
+"s": "darkm_prisoner_shackled_wall"
+},
+"a8699": {
+"s": "darkm_prisoner_caged"
+},
+"a8763": {
+"s": "lotr_banker_walk"
+},
+"a8764": {
+"s": "lotr_banker_ready"
+},
+"a8776": {
+"s": "anma_chopping_failed_league_trailblazer_axe"
+},
+"a8777": {
+"s": "human_canoeing_carve_league_trailblazer_axe"
+},
+"a8778": {
+"s": "human_openheavychest"
+},
+"a8779": {
+"s": "human_woodcrafting_axe_league_trailblazer"
+},
+"a8780": {
+"s": "brut_human_canoeing_carve_league_trailblazer_axe"
+},
+"a8781": {
+"s": "rockknocker_league_trailblazer"
+},
+"a8782": {
+"s": "fishstabber_league_trailblazer"
+},
+"a8783": {
+"s": "human_harpoon_trailblazer"
+},
+"a8784": {
+"s": "human_harpoon_league_trailblazer"
+},
+"a8785": {
+"s": "sang_mining_wall_league_trailblazer_pickaxe"
+},
+"a8786": {
+"s": "human_mining_league_trailblazer_pickaxe_wall"
+},
+"a8787": {
+"s": "human_mining_league_trailblazer_pickaxe"
+},
+"a8788": {
+"s": "human_mining_league_trailblazer_pickaxe_noreachforward"
+},
+"a8789": {
+"s": "human_mining_zalcano_league_trailblazer_pickaxe"
+},
+"a8792": {
+"s": "trailblazer_league_area_unlock_emote"
+},
+"a8794": {
+"s": "trailblazer_league_last_recall_teleport_disappear"
+},
+"a8796": {
+"s": "trailblazer_league_last_recall_teleport_reappear"
+},
+"a8798": {
+"s": "league_trailblazer_home_teleport_human_1"
+},
+"a8799": {
+"s": "league_trailblazer_home_teleport_human_2"
+},
+"a8801": {
+"s": "league_trailblazer_home_teleport_human_3"
+},
+"a8803": {
+"s": "league_trailblazer_home_teleport_human_4"
+},
+"a8805": {
+"s": "league_trailblazer_home_teleport_human_5"
+},
+"a8807": {
+"s": "league_trailblazer_home_teleport_human_6"
+},
+"a8809": {
+"s": "league_trailblazer_home_teleport_human_complete"
+},
+"a8811": {
+"s": "home_teleport_human_fire_1"
+},
+"a8812": {
+"s": "home_teleport_human_fire_2"
+},
+"a8813": {
+"s": "home_teleport_human_fire_3"
+},
+"a8815": {
+"s": "home_teleport_human_fire_4"
+},
+"a8817": {
+"s": "home_teleport_human_fire_5"
+},
+"a8833": {
+"s": "human_cutting"
+},
+"a8837": {
+"s": "human_pour_pot"
+},
+"a8838": {
+"s": "human_sculpt_clay"
+},
+"a8839": {
+"s": "human_clay_stitching"
+},
+"a8852": {
+"s": "human_lockedchest_moving"
+},
+"a8853": {
+"s": "trollromance_toboggan_flying_with_sound"
+},
+"a8854": {
+"s": "trollromance_toboggan_walking_with_sound"
+},
+"a8855": {
+"s": "osb8_skillcape_banana_emote"
+},
+"a8885": {
+"s": "sang_mining_wall_trailblazer_pickaxe_no_infernal"
+},
+"a8886": {
+"s": "human_mining_trailblazer_pickaxe_no_infernal_wall"
+},
+"a8887": {
+"s": "human_mining_trailblazer_pickaxe_no_infernal"
+},
+"a8888": {
+"s": "human_mining_trailblazer_pickaxe_no_infernal_noreachforward"
+},
+"a8889": {
+"s": "human_mining_zalcano_trailblazer_pickaxe_no_infernal"
+},
+"a8890": {
+"s": "league_trailblazer_scroll_read"
+},
+"a8891": {
+"s": "ii_human_walk_thru_wheat_mid_speed_affinity"
+},
+"a8892": {
+"s": "ii_human_walk_thru_wheat_slowly_affinity"
+},
+"a8894": {
+"s": "human_smithing_noreplace"
+},
+"a8911": {
+"s": "human_smithing_imcando_hammer"
+},
+"a8912": {
+"s": "human_poh_build_imcando_hammer"
+},
+"a8913": {
+"s": "human_poh_build_floor_imcando_hammer"
+},
+"a8914": {
+"s": "human_poh_build_wall_imcando_hammer"
+},
+"a8915": {
+"s": "human_hammer_hit_imcando_hammer"
+},
+"a8916": {
+"s": "birdhouse_make_imcando_hammer"
+},
+"a8917": {
+"s": "emote_flex"
+},
+"a8918": {
+"s": "pest_repair_imcando_hammer"
+},
+"a8919": {
+"s": "barbassault_trap_door_build_imcando_hammer"
+},
+"a8920": {
+"s": "barbassault_cave_barricade_build_imcando_hammer"
+},
+"a8922": {
+"s": "mcannon_hammer_anim_imcando_hammer"
+},
+"a8923": {
+"s": "tol_player_fix_machine_imcando_hammer"
+},
+"a8924": {
+"s": "sang_repair_boat_imcando_hammer"
+},
+"a8925": {
+"s": "anma_hammer_iron_imcando_hammer"
+},
+"a8926": {
+"s": "human_woodcrafting_imcando_hammer"
+},
+"a8927": {
+"s": "fever_nail_plank_imcando_hammer"
+},
+"a8928": {
+"s": "rps_human"
+},
+"a8929": {
+"s": "dwarf_eat"
+},
+"a8930": {
+"s": "bim_pushups"
+},
+"a8931": {
+"s": "bim_pushups_stand"
+},
+"a8935": {
+"s": "bim_human_ready"
+},
+"a8938": {
+"s": "bim_sandwich_make"
+},
+"a8947": {
+"s": "swan_hammer_imcando_hammer"
+},
+"a8948": {
+"s": "brut_human_smithing_imcando_hammer"
+},
+"a8949": {
+"s": "godwars_hammer_gong_imcando_hammer"
+},
+"a8950": {
+"s": "hosidius_plough_fix_imcando_hammer"
+},
+"a8951": {
+"s": "pisc_repair_imcando_hammer"
+},
+"a8954": {
+"s": "human_trawler_hack_axe_bronze"
+},
+"a8955": {
+"s": "human_trawler_hack_axe_iron"
+},
+"a8956": {
+"s": "human_trawler_hack_axe_steel"
+},
+"a8957": {
+"s": "human_trawler_hack_axe_black"
+},
+"a8958": {
+"s": "human_trawler_hack_axe_mithril"
+},
+"a8959": {
+"s": "human_trawler_hack_axe_adamant"
+},
+"a8960": {
+"s": "human_trawler_hack_axe_rune"
+},
+"a8961": {
+"s": "human_trawler_hack_axe_gilded"
+},
+"a8962": {
+"s": "human_trawler_hack_axe_dragon"
+},
+"a8963": {
+"s": "human_trawler_hack_axe_infernal"
+},
+"a8964": {
+"s": "human_trawler_hack_axe_3a"
+},
+"a8965": {
+"s": "human_trawler_hack_axe_crystal"
+},
+"a8966": {
+"s": "human_trawler_hack_axe_league_trailblazer"
+},
+"a8967": {
+"s": "human_trawler_hack_axe_trailblazer_no_infernal"
+},
+"a8969": {
+"s": "infernaleel_break_imcando"
+},
+"a8970": {
+"s": "human_cast_selfimbue"
+},
+"a8972": {
+"s": "human_spellcast_grasp"
+},
+"a8973": {
+"s": "human_spellcast_resurrect"
+},
+"a8974": {
+"s": "human_cast_vicious_strike"
+},
+"a8975": {
+"s": "human_cast_offering"
+},
+"a8976": {
+"s": "human_prepare_offering"
+},
+"a8977": {
+"s": "human_spellcast_demonbane"
+},
+"a8978": {
+"s": "human_cast_vilevigour"
+},
+"a8979": {
+"s": "human_spellcast_shadowveil"
+},
+"a8980": {
+"s": "human_spellcast_degrime"
+},
+"a8981": {
+"s": "human_prepare_degrime"
+},
+"a9008": {
+"s": "human_sittingdown_ready_gz"
+},
+"a9009": {
+"s": "human_sittingdown_scratch_gz"
+},
+"a9010": {
+"s": "human_sittingdown_think_gz"
+},
+"a9011": {
+"s": "human_sittingdown_move_gz"
+},
+"a9012": {
+"s": "human_sittingdown_ready_gz_blue"
+},
+"a9013": {
+"s": "human_sittingdown_scratch_gz_blue"
+},
+"a9014": {
+"s": "human_sittingdown_think_gz_blue"
+},
+"a9015": {
+"s": "human_sittingdown_move_gz_blue"
+},
+"a9017": {
+"s": "dh_vex_walk"
+},
+"a9018": {
+"s": "dh_vex_ready"
+},
+"a9019": {
+"s": "dh_vex_run"
+},
+"a9020": {
+"s": "dh_vex_walk_right"
+},
+"a9021": {
+"s": "dh_vex_walk_left"
+},
+"a9022": {
+"s": "clan_medieval_diningchair_sitting"
+},
+"a9023": {
+"s": "clan_medieval_diningchair_eating"
+},
+"a9024": {
+"s": "clan_medieval_barstool_sitting"
+},
+"a9025": {
+"s": "clan_medieval_barstool_eating"
+},
+"a9050": {
+"s": "human_zyanyi_idle"
+},
+"a9051": {
+"s": "human_zyanyi_walk"
+},
+"a9052": {
+"s": "human_zyanyi_walk_l"
+},
+"a9053": {
+"s": "human_zyanyi_walk_r"
+},
+"a9054": {
+"s": "human_zyanyi_walk_b"
+},
+"a9055": {
+"s": "human_zyanyi_turn"
+},
+"a9056": {
+"s": "human_unconscious_loop"
+},
+"a9057": {
+"s": "human_unconscious_transition"
+},
+"a9101": {
+"s": "human_death_loop"
+},
+"a9108": {
+"s": "human_fletching_add_dart_feathers_amethyst"
+},
+"a9116": {
+"s": "combat_achievements_teleport_player_tier_1"
+},
+"a9117": {
+"s": "combat_achievements_teleport_woman_tier_1"
+},
+"a9118": {
+"s": "combat_achievements_teleport_reappear_player_tier_1"
+},
+"a9119": {
+"s": "combat_achievements_teleport_player_tier_2"
+},
+"a9120": {
+"s": "combat_achievements_teleport_woman_tier_2"
+},
+"a9121": {
+"s": "combat_achievements_teleport_reappear_player_tier_2"
+},
+"a9122": {
+"s": "combat_achievements_teleport_player_tier_3"
+},
+"a9123": {
+"s": "combat_achievements_teleport_woman_tier_3"
+},
+"a9124": {
+"s": "combat_achievements_teleport_reappear_player_tier_3"
+},
+"a9125": {
+"s": "combat_achievements_teleport_player_tier_4"
+},
+"a9126": {
+"s": "combat_achievements_teleport_woman_tier_4"
+},
+"a9127": {
+"s": "combat_achievements_teleport_reappear_player_tier_4"
+},
+"a9128": {
+"s": "combat_achievements_teleport_player_tier_5"
+},
+"a9129": {
+"s": "combat_achievements_teleport_woman_tier_5"
+},
+"a9130": {
+"s": "combat_achievements_teleport_reappear_player_tier_5"
+},
+"a9131": {
+"s": "combat_achievements_teleport_player_tier_6"
+},
+"a9132": {
+"s": "combat_achievements_teleport_woman_tier_6"
+},
+"a9133": {
+"s": "combat_achievements_teleport_reappear_player_tier_6"
+},
+"a9142": {
+"s": "verzik_young_idle"
+},
+"a9143": {
+"s": "verzik_young_walk"
+},
+"a9144": {
+"s": "human_caststrike_walkmerge"
+},
+"a9145": {
+"s": "human_cast_surge_walkmerge"
+},
+"a9147": {
+"s": "dmm_last_recall_teleport_disappear"
+},
+"a9149": {
+"s": "dmm_last_recall_teleport_reappear"
+},
+"a9158": {
+"s": "human_spellcast_dmm"
+},
+"a9159": {
+"s": "human_guardian_dmm"
+},
+"a9160": {
+"s": "human_trophy_league03_block"
+},
+"a9161": {
+"s": "human_xbows_league03_idle"
+},
+"a9162": {
+"s": "hw12_human_shake_bottle"
+},
+"a9164": {
+"s": "human_xbows_league03_walk_f"
+},
+"a9165": {
+"s": "human_xbows_league03_walk_b"
+},
+"a9166": {
+"s": "zcb_attack"
+},
+"a9168": {
+"s": "zcb_attack_pvn"
+},
+"a9170": {
+"s": "nex_warrior_special"
+},
+"a9171": {
+"s": "ngs_special_player"
+},
+"a9173": {
+"s": "ngs_special_player_iteration"
+},
+"a9204": {
+"s": "human_xbows_league03_run"
+},
+"a9205": {
+"s": "human_xbows_league03_attack"
+},
+"a9206": {
+"s": "human_xbows_league03_attack_pvn"
+},
+"a9208": {
+"s": "league03_area_unlock_emote_player"
+},
+"a9209": {
+"s": "league03_home_teleport_human_1"
+},
+"a9210": {
+"s": "league03_home_teleport_human_2"
+},
+"a9211": {
+"s": "league03_home_teleport_human_3"
+},
+"a9212": {
+"s": "league03_home_teleport_human_4"
+},
+"a9213": {
+"s": "league03_home_teleport_human_5"
+},
+"a9214": {
+"s": "league03_home_teleport_human_6"
+},
+"a9247": {
+"s": "league_3_home_teleport_scroll"
+},
+"a9261": {
+"s": "human_trophy_league03_run"
+},
+"a9262": {
+"s": "human_trophy_league03_attack"
+},
+"a9263": {
+"s": "human_banner_league03_idle"
+},
+"a9264": {
+"s": "human_banner_league03_walk_f"
+},
+"a9265": {
+"s": "human_banner_league03_walk_b"
+},
+"a9266": {
+"s": "human_banner_league03_walk_l"
+},
+"a9267": {
+"s": "human_banner_league03_walk_r"
+},
+"a9268": {
+"s": "human_banner_league03_turn"
+},
+"a9269": {
+"s": "human_banner_league03_run"
+},
+"a9270": {
+"s": "human_banner_league03_attack"
+},
+"a9271": {
+"s": "human_banner_league03_block"
+},
+"a9272": {
+"s": "human_trophy_league03_idle"
+},
+"a9273": {
+"s": "human_trophy_league03_walk"
+},
+"a9274": {
+"s": "human_relic_unlock_female"
+},
+"a9283": {
+"s": "lotg_player_shields_eyes_start"
+},
+"a9284": {
+"s": "lotg_player_shields_eyes_end"
+},
+"a9285": {
+"s": "lotg_goblin_to_player_player_anim"
+},
+"a9286": {
+"s": "lotg_player_to_goblin_player_anim"
+},
+"a9289": {
+"s": "lotg_player_invokes_high_priest"
+},
+"a9309": {
+"s": "lotg_player_pushing_sarcophagus"
+},
+"a9341": {
+"s": "human_ski_idle"
+},
+"a9342": {
+"s": "human_ski_walk"
+},
+"a9343": {
+"s": "human_ski_walk_left"
+},
+"a9344": {
+"s": "human_ski_walk_right"
+},
+"a9345": {
+"s": "human_ski_walk_backwards"
+},
+"a9346": {
+"s": "human_ski_run"
+},
+"a9347": {
+"s": "human_ski_attack"
+},
+"a9348": {
+"s": "human_ski_defend"
+},
+"a9349": {
+"s": "human_fishing_casting_brut"
+},
+"a9350": {
+"s": "human_fishing_onspot_brut"
+},
+"a9351": {
+"s": "human_poh_build_dwh_ornament"
+},
+"a9352": {
+"s": "godwars_hammer_gong_dwh_ornament"
+},
+"a9353": {
+"s": "picking_low_shorter"
+},
+"a9361": {
+"s": "human_runecraft_walkmerge"
+},
+"a9364": {
+"s": "gotr_light_lantern"
+},
+"a9365": {
+"s": "gotr_chisel_essence"
+},
+"a9398": {
+"s": "tote_flyback"
+},
+"a9399": {
+"s": "arceuus_chisel_essence_priority"
+},
+"a9401": {
+"s": "human_pickuptable_walkmerge"
+},
+"a9402": {
+"s": "human_leverdown_walkmerge"
+},
+"a9403": {
+"s": "league_3_horror_preach_saradomin"
+},
+"a9404": {
+"s": "league_3_horror_preach_zamorak"
+},
+"a9405": {
+"s": "league_3_horror_preach_guthix"
+},
+"a9406": {
+"s": "human_crate_squat"
+},
+"a9413": {
+"s": "human_crate_survey"
+},
+"a9414": {
+"s": "league_3_horror_preach_bandos"
+},
+"a9415": {
+"s": "human_prepare_offering_loop"
+},
+"a9417": {
+"s": "picking_mid_short"
+},
+"a9418": {
+"s": "poh_smash_magic_tablet_walkmerge"
+},
+"a9423": {
+"s": "human_walk_appear"
+},
+"a9424": {
+"s": "human_walk_appear_slow"
+},
+"a9425": {
+"s": "human_walk_appear_long"
+},
+"a9426": {
+"s": "bcs_charge_attack_loop"
+},
+"a9427": {
+"s": "bcs_scabarite_champion_attack_slash"
+},
+"a9428": {
+"s": "bcs_scabarite_champion_attack_spell"
+},
+"a9433": {
+"s": "human_unconscious_transition_barely_conscious"
+},
+"a9434": {
+"s": "human_unconscious_transition_barely_conscious_loop"
+},
+"a9435": {
+"s": "human_barely_conscious"
+},
+"a9438": {
+"s": "human_dead_loop"
+},
+"a9439": {
+"s": "ics_stumble_back"
+},
+"a9440": {
+"s": "league_3_horror_preach_armadyl"
+},
+"a9441": {
+"s": "league_3_horror_preach_zaros"
+},
+"a9442": {
+"s": "sg_grindstone_repair"
+},
+"a9443": {
+"s": "giants_foundry_work_preform"
+},
+"a9444": {
+"s": "giants_foundry_work_preform_loop"
+},
+"a9451": {
+"s": "human_preform_lift"
+},
+"a9452": {
+"s": "human_preform_lift_start"
+},
+"a9453": {
+"s": "human_preform_lift_start02"
+},
+"a9454": {
+"s": "human_preform_lift_loop"
+},
+"a9455": {
+"s": "human_preform_lift_loop02"
+},
+"a9456": {
+"s": "human_preform_lift_end"
+},
+"a9457": {
+"s": "giants_foundry_finish_sword"
+},
+"a9458": {
+"s": "human_push_priority"
+},
+"a9459": {
+"s": "human_weapon_giant01_run"
+},
+"a9460": {
+"s": "human_weapon_giant01_ready"
+},
+"a9461": {
+"s": "human_weapon_giant01_walk"
+},
+"a9462": {
+"s": "gotr_chisel_guardian"
+},
+"a9463": {
+"s": "ballista02_defend"
+},
+"a9464": {
+"s": "ballista02_ready"
+},
+"a9465": {
+"s": "ballista02_attack"
+},
+"a9466": {
+"s": "ballista02_attack_pvn"
+},
+"a9467": {
+"s": "ballista02_special_attack"
+},
+"a9468": {
+"s": "ballista02_special_attack_pvn"
+},
+"a9471": {
+"s": "human_osmumtens_fang"
+},
+"a9472": {
+"s": "tumekans_light_cast"
+},
+"a9473": {
+"s": "human_mining_het_bronze_pickaxe"
+},
+"a9474": {
+"s": "human_mining_het_iron_pickaxe"
+},
+"a9475": {
+"s": "human_mining_het_black_pickaxe"
+},
+"a9476": {
+"s": "human_mining_het_steel_pickaxe"
+},
+"a9477": {
+"s": "human_mining_het_mithril_pickaxe"
+},
+"a9478": {
+"s": "human_mining_het_adamant_pickaxe"
+},
+"a9479": {
+"s": "human_mining_het_rune_pickaxe"
+},
+"a9480": {
+"s": "human_mining_het_gilded_pickaxe"
+},
+"a9481": {
+"s": "human_mining_het_dragon_pickaxe"
+},
+"a9482": {
+"s": "human_mining_het_dragon_pickaxe_pretty"
+},
+"a9483": {
+"s": "human_mining_het_zalcano_pickaxe"
+},
+"a9484": {
+"s": "human_mining_het_infernal_pickaxe"
+},
+"a9485": {
+"s": "human_mining_het_3a_pickaxe"
+},
+"a9486": {
+"s": "human_mining_het_crystal_pickaxe"
+},
+"a9487": {
+"s": "human_mining_het_league_trailblazer_pickaxe"
+},
+"a9488": {
+"s": "human_mining_het_trailblazer_pickaxe_no_infernal"
+},
+"a9489": {
+"s": "human_crafting_armadylean"
+},
+"a9490": {
+"s": "toa_flip_tile"
+},
+"a9491": {
+"s": "toa_sot_idle"
+},
+"a9492": {
+"s": "toa_sot_cast_a"
+},
+"a9493": {
+"s": "toa_sot_cast_b"
+},
+"a9494": {
+"s": "toa_sot_ready"
+},
+"a9544": {
+"s": "toa_keris_partisan_special01"
+},
+"a9546": {
+"s": "toa_tumekans_light_cast01"
+},
+"a9713": {
+"s": "toa_wardens_entomb"
+},
+"a9714": {
+"s": "toa_wardens_entomb_loop"
+},
+"a9715": {
+"s": "toa_wardens_entomb_end"
+},
+"a9758": {
+"s": "toa_baba_banana_fall"
+},
+"a9799": {
+"s": "human_troll_flyback_merge"
+},
+"a9812": {
+"s": "speedrun_scroll_read"
+},
+"a9813": {
+"s": "weapon_speedrunning01_clock01_walk01"
+},
+"a9814": {
+"s": "weapon_speedrunning01_clock01_ready01"
+},
+"a9815": {
+"s": "weapon_speedrunning01_clock01_run01"
+},
+"a9816": {
+"s": "weapon_speedrunning01_clock01_attack01"
+},
+"a9817": {
+"s": "weapon_speedrunning01_clock01_block01"
+},
+"a9819": {
+"s": "speedrun_home_teleport"
+},
+"a9820": {
+"s": "speedrun_home_teleport_1"
+},
+"a9821": {
+"s": "speedrun_home_teleport_2"
+},
+"a9822": {
+"s": "speedrun_home_teleport_3"
+},
+"a9823": {
+"s": "speedrun_home_teleport_4"
+},
+"a9824": {
+"s": "speedrun_home_teleport_5"
+},
+"a9825": {
+"s": "speedrun_home_teleport_6"
+},
+"a9829": {
+"s": "speedrun_home_teleport_return"
+},
+"a9831": {
+"s": "emote_trick_or_treat_0"
+},
+"a9832": {
+"s": "emote_trick_or_treat_1"
+},
+"a9833": {
+"s": "emote_trick_or_treat_2"
+},
+"a9834": {
+"s": "emote_trick_or_treat_3"
+},
+"a9835": {
+"s": "emote_trick_or_treat_4"
+},
+"a9837": {
+"s": "combat_achievements_teleport_player_tier_5_avernic"
+},
+"a9838": {
+"s": "combat_achievements_teleport_woman_tier_5_avernic"
+},
+"a9839": {
+"s": "combat_achievements_teleport_reappear_player_tier_5_avernic"
+},
+"a9840": {
+"s": "combat_achievements_teleport_player_tier_6_avernic"
+},
+"a9841": {
+"s": "combat_achievements_teleport_woman_tier_6_avernic"
+},
+"a9842": {
+"s": "combat_achievements_teleport_reappear_player_tier_6_avernic"
+},
+"a9847": {
+"s": "human_card_ready"
+},
+"a9848": {
+"s": "human_card_attack01"
+},
+"a9849": {
+"s": "human_card_walk01"
+},
+"a9850": {
+"s": "human_card_run01"
+},
+"a9851": {
+"s": "human_card_walk01_l"
+},
+"a9852": {
+"s": "human_card_walk01_r"
+},
+"a9853": {
+"s": "human_card_defend"
+},
+"a9854": {
+"s": "poh_smash_magic_tablet_priority"
+},
+"a9857": {
+"s": "human_weapon_bow_venator01_ready"
+},
+"a9858": {
+"s": "human_weapon_bow_venator01_shoot"
+},
+"a9859": {
+"s": "human_weapon_bow_venator01_walk"
+},
+"a9860": {
+"s": "human_weapon_bow_venator01_run"
+},
+"a9861": {
+"s": "human_weapon_bow_venator01_stepleft"
+},
+"a9862": {
+"s": "human_weapon_bow_venator01_stepright"
+},
+"a9863": {
+"s": "human_weapon_bow_venator01_turn"
+},
+"a9908": {
+"s": "mahjarrat_human_disappear_01"
+},
+"a9909": {
+"s": "mahjarrat_human_appear"
+},
+"a9911": {
+"s": "mahjarrat_human_disappear_02"
+},
+"a9959": {
+"s": "human_opendoor_weapon"
+},
+"a9960": {
+"s": "human_smokepuff_tele_disappear_quick"
+},
+"a9961": {
+"s": "human_special_accursed"
+},
+"a9962": {
+"s": "human_special_ursine"
+},
+"a9963": {
+"s": "human_special02_ursine"
+},
+"a9964": {
+"s": "human_special01_webweaver"
+},
+"a10007": {
+"s": "wbr_wakeup"
+},
+"a10008": {
+"s": "wbr_wakeup2"
+},
+"a10029": {
+"s": "slice_player_hide_start"
+},
+"a10030": {
+"s": "slice_player_hide_loop"
+},
+"a10031": {
+"s": "emote_party"
+},
+"a10032": {
+"s": "bday23_balloon_idle"
+},
+"a10033": {
+"s": "bday23_balloon_walk"
+},
+"a10034": {
+"s": "bday23_balloon_run"
+},
+"a10035": {
+"s": "bday23_balloon_attack"
+},
+"a10036": {
+"s": "bday23_candle_special"
+},
+"a10043": {
+"s": "human_climbing_down_loop"
+},
+"a10044": {
+"s": "human_onfloor"
+},
+"a10045": {
+"s": "human_dig_easter23_spade"
+},
+"a10046": {
+"s": "human_poh_build_dwh_bh_corrupted"
+},
+"a10047": {
+"s": "godwars_hammer_gong_dwh_bh_corrupted"
+},
+"a10048": {
+"s": "emote_dance_loop"
+},
+"a10049": {
+"s": "emote_dance_scottish_loop"
+},
+"a10050": {
+"s": "emote_dance_headbang_loop"
+},
+"a10051": {
+"s": "human_emote_crabdance"
+},
+"a10052": {
+"s": "human_emote_crabdance_loop"
+},
+"a10053": {
+"s": "emote_sit"
+},
+"a10054": {
+"s": "human_weapon_giant01_walkr"
+},
+"a10055": {
+"s": "human_weapon_giant01_walkl"
+},
+"a10056": {
+"s": "agility_shortcut_crack_enter_loop"
+},
+"a10060": {
+"s": "human_cute_ready"
+},
+"a10061": {
+"s": "emote_sit_loop"
+},
+"a10062": {
+"s": "emote_mime_lean_loop"
+},
+"a10064": {
+"s": "forestry_2h_axe_chopping_bronze"
+},
+"a10065": {
+"s": "forestry_2h_axe_chopping_iron"
+},
+"a10066": {
+"s": "forestry_2h_axe_chopping_steel"
+},
+"a10067": {
+"s": "forestry_2h_axe_chopping_black"
+},
+"a10068": {
+"s": "forestry_2h_axe_chopping_mithril"
+},
+"a10069": {
+"s": "forestry_2h_axe_chopping_adamant"
+},
+"a10070": {
+"s": "forestry_2h_axe_chopping_rune"
+},
+"a10071": {
+"s": "forestry_2h_axe_chopping_dragon"
+},
+"a10072": {
+"s": "forestry_2h_axe_chopping_crystal"
+},
+"a10073": {
+"s": "forestry_2h_axe_chopping_crystal_inactive"
+},
+"a10074": {
+"s": "forestry_2h_axe_chopping_3a"
+},
+"a10075": {
+"s": "forestry_2h_axe_ready"
+},
+"a10076": {
+"s": "forestry_2h_axe_walk"
+},
+"a10077": {
+"s": "forestry_2h_axe_run"
+},
+"a10078": {
+"s": "forestry_2h_axe_special"
+},
+"a10079": {
+"s": "forestry_2h_axe_attack"
+},
+"a10080": {
+"s": "forestry_2h_axe_defend"
+},
+"a10081": {
+"s": "forestry_tea_brewing"
+},
+"a10083": {
+"s": "forestry_sitting_tea"
+},
+"a10084": {
+"s": "forestry_sitting_tea_loop"
+},
+"a10091": {
+"s": "zaros_casting_walkmerge"
+},
+"a10092": {
+"s": "zaros_vertical_casting_walkmerge"
+},
+"a10093": {
+"s": "human_casting_tele_block_staff_walkmerge"
+},
+"a10094": {
+"s": "picking_low_short"
+},
+"a10095": {
+"s": "human_picklock_cagedoor_alt"
+},
+"a10096": {
+"s": "human_xbow_enchant_arrowtip_walkmerge"
+},
+"a10097": {
+"s": "human_grind"
+},
+"a10132": {
+"s": "mahjarrat_human_disappear_01_quick"
+},
+"a10133": {
+"s": "mahjarrat_human_disappear_01_noheld"
+},
+"a10134": {
+"s": "mahjarrat_human_disappear_01_noheld_quick"
+},
+"a10135": {
+"s": "mahjarrat_human_appear_quick"
+},
+"a10136": {
+"s": "mahjarrat_human_disappear_03"
+},
+"a10155": {
+"s": "mahjarrat_human_sliske_reveal"
+},
+"a10158": {
+"s": "mahjarrat_human_appear_02"
+},
+"a10159": {
+"s": "mahjarrat_human_appear_02_quick"
+},
+"a10160": {
+"s": "mahjarrat_human_disappear_02_quick"
+},
+"a10166": {
+"s": "drunk_holditem_ready_merge"
+},
+"a10167": {
+"s": "book_chuck_merge"
+},
+"a10169": {
+"s": "ancient_axe_idle"
+},
+"a10170": {
+"s": "ancient_axe_walk"
+},
+"a10171": {
+"s": "ancient_axe_slash"
+},
+"a10172": {
+"s": "ancient_axe_crush"
+},
+"a10173": {
+"s": "ancient_axe_special"
+},
+"a10393": {
+"s": "sote_raise_orb_hit"
+},
+"a10394": {
+"s": "sote_human_hit"
+},
+"a10395": {
+"s": "sote_human_injured"
+},
+"a10396": {
+"s": "sote_human_injured_dying"
+},
+"a10398": {
+"s": "brain_player_anchor_special_attack_long"
+},
+"a10409": {
+"s": "human_running_30"
+},
+"a10410": {
+"s": "human_running_60"
+},
+"a10411": {
+"s": "human_quick_sprint_30"
+},
+"a10412": {
+"s": "human_quick_sprint_60"
+},
+"a10413": {
+"s": "human_castcurse_staff_walkmerge"
+},
+"a10414": {
+"s": "human_walk_30"
+},
+"a10415": {
+"s": "poh_pool_drink_silent"
+},
+"a10427": {
+"s": "ags_special_blighted_player"
+},
+"a10428": {
+"s": "pog_human_push_1x1_block"
+},
+"a10429": {
+"s": "pog_human_push_2x2_block"
+},
+"a10430": {
+"s": "pog_grapple_swing"
+},
+"a10433": {
+"s": "pog_striking_crystal_chime"
+},
+"a10440": {
+"s": "pog_player_stuck_in_tar"
+},
+"a10441": {
+"s": "pog_player_dizzy"
+},
+"a10457": {
+"s": "pog_player_organic_teleport"
+},
+"a10459": {
+"s": "pog_player_organic_teleport_reversed"
+},
+"a10488": {
+"s": "pog_eyeglo_singing_bowl_overcharge"
+},
+"a10501": {
+"s": "pog_warped_sceptre_attack"
+},
+"a10503": {
+"s": "emote_trick"
+},
+"a10505": {
+"s": "pruning_mid_single"
+},
+"a10506": {
+"s": "anma_chopping_fail_bronze_2h_axe"
+},
+"a10507": {
+"s": "anma_chopping_fail_iron_2h_axe"
+},
+"a10508": {
+"s": "anma_chopping_fail_steel_2h_axe"
+},
+"a10509": {
+"s": "anma_chopping_fail_black_2h_axe"
+},
+"a10510": {
+"s": "anma_chopping_fail_mithril_2h_axe"
+},
+"a10511": {
+"s": "anma_chopping_fail_adamant_2h_axe"
+},
+"a10512": {
+"s": "anma_chopping_fail_rune_2h_axe"
+},
+"a10513": {
+"s": "anma_chopping_fail_dragon_2h_axe"
+},
+"a10514": {
+"s": "anma_chopping_fail_crystal_2h_axe"
+},
+"a10515": {
+"s": "anma_chopping_fail_crystal_2h_axe_inactive"
+},
+"a10516": {
+"s": "anma_chopping_fail_3a_2h_axe"
+},
+"a10517": {
+"s": "human_canoeing_carve_bronze_2h_axe"
+},
+"a10518": {
+"s": "human_canoeing_carve_iron_2h_axe"
+},
+"a10519": {
+"s": "human_canoeing_carve_steel_2h_axe"
+},
+"a10520": {
+"s": "human_canoeing_carve_black_2h_axe"
+},
+"a10521": {
+"s": "human_canoeing_carve_mithril_2h_axe"
+},
+"a10522": {
+"s": "human_canoeing_carve_adamant_2h_axe"
+},
+"a10523": {
+"s": "human_canoeing_carve_rune_2h_axe"
+},
+"a10524": {
+"s": "human_canoeing_carve_dragon_2h_axe"
+},
+"a10525": {
+"s": "human_canoeing_carve_crystal_2h_axe"
+},
+"a10526": {
+"s": "human_canoeing_carve_crystal_2h_axe_inactive"
+},
+"a10527": {
+"s": "human_canoeing_carve_3a_2h_axe"
+},
+"a10534": {
+"s": "human_pheasant_feathers_crafting"
+},
+"a10535": {
+"s": "forestry_poacher_spawn"
+},
+"a10536": {
+"s": "forestry_poacher_despawn"
+},
+"a10541": {
+"s": "forestry_dryad_ready"
+},
+"a10542": {
+"s": "forestry_dryad_spawn"
+},
+"a10543": {
+"s": "forestry_dryad_despawn"
+},
+"a10551": {
+"s": "human_disarm_floor_loop"
+},
+"a10552": {
+"s": "human_disarm_floor_loop_end"
+},
+"a10554": {
+"s": "poacher_arm_floor_trap"
+},
+"a10561": {
+"s": "forestry_campfire_burning_generic"
+},
+"a10562": {
+"s": "forestry_campfire_burning_achey_tree_logs"
+},
+"a10563": {
+"s": "forestry_campfire_burning_arctic_pine_log"
+},
+"a10564": {
+"s": "forestry_campfire_burning_blisterwood_logs"
+},
+"a10565": {
+"s": "forestry_campfire_burning_logs"
+},
+"a10566": {
+"s": "forestry_campfire_burning_magic_logs"
+},
+"a10567": {
+"s": "forestry_campfire_burning_mahogany_logs"
+},
+"a10568": {
+"s": "forestry_campfire_burning_maple_logs"
+},
+"a10569": {
+"s": "forestry_campfire_burning_oak_logs"
+},
+"a10570": {
+"s": "forestry_campfire_burning_redwood_logs"
+},
+"a10571": {
+"s": "forestry_campfire_burning_teak_logs"
+},
+"a10572": {
+"s": "forestry_campfire_burning_willow_logs"
+},
+"a10573": {
+"s": "forestry_campfire_burning_yew_logs"
+},
+"a10575": {
+"s": "human_woodcrafting_bronze_2h_axe"
+},
+"a10576": {
+"s": "human_woodcrafting_iron_2h_axe"
+},
+"a10577": {
+"s": "human_woodcrafting_steel_2h_axe"
+},
+"a10578": {
+"s": "human_woodcrafting_black_2h_axe"
+},
+"a10579": {
+"s": "human_woodcrafting_mithril_2h_axe"
+},
+"a10580": {
+"s": "human_woodcrafting_adamant_2h_axe"
+},
+"a10581": {
+"s": "human_woodcrafting_rune_2h_axe"
+},
+"a10582": {
+"s": "human_woodcrafting_dragon_2h_axe"
+},
+"a10583": {
+"s": "human_woodcrafting_crystal_2h_axe"
+},
+"a10584": {
+"s": "human_woodcrafting_crystal_inactive_2h_axe"
+},
+"a10585": {
+"s": "human_woodcrafting_3a_2h_axe"
+},
+"a10586": {
+"s": "human_brut_canoeing_carve_bronze_2h_axe"
+},
+"a10587": {
+"s": "human_brut_canoeing_carve_iron_2h_axe"
+},
+"a10588": {
+"s": "human_brut_canoeing_carve_steel_2h_axe"
+},
+"a10589": {
+"s": "human_brut_canoeing_carve_black_2h_axe"
+},
+"a10590": {
+"s": "human_brut_canoeing_carve_mithril_2h_axe"
+},
+"a10591": {
+"s": "human_brut_canoeing_carve_adamant_2h_axe"
+},
+"a10592": {
+"s": "human_brut_canoeing_carve_rune_2h_axe"
+},
+"a10593": {
+"s": "human_brut_canoeing_carve_dragon_2h_axe"
+},
+"a10594": {
+"s": "human_brut_canoeing_carve_crystal_2h_axe"
+},
+"a10595": {
+"s": "human_brut_canoeing_carve_crystal_2h_axe_inactive"
+},
+"a10596": {
+"s": "human_brut_canoeing_carve_3a_2h_axe"
+},
+"a10597": {
+"s": "human_2h_axe_chopping"
+},
+"a10598": {
+"s": "human_2h_axe_ready"
+},
+"a10599": {
+"s": "human_2h_axe_walk"
+},
+"a10600": {
+"s": "human_2h_axe_run"
+},
+"a10601": {
+"s": "human_2h_axe_special"
+},
+"a10602": {
+"s": "human_2h_axe_attack"
+},
+"a10603": {
+"s": "human_2h_axe_defend"
+},
+"a10607": {
+"s": "human_trawler_hack_bronze_2h_axe"
+},
+"a10608": {
+"s": "human_trawler_hack_iron_2h_axe"
+},
+"a10609": {
+"s": "human_trawler_hack_steel_2h_axe"
+},
+"a10610": {
+"s": "human_trawler_hack_black_2h_axe"
+},
+"a10611": {
+"s": "human_trawler_hack_mithril_2h_axe"
+},
+"a10612": {
+"s": "human_trawler_hack_adamant_2h_axe"
+},
+"a10613": {
+"s": "human_trawler_hack_rune_2h_axe"
+},
+"a10614": {
+"s": "human_trawler_hack_dragon_2h_axe"
+},
+"a10615": {
+"s": "human_trawler_hack_crystal_2h_axe"
+},
+"a10616": {
+"s": "human_trawler_hack_crystal_inactive_2h_axe"
+},
+"a10617": {
+"s": "human_trawler_hack_3a_2h_axe"
+},
+"a10623": {
+"s": "human_castlowlvlalchemy_fire"
+},
+"a10624": {
+"s": "human_casthighlvlalchemy_fire"
+},
+"a10625": {
+"s": "league_4_trailblazer_reloaded_scroll_read"
+},
+"a10629": {
+"s": "trailblazer_death_player_01"
+},
+"a10631": {
+"s": "trailblazer_spawn_player_01"
+},
+"a10632": {
+"s": "trailblazer_spawn_guardian_01"
+},
+"a10633": {
+"s": "trailblazer_spawn_guardian_02"
+},
+"a10634": {
+"s": "trailblazer_spawn_guardian_03"
+},
+"a10636": {
+"s": "trailblazer_guardian_01_idle_01"
+},
+"a10637": {
+"s": "trailblazer_guardian_01_defend_01"
+},
+"a10638": {
+"s": "trailblazer_guardian_01_attack_magic_01"
+},
+"a10644": {
+"s": "trailblazer_summon_guardian_player_01"
+},
+"a10645": {
+"s": "trailblazer_summon_guardian_player_01_female"
+},
+"a10649": {
+"s": "relics_executioner_attack"
+},
+"a10651": {
+"s": "relics_executioner_attack_slower"
+},
+"a10655": {
+"s": "human_spellcast_dmm_noheld"
+},
+"a10656": {
+"s": "snakeboss_blowpipe_attack_ornament"
+},
+"a10676": {
+"s": "xmas_2023_gub_xmas_human_snowball_throw"
+},
+"a10677": {
+"s": "xmas_2023_human_jump_hurdle"
+},
+"a10678": {
+"s": "emote_yawn_short"
+},
+"a10679": {
+"s": "dttd_carrying_crate_walk_fast"
+},
+"a10680": {
+"s": "nervous_idle"
+},
+"a10681": {
+"s": "interrogated_idle"
+},
+"a10682": {
+"s": "sneaky_bag_walk"
+},
+"a10683": {
+"s": "sneaky_bag_idle"
+},
+"a10684": {
+"s": "sneaky_bag_look_around"
+},
+"a10685": {
+"s": "summon_point_merge"
+},
+"a10721": {
+"s": "farming_seed_dibbing_nodib"
+},
+"a10780": {
+"s": "qip_dragon_slayer_player_unleashing_fire_short"
+},
+"a10781": {
+"s": "terrified_emote_long"
+},
+"a10782": {
+"s": "poh_fireplace_light_noreplace"
+},
+"a10794": {
+"s": "human_crafting"
+},
+"a10795": {
+"s": "human_cooking_walkmerge_norestart"
+},
+"a10796": {
+"s": "emote_varlamore_salute"
+},
+"a10797": {
+"s": "emote_varlamore_salute_loop"
+},
+"a10847": {
+"s": "npc_jaguar_ranger_claws_attack"
+},
+"a10848": {
+"s": "npc_jaguar_human_unarmed_def"
+},
+"a10849": {
+"s": "npc_jaguar_human_death"
+},
+"a10850": {
+"s": "npc_fremennik_warbander_archer_att_colosseum"
+},
+"a10851": {
+"s": "npc_fremennik_warband_archer_human_unarmed_def"
+},
+"a10852": {
+"s": "npc_fremennik_warband_archer_human_death"
+},
+"a10853": {
+"s": "npc_fremennik_warbander_mage_zaros_vertical_casting_walkmerge"
+},
+"a10854": {
+"s": "npc_fremennik_warband_mage_human_unarmed_def"
+},
+"a10855": {
+"s": "npc_fremennik_warband_mage_human_death"
+},
+"a10856": {
+"s": "npc_fremennik_warbander_melee_human_sword_stab"
+},
+"a10857": {
+"s": "npc_fremennik_warband_melee_human_unarmed_def"
+},
+"a10858": {
+"s": "npc_fremennik_warband_melee_human_death"
+},
+"a10859": {
+"s": "npc_serpent_mager_casting"
+},
+"a10860": {
+"s": "npc_serpent_mager_death"
+},
+"a10861": {
+"s": "npc_human_staffready_spawn"
+},
+"a10862": {
+"s": "npc_human_ready_spawn"
+},
+"a10872": {
+"s": "human_shield_combatant_idle"
+},
+"a10873": {
+"s": "human_doom_scorpion_01_player_death_01"
+},
+"a10914": {
+"s": "human_glaive_ralos01_charged_special"
+},
+"a10916": {
+"s": "human_glaive_ralos01_uncharged_special"
+},
+"a10922": {
+"s": "human_glaive_ralos01_uncharged_throw"
+},
+"a10923": {
+"s": "human_glaive_ralos01_charged_throw"
+},
+"a10937": {
+"s": "human_cutting_knife"
+},
+"a10938": {
+"s": "human_enchanttalisman"
+},
+"a10939": {
+"s": "human_quetzal_tame"
+},
+"a10944": {
+"s": "human_quetzal_whistle"
+},
+"a10955": {
+"s": "afl_hunter_lying_down"
+},
+"a10956": {
+"s": "restless_ghost_vanish_reverse"
+},
+"a10965": {
+"s": "dwarf_ready_snooty"
+},
+"a10989": {
+"s": "pmoon_macuahuitl_crush"
+},
+"a10990": {
+"s": "sulphur_blade_slash"
+},
+"a11042": {
+"s": "human_largenet_looping"
+},
+"a11055": {
+"s": "ice_shatter_special_attack"
+},
+"a11057": {
+"s": "human_atlatl_attack_ranged_01"
+},
+"a11060": {
+"s": "human_special_atlatl_01"
+},
+"a11075": {
+"s": "varlamore_thieving_search"
+},
+"a11085": {
+"s": "human_stake3"
+},
+"a11086": {
+"s": "milk_buffalo"
+},
+"a11087": {
+"s": "human_getoutbed_delayed"
+},
+"a11088": {
+"s": "human_getoutbed_left_delayed"
+},
+"a11089": {
+"s": "human_walk_f_quick"
+},
+"a11090": {
+"s": "human_walk_b_quick"
+},
+"a11091": {
+"s": "human_pickuptable_walkmerge_noheld"
+},
+"a11092": {
+"s": "human_ready_alt"
+},
+"a11094": {
+"s": "human_herbing_vial_restart"
+},
+"a11095": {
+"s": "human_herbing_grind_restart"
+},
+"a11096": {
+"s": "human_fletching_huntingbolts_single"
+},
+"a11097": {
+"s": "human_fletching_huntingbolts_chisel"
+},
+"a11098": {
+"s": "human_fletching_huntingbolts_chisel_single"
+},
+"a11099": {
+"s": "human_cutting_restart"
+},
+"a11100": {
+"s": "human_fletching_single"
+},
+"a11102": {
+"s": "human_pray_blessed_bone_shards_01"
+},
+"a11103": {
+"s": "human_pushup_01"
+},
+"a11114": {
+"s": "easter24_preach_seq"
+},
+"a11115": {
+"s": "easter24_readbook"
+},
+"a11116": {
+"s": "easter24_human_readbook_turnright"
+},
+"a11117": {
+"s": "easter24_human_readbook_turnleft"
+},
+"a11118": {
+"s": "human_spellspear_run"
+},
+"a11119": {
+"s": "human_spellspear_stab"
+},
+"a11120": {
+"s": "human_spellspear_ready"
+},
+"a11121": {
+"s": "farming_trowel_shortdig"
+},
+"a11122": {
+"s": "human_quetzal_headpat"
+},
+"a11124": {
+"s": "human_elder_maul_spec"
+},
+"a11127": {
+"s": "human_poh_build_elder_maul"
+},
+"a11128": {
+"s": "human_poh_build_elder_maul_ornament"
+},
+"a11129": {
+"s": "godwars_hammer_gong_elder_maul"
+},
+"a11130": {
+"s": "godwars_hammer_gong_elder_maul_ornament"
+},
+"a11131": {
+"s": "human_sitting_transition_standing"
+},
+"a11133": {
+"s": "human_weapon_bow_scorched_01_spec"
+},
+"a11138": {
+"s": "human_weapon_emberlight_01_spec"
+},
+"a11140": {
+"s": "human_weapon_burning_claws_02_spec"
+},
+"a11142": {
+"s": "human_crafting_bone_claws"
+},
+"a11143": {
+"s": "wgs_armadyl_guardian_human_death"
+},
+"a11144": {
+"s": "wgs_armadyl_guardian_human_sword_slash"
+},
+"a11145": {
+"s": "wgs_idria_human_castwave"
+},
+"a11146": {
+"s": "wgs_armadyl_guardian_human_weapon_bow_venator01_shoot"
+},
+"a11170": {
+"s": "ancient_axe_run"
+},
+"a11222": {
+"s": "weapon_sword_osmumten03_special"
+},
+"a11238": {
+"s": "wgs_player_gives_clothes"
+},
+"a11240": {
+"s": "human_special_voidwaker"
+},
+"a11260": {
+"s": "bountyhunter_cave_entry"
+},
+"a11261": {
+"s": "bountyhunter_cave_exit"
+},
+"a11262": {
+"s": "wgs_pick_lock"
+},
+"a11263": {
+"s": "wgs_player_inspect"
+},
+"a11264": {
+"s": "wgs_human_electrocuted"
+},
+"a11265": {
+"s": "wgs_player_pulls_book_out"
+},
+"a11266": {
+"s": "wgs_player_pushes_book_back"
+},
+"a11267": {
+"s": "wgs_player_coughs"
+},
+"a11268": {
+"s": "wgs_player_coughs_loop"
+},
+"a11269": {
+"s": "wgs_player_opens_bedchest"
+},
+"a11270": {
+"s": "wgs_player_revealing_bedchest"
+},
+"a11271": {
+"s": "wgs_player_walk_through_painting"
+},
+"a11272": {
+"s": "wgs_player_going_unconscious"
+},
+"a11273": {
+"s": "wgs_player_unconscious"
+},
+"a11274": {
+"s": "wgs_player_regaining_consciousness"
+},
+"a11275": {
+"s": "human_special02_voidwaker"
+},
+"a11276": {
+"s": "wgs_hit_by_darts"
+},
+"a11277": {
+"s": "daggerheld_puncture"
+},
+"a11278": {
+"s": "wgs_assassin_smokebomb"
+},
+"a11279": {
+"s": "wgs_old_druid_drop"
+},
+"a11280": {
+"s": "wgs_old_druid_drop_ready"
+},
+"a11281": {
+"s": "wgs_player_slipping_spy_the_orb"
+},
+"a11282": {
+"s": "wgs_player_slipping_spy_the_orb_part_two"
+},
+"a11283": {
+"s": "wgs_shining_light_on_seed"
+},
+"a11284": {
+"s": "wgs_washerman_ready"
+},
+"a11285": {
+"s": "human_fall_loop"
+},
+"a11286": {
+"s": "human_getup_from_slip"
+},
+"a11287": {
+"s": "wgs_surok_banging_prison_bars"
+},
+"a11288": {
+"s": "wgs_thaersk_drinks_potion"
+},
+"a11289": {
+"s": "wgs_heroic_bridge_jump"
+},
+"a11290": {
+"s": "wgs_heroic_climb_success_one"
+},
+"a11291": {
+"s": "wgs_heroic_climb_success_two"
+},
+"a11292": {
+"s": "luc2_chasm_cutscene_player"
+},
+"a11295": {
+"s": "luc2_chasm_cutscene_player_reverse"
+},
+"a11296": {
+"s": "wgs_spy_ready"
+},
+"a11297": {
+"s": "wgs_spy_ready_female"
+},
+"a11298": {
+"s": "luc2_moving_a_rock"
+},
+"a11299": {
+"s": "luc2_put_orb_into_cheek"
+},
+"a11300": {
+"s": "luc2_taking_ingot_out_of_cheek"
+},
+"a11301": {
+"s": "luc2_crawl_into_skull"
+},
+"a11302": {
+"s": "luc2_crawl_ready"
+},
+"a11303": {
+"s": "luc2_crawl"
+},
+"a11304": {
+"s": "luc2_place_key_from_crawl"
+},
+"a11305": {
+"s": "luc2_place_key_from_crawl_floor"
+},
+"a11306": {
+"s": "wgs_touch_cube"
+},
+"a11307": {
+"s": "wgs_silif_prison_injured"
+},
+"a11308": {
+"s": "luc2_druid_spirit_fade"
+},
+"a11309": {
+"s": "luc2_player_herb_statue_add"
+},
+"a11310": {
+"s": "luc2_player_henge_remove"
+},
+"a11311": {
+"s": "luc2_touching_the_stone_of_jas"
+},
+"a11312": {
+"s": "luc2_touching_the_stone_of_jas_silent"
+},
+"a11313": {
+"s": "luc2_human_axe_def_with_sound"
+},
+"a11314": {
+"s": "luc2_human_axe_hack_with_sound"
+},
+"a11315": {
+"s": "wgs_elite_guard_mage_zapped"
+},
+"a11316": {
+"s": "luc2_church_roof_jump"
+},
+"a11320": {
+"s": "wgs_player_dive"
+},
+"a11331": {
+"s": "wgs_human_ko"
+},
+"a11332": {
+"s": "wgs_human_ko_idle"
+},
+"a11334": {
+"s": "wgs_dark_squall_shapeshift_part01"
+},
+"a11335": {
+"s": "wgs_dark_squall_shapeshift_part02"
+},
+"a11336": {
+"s": "wgs_surok_hit"
+},
+"a11337": {
+"s": "wgs_surok_injured"
+},
+"a11407": {
+"s": "eyeglo_mind_meld_player_short"
+},
+"a11419": {
+"s": "human_death_idle"
+},
+"a11420": {
+"s": "human_stamp_delayanim"
+},
+"a11423": {
+"s": "human_caststrike_staff_walkmerge"
+},
+"a11424": {
+"s": "human_castconfuse_walkmerge"
+},
+"a11425": {
+"s": "human_castconfuse_staff_walkmerge"
+},
+"a11426": {
+"s": "human_castweaken_walkmerge"
+},
+"a11427": {
+"s": "human_castweaken_staff_walkmerge"
+},
+"a11428": {
+"s": "human_castcurse_walkmerge"
+},
+"a11429": {
+"s": "human_castwave_walkmerge"
+},
+"a11430": {
+"s": "human_castwave_staff_walkmerge"
+},
+"a11431": {
+"s": "human_cast_surge_fast"
+},
+"a11432": {
+"s": "human_bone_sacrifice_delayanim"
+},
+"a11439": {
+"s": "wgs_hero_stand"
+},
+"a11440": {
+"s": "human_bone_sacrifice_walkmerge"
+},
+"a11441": {
+"s": "human_fall_and_get_up"
+},
+"a11444": {
+"s": "human_deadman_armageddon_reward_teleport_01"
+},
+"a11446": {
+"s": "dmm2024_home_teleport_human_1"
+},
+"a11447": {
+"s": "dmm2024_home_teleport_human_2"
+},
+"a11448": {
+"s": "dmm2024_home_teleport_human_3"
+},
+"a11449": {
+"s": "dmm2024_home_teleport_human_4"
+},
+"a11450": {
+"s": "dmm2024_home_teleport_human_5"
+},
+"a11465": {
+"s": "xbows_human_fire_and_reload_no_stall"
+},
+"a11466": {
+"s": "barrow_dharok_run"
+},
+"a11467": {
+"s": "weapon_morrigans_javelin_special01"
+},
+"a11468": {
+"s": "weapon_morrigans_throwingaxe_special01"
+},
+"a11511": {
+"s": "human_aranea_boots_wade"
+},
+"a11512": {
+"s": "human_craft_rancor"
+},
+"a11513": {
+"s": "human_halberd_virulence_01"
+},
+"a11514": {
+"s": "human_halberd_virulence_02"
+},
+"a11515": {
+"s": "human_halberd_virulence_03"
+},
+"a11517": {
+"s": "human_halberd_virulence_04"
+},
+"a11518": {
+"s": "human_craft_rancor_02"
+},
+"a11522": {
+"s": "human_craft_rancor_start"
+},
+"a11523": {
+"s": "human_craft_rancor_end"
+},
+"a11524": {
+"s": "human_fletching_noxious_halberd"
+},
+"a11525": {
+"s": "ii_human_walk_thru_wheat_fastest"
+},
+"a11526": {
+"s": "emote_bow_walkmerge"
+},
+"a11551": {
+"s": "tapoyauik_traverse_wall_fail_r"
+},
+"a11552": {
+"s": "tapoyauik_traverse_wall_fail_l"
+},
+"a11553": {
+"s": "vmq3_cultist_hit"
+},
+"a11554": {
+"s": "vmq3_take_knee"
+},
+"a11555": {
+"s": "vmq3_stand"
+},
+"a11556": {
+"s": "vmq3_cultist_special"
+},
+"a11557": {
+"s": "vmq3_tower_trial_4_boss_prayer"
+},
+"a11558": {
+"s": "vmq3_tower_trial_4_boss_injured"
+},
+"a11559": {
+"s": "vmq3_tower_trial_4_boss_injured_done"
+},
+"a11561": {
+"s": "vmq3_injured_walk"
+},
+"a11572": {
+"s": "human_butler_idle_female_01"
+},
+"a11573": {
+"s": "human_butler_idle_male_01"
+},
+"a11574": {
+"s": "human_butler_walk_female_01"
+},
+"a11575": {
+"s": "human_butler_walk_male_01"
+},
+"a11576": {
+"s": "human_lead_actor_dead_01"
+},
+"a11577": {
+"s": "human_butler_run_male_01"
+},
+"a11578": {
+"s": "human_butler_run_female_01"
+},
+"a11580": {
+"s": "human_longcrawl_priority"
+},
+"a11589": {
+"s": "human_knockdown_loop_nodelay"
+},
+"a11591": {
+"s": "human_wine_jug_pour"
+},
+"a11593": {
+"s": "human_walk_b_2loops"
+},
+"a11600": {
+"s": "human_aldarin_worker_02_walk"
+},
+"a11601": {
+"s": "human_aldarin_worker_02_idle"
+},
+"a11602": {
+"s": "human_aldarin_worker_02_wobblewalk"
+},
+"a11604": {
+"s": "human_alchemy01_mill01_interact01"
+},
+"a11605": {
+"s": "human_alchemy01_hopper01_interact01"
+},
+"a11619": {
+"s": "human_alchemy01_lever01_interact01"
+},
+"a11634": {
+"s": "human_machinery_alchemy01_agitator01_interact01"
+},
+"a11639": {
+"s": "human_machinery_alchemy01_alembic01_interact01"
+},
+"a11644": {
+"s": "human_machinery_alchemy01_retort01_interact01"
+},
+"a11645": {
+"s": "prepot_device_drink_full"
+},
+"a11646": {
+"s": "human_grape_stomp"
+},
+"a11648": {
+"s": "varlamore_wyrm_agility_longjump"
+},
+"a11649": {
+"s": "wyrm_agility_zipline_walk"
+},
+"a11650": {
+"s": "wyrm_agility_zipline_on"
+},
+"a11651": {
+"s": "wyrm_agility_zipline_off"
+},
+"a11652": {
+"s": "wyrm_agility_zipline_ready"
+},
+"a11653": {
+"s": "wyrm_agility_ledge_walk"
+},
+"a11654": {
+"s": "wyrm_agility_ledge_ready"
+},
+"a11655": {
+"s": "wyrm_agility_ledge_on"
+},
+"a11656": {
+"s": "wyrm_agility_ledge_off"
+},
+"a11657": {
+"s": "wyrm_agility_longjump"
+},
+"a11658": {
+"s": "wyrm_agility_shortjump"
+},
+"a11659": {
+"s": "wyrm_agility_zipline_cape_drag"
+},
+"a11665": {
+"s": "wyrm_agility_tightrope_wobble"
+},
+"a11666": {
+"s": "wyrm_agility_zipline_jump"
+},
+"a11667": {
+"s": "wyrm_agility_knockdown_loop"
+},
+"a11698": {
+"s": "npc_dwarf_summon_orb"
+},
+"a11699": {
+"s": "npc_dwarf_summon_orb_end"
+},
+"a11735": {
+"s": "human_cooking_loop"
+},
+"a11736": {
+"s": "human_unarmedpunch_quick"
+},
+"a11737": {
+"s": "human_unarmedkick_quick"
+},
+"a11738": {
+"s": "human_unarmed_def_long"
+},
+"a11739": {
+"s": "brewing_pour_water"
+},
+"a11740": {
+"s": "brewing_fill_keg"
+},
+"a11741": {
+"s": "brewing_fill_glass"
+},
+"a11742": {
+"s": "brewing_turn_valve"
+},
+"a11743": {
+"s": "brewing_add_ingredient"
+},
+"a11745": {
+"s": "human_fishing_casting_npc"
+},
+"a11749": {
+"s": "urn_search_reverse"
+},
+"a11758": {
+"s": "picking_mid_shorter"
+},
+"a11759": {
+"s": "hw24_marika_throw"
+},
+"a11760": {
+"s": "human_throw_pumpkin_beige"
+},
+"a11761": {
+"s": "human_throw_end"
+},
+"a11762": {
+"s": "human_throw_pumpkin_white"
+},
+"a11763": {
+"s": "human_throw_pumpkin_yellow"
+},
+"a11764": {
+"s": "human_throw_pumpkin_orange"
+},
+"a11765": {
+"s": "human_throw_pumpkin_red"
+},
+"a11766": {
+"s": "human_throw_pumpkin_darkgreen"
+},
+"a11767": {
+"s": "human_throw_pumpkin_powdergrey"
+},
+"a11768": {
+"s": "hw24_carve_pumpkin"
+},
+"a11785": {
+"s": "coa_arrav_throwaxe"
+},
+"a11786": {
+"s": "coa_arrav_catchaxe"
+},
+"a11787": {
+"s": "coa_arrav_catchaxe_back"
+},
+"a11789": {
+"s": "coa_grapple_start"
+},
+"a11790": {
+"s": "coa_grapple_cross"
+},
+"a11791": {
+"s": "coa_grapple_drop"
+},
+"a11792": {
+"s": "coa_elias_bind_01"
+},
+"a11805": {
+"s": "human_monkeybars_walk_long"
+},
+"a11806": {
+"s": "human_killerwatt_electricshock_long"
+},
+"a11807": {
+"s": "human_killerwatt_electricshock_merge"
+},
+"a11808": {
+"s": "human_killerwatt_electricshock_long_merge"
+},
+"a11812": {
+"s": "human_special_khopesh"
+},
+"a11815": {
+"s": "human_woodcrafting_axe_trailblazer"
+},
+"a11816": {
+"s": "human_woodcrafting_axe_trailblazer_reloaded"
+},
+"a11817": {
+"s": "human_woodcrafting_axe_trailblazer_reloaded_no_infernal"
+},
+"a11818": {
+"s": "brut_human_canoeing_carve_trailblazer_axe"
+},
+"a11819": {
+"s": "brut_human_canoeing_carve_trailblazer_reloaded_axe"
+},
+"a11820": {
+"s": "brut_human_canoeing_carve_trailblazer_reloaded_axe_no_infernal"
+},
+"a11821": {
+"s": "rockknocker_trailblazer"
+},
+"a11822": {
+"s": "rockknocker_trailblazer_reloaded"
+},
+"a11823": {
+"s": "fishstabber_trailblazer"
+},
+"a11824": {
+"s": "fishstabber_trailblazer_reloaded"
+},
+"a11825": {
+"s": "human_mining_trailblazer_pickaxe_wall"
+},
+"a11826": {
+"s": "human_mining_trailblazer_reloaded_pickaxe_wall"
+},
+"a11827": {
+"s": "human_mining_trailblazer_reloaded_pickaxe_no_infernal_wall"
+},
+"a11828": {
+"s": "sang_mining_wall_trailblazer_pickaxe"
+},
+"a11829": {
+"s": "sang_mining_wall_trailblazer_reloaded_pickaxe"
+},
+"a11830": {
+"s": "sang_mining_wall_trailblazer_reloaded_pickaxe_no_infernal"
+},
+"a11831": {
+"s": "human_mining_trailblazer_pickaxe"
+},
+"a11832": {
+"s": "human_mining_trailblazer_reloaded_pickaxe"
+},
+"a11833": {
+"s": "human_mining_trailblazer_reloaded_pickaxe_no_infernal"
+},
+"a11834": {
+"s": "human_mining_het_trailblazer_pickaxe"
+},
+"a11835": {
+"s": "human_mining_het_trailblazer_reloaded_pickaxe"
+},
+"a11836": {
+"s": "human_mining_het_trailblazer_reloaded_pickaxe_no_infernal"
+},
+"a11837": {
+"s": "human_mining_trailblazer_pickaxe_noreachforward"
+},
+"a11838": {
+"s": "human_mining_trailblazer_reloaded_pickaxe_noreachforward"
+},
+"a11839": {
+"s": "human_mining_trailblazer_reloaded_pickaxe_no_infernal_noreachforward"
+},
+"a11840": {
+"s": "human_mining_zalcano_trailblazer_pickaxe"
+},
+"a11841": {
+"s": "human_mining_zalcano_trailblazer_reloaded_pickaxe"
+},
+"a11842": {
+"s": "human_mining_zalcano_trailblazer_reloaded_pickaxe_no_infernal"
+},
+"a11847": {
+"s": "smouderstone_recharge_trailblazer_axe"
+},
+"a11848": {
+"s": "smouderstone_recharge_trailblazer_reloaded_axe"
+},
+"a11849": {
+"s": "smouderstone_recharge_trailblazer_reloaded_pickaxe"
+},
+"a11850": {
+"s": "smouderstone_recharge_trailblazer_pickaxe"
+},
+"a11851": {
+"s": "smouderstone_recharge_trailblazer_harpoon"
+},
+"a11852": {
+"s": "smouderstone_recharge_trailblazer_reloaded_harpoon"
+},
+"a11867": {
+"s": "human_harpoon_trailblazer_reloaded"
+},
+"a11868": {
+"s": "human_harpoon_trailblazer_reloaded_no_infernal"
+},
+"a11871": {
+"s": "human_trawler_hack_axe_trailblazer"
+},
+"a11872": {
+"s": "human_trawler_hack_axe_trailblazer_reloaded"
+},
+"a11873": {
+"s": "human_trawler_hack_axe_trailblazer_reloaded_no_infernal"
+},
+"a11874": {
+"s": "home_teleport_echoes_full"
+},
+"a11875": {
+"s": "home_teleport_human_echoes_1"
+},
+"a11876": {
+"s": "home_teleport_human_echoes_2"
+},
+"a11877": {
+"s": "home_teleport_human_echoes_3"
+},
+"a11878": {
+"s": "home_teleport_human_echoes_4"
+},
+"a11879": {
+"s": "home_teleport_human_echoes_5"
+},
+"a11886": {
+"s": "league_5_home_teleport_scroll_read"
+},
+"a11887": {
+"s": "league_5_npc_contact_scroll_read"
+},
+"a11893": {
+"s": "the_godsword_special_attack"
+},
+"a11894": {
+"s": "the_godsword_special_attack_part_1"
+},
+"a11895": {
+"s": "the_godsword_special_attack_part_2"
+},
+"a11896": {
+"s": "the_godsword_special_attack_part_3"
+},
+"a11897": {
+"s": "the_godsword_special_attack_part_4"
+},
+"a11898": {
+"s": "the_godsword_special_attack_part_5"
+},
+"a11899": {
+"s": "tangled_lizard_charge"
+},
+"a11900": {
+"s": "league_5_death_player_longer01"
+},
+"a11902": {
+"s": "league_5_death_player_01"
+},
+"a11904": {
+"s": "league_5_npc_contact"
+},
+"a11906": {
+"s": "human_case01_open"
+},
+"a11907": {
+"s": "human_case01_idle"
+},
+"a11908": {
+"s": "human_case01_idle_kingdom01"
+},
+"a11909": {
+"s": "human_case01_close"
+},
+"a11913": {
+"s": "leagues_5_godsword_special"
+},
+"a11915": {
+"s": "herspray_attack"
+},
+"a11916": {
+"s": "herspray_walk"
+},
+"a11917": {
+"s": "herspray_ready"
+},
+"a11920": {
+"s": "league05_guardian_attack_magic_01"
+},
+"a11927": {
+"s": "league_5_spear_shield_ready"
+},
+"a11928": {
+"s": "league_5_spear_shield_walk"
+},
+"a11929": {
+"s": "league_5_spear_shield_run"
+},
+"a11930": {
+"s": "league_5_spear_shield_block"
+},
+"a11931": {
+"s": "league_5_spear_shield_stab"
+},
+"a11932": {
+"s": "league_5_spear_shield_slash"
+},
+"a11933": {
+"s": "league_5_spear_shield_special"
+},
+"a11935": {
+"s": "league_5_khopesh_ready"
+},
+"a11936": {
+"s": "league_5_khopesh_walk_f"
+},
+"a11937": {
+"s": "league_5_khopesh_run_f"
+},
+"a11938": {
+"s": "drygore_blowpipe_attack"
+},
+"a11939": {
+"s": "human_woodcutting_trailblazer_reloaded_axe"
+},
+"a11940": {
+"s": "human_woodcutting_trailblazer_reloaded_axe_no_infernal"
+},
+"a11941": {
+"s": "league_5_death_scroll_read"
+},
+"a11942": {
+"s": "human_weapon_staff_book01_ready"
+},
+"a11943": {
+"s": "human_weapon_staff_book01_walk"
+},
+"a11944": {
+"s": "human_weapon_staff_book01_run"
+},
+"a12016": {
+"s": "human_teleport_giantsoul_amulet_01"
+},
+"a12019": {
+"s": "human_male_prayer_scroll_read_01_deadeye"
+},
+"a12020": {
+"s": "human_male_prayer_scroll_read_01_mystic_vigour"
+},
+"a12022": {
+"s": "human_female_prayer_scroll_read_02_deadeye"
+},
+"a12023": {
+"s": "human_female_prayer_scroll_read_02_mystic_vigour"
+},
+"a12025": {
+"s": "human_woodcutting_league_axe"
+},
+"a12026": {
+"s": "human_woodcutting_trailblazer_axe"
+},
+"a12027": {
+"s": "throne_sit_ready"
+},
+"a12028": {
+"s": "chair_sit_ready_throne_b"
+},
+"a12029": {
+"s": "chair_sit_ready_throne_1b"
+},
+"a12030": {
+"s": "chair_sit_ready_throne_2b"
+},
+"a12031": {
+"s": "chair_sit_ready_throne_3b"
+},
+"a12032": {
+"s": "chair_sit_ready_throne_4b"
+},
+"a12033": {
+"s": "chair_sit_ready_throne_5b"
+},
+"a12034": {
+"s": "chair_sit_ready_throne_6b"
+},
+"a12035": {
+"s": "chair_sit_ready_throne_7b"
+},
+"a12050": {
+"s": "emote_panic_loop"
+},
+"a12051": {
+"s": "emote_jump_with_joy_loop"
+},
+"a12052": {
+"s": "emote_ya_boo_sucks_loop"
+},
+"a12053": {
+"s": "emote_yawn_loop"
+},
+"a12054": {
+"s": "emote_yawn_short_loop"
+},
+"a12055": {
+"s": "emote_fremmenik_salute_loop"
+},
+"a12056": {
+"s": "emote_shrug_loop"
+},
+"a12057": {
+"s": "rabbit_emote_loop"
+},
+"a12058": {
+"s": "emote_run_on_spot_loop"
+},
+"a12059": {
+"s": "emote_starjump_5_loop"
+},
+"a12060": {
+"s": "emote_pushups_5_loop"
+},
+"a12061": {
+"s": "emote_situps_5_loop"
+},
+"a12062": {
+"s": "ash_emote_loop"
+},
+"a12063": {
+"s": "emote_explore_loop"
+},
+"a12064": {
+"s": "emote_flex_loop"
+},
+"a12065": {
+"s": "emote_party_loop"
+},
+"a12066": {
+"s": "emote_glass_wall_loop"
+},
+"a12067": {
+"s": "emote_climbing_rope_loop"
+},
+"a12068": {
+"s": "emote_glass_box_loop"
+},
+"a12069": {
+"s": "zombie_dance_loop"
+},
+"a12070": {
+"s": "zombie_walk_emote_loop"
+},
+"a12071": {
+"s": "emote_slap_head_loop"
+},
+"a12072": {
+"s": "emote_lightbulb_loop"
+},
+"a12073": {
+"s": "emote_panic_flap_loop"
+},
+"a12074": {
+"s": "human_cave_goblin_dance_loop"
+},
+"a12075": {
+"s": "terrified_emote_loop"
+},
+"a12076": {
+"s": "trail_bow_emote_loop"
+},
+"a12077": {
+"s": "trail_yawn_emote_loop"
+},
+"a12078": {
+"s": "trail_angry_emote_loop"
+},
+"a12079": {
+"s": "trail_dance_emote_loop"
+},
+"a12080": {
+"s": "emote_stampfeet_loop"
+},
+"a12082": {
+"s": "human_cave_goblin_bow_loop"
+},
+"a12083": {
+"s": "bday17_style_loop"
+},
+"a12084": {
+"s": "bday17_lasso_loop"
+},
+"a12085": {
+"s": "emote_dance_spin_loop"
+},
+"a12090": {
+"s": "humantree_hug"
+},
+"a12091": {
+"s": "human_climb_trellis"
+},
+"a12149": {
+"s": "human_yama_portalfall"
+},
+"a12150": {
+"s": "soulflame_horn_blow_01"
+},
+"a12151": {
+"s": "soulflame_horn_blow_02"
+},
+"a12152": {
+"s": "human_yama_portal_fall_on_face"
+},
+"a12158": {
+"s": "soulflame_horn_blow_03"
+},
+"a12159": {
+"s": "soulflame_horn_blow_03_no_fire"
+},
+"a12177": {
+"s": "pickaxe_power_swing"
+},
+"a12178": {
+"s": "pickaxe_power_swing_bronze"
+},
+"a12179": {
+"s": "pickaxe_power_swing_iron"
+},
+"a12180": {
+"s": "pickaxe_power_swing_steel"
+},
+"a12181": {
+"s": "pickaxe_power_swing_black"
+},
+"a12182": {
+"s": "pickaxe_power_swing_mithril"
+},
+"a12183": {
+"s": "pickaxe_power_swing_adamant"
+},
+"a12184": {
+"s": "pickaxe_power_swing_rune"
+},
+"a12185": {
+"s": "pickaxe_power_swing_gilded"
+},
+"a12186": {
+"s": "pickaxe_power_swing_dragon"
+},
+"a12187": {
+"s": "pickaxe_power_swing_pretty"
+},
+"a12188": {
+"s": "pickaxe_power_swing_zalcano"
+},
+"a12189": {
+"s": "pickaxe_power_swing_infernal"
+},
+"a12190": {
+"s": "pickaxe_power_swing_3a"
+},
+"a12191": {
+"s": "pickaxe_power_swing_crystal"
+},
+"a12192": {
+"s": "pickaxe_power_swing_trailblazer"
+},
+"a12193": {
+"s": "pickaxe_power_swing_league_trailblazer"
+},
+"a12194": {
+"s": "pickaxe_power_swing_trailblazer_no_infernal"
+},
+"a12195": {
+"s": "human_wipe_head_1"
+},
+"a12196": {
+"s": "human_yama_shortjump01"
+},
+"a12197": {
+"s": "human_hammer_heft"
+},
+"a12198": {
+"s": "human_hammer_hit_loop"
+},
+"a12199": {
+"s": "human_hammer_flip"
+},
+"a12200": {
+"s": "human_smithing_enter"
+},
+"a12201": {
+"s": "human_smithing_idle"
+},
+"a12203": {
+"s": "human_furnace_nostall"
+},
+"a12206": {
+"s": "human_lead_actor_dead_01_loop"
+},
+"a12209": {
+"s": "wgs_human_ko_dead_idle"
+},
+"a12212": {
+"s": "human_troll_flyback_withsound"
+},
+"a12213": {
+"s": "human_troll_flyback_abort"
+},
+"a12214": {
+"s": "human_fade_out"
+},
+"a12215": {
+"s": "human_fade_out_30"
+},
+"a12216": {
+"s": "human_fade_in"
+},
+"a12217": {
+"s": "human_fade_in_30"
+},
+"a12218": {
+"s": "human_invisible"
+},
+"a12224": {
+"s": "restless_ghost_vanish_highpriority"
+},
+"a12225": {
+"s": "restless_ghost_vanish_reverse_nodelay"
+},
+"a12226": {
+"s": "vmq4_cultist_ranged_fire_launch_01"
+},
+"a12228": {
+"s": "vmq4_metzli_ranged_fire_launch_enraged_01"
+},
+"a12231": {
+"s": "vmq4_metzli_magic_water_cast01"
+},
+"a12233": {
+"s": "vmq4_metzli_cast"
+},
+"a12250": {
+"s": "vmq4_metzli_kneel_down"
+},
+"a12251": {
+"s": "vmq4_metzli_kneel_down_highpriority"
+},
+"a12252": {
+"s": "vmq4_metzli_kneeling_loop"
+},
+"a12253": {
+"s": "vmq4_metzli_standup"
+},
+"a12254": {
+"s": "vmq4_ennius_spin"
+},
+"a12258": {
+"s": "vmq4_enforcer_attack"
+},
+"a12259": {
+"s": "vmq4_human_fadeout_walkmerge"
+},
+"a12260": {
+"s": "vmq4_human_fadein_walkmerge"
+},
+"a12261": {
+"s": "vmq4_cultist_magic_water_cast01"
+},
+"a12265": {
+"s": "vmq4_cultist_magic_water_cast02"
+},
+"a12275": {
+"s": "vmq4_ennius_lines_special"
+},
+"a12277": {
+"s": "vmq4_ennius_cast"
+},
+"a12282": {
+"s": "vmq4_bound_walk_f"
+},
+"a12297": {
+"s": "vmq4_arkan_blade_special"
+},
+"a12300": {
+"s": "vmq4_slap_anim"
+},
+"a12301": {
+"s": "vmq4_chamber_guard_charge"
+},
+"a12303": {
+"s": "vmq4_zyanyi_sitting_idle"
+},
+"a12305": {
+"s": "vmq4_human_caique_pet"
+},
+"a12312": {
+"s": "scrambled_alan_enter_hands_on_hip"
+},
+"a12313": {
+"s": "scrambled_alan_hands_on_hip"
+},
+"a12314": {
+"s": "scrambled_alan_fall"
+},
+"a12315": {
+"s": "scrambled_alan_walk_offset"
+},
+"a12316": {
+"s": "scrambled_alan_walk_into_hands_on_hips"
+},
+"a12317": {
+"s": "petegg_human_ready"
+},
+"a12318": {
+"s": "petegg_human_walk"
+},
+"a12319": {
+"s": "petegg_human_walk_b"
+},
+"a12320": {
+"s": "petegg_human_running"
+},
+"a12321": {
+"s": "petegg_human_turnonspot"
+},
+"a12322": {
+"s": "petegg_human_walk_l"
+},
+"a12323": {
+"s": "petegg_human_walk_r"
+},
+"a12324": {
+"s": "petegg_human_kick"
+},
+"a12325": {
+"s": "petegg_human_punch"
+},
+"a12326": {
+"s": "petegg_human_defend"
+},
+"a12327": {
+"s": "petegg_human_running_f"
+},
+"a12328": {
+"s": "scrambled_human_whetstone"
+},
+"a12329": {
+"s": "human_fletching_single_rock_shard"
+},
+"a12330": {
+"s": "human_fletching_no_items"
+},
+"a12331": {
+"s": "human_sword_def_leather_hit_3"
+},
+"a12332": {
+"s": "human_sword_slash_withsound"
+},
+"a12333": {
+"s": "human_blunt_pound_withsound"
+},
+"a12334": {
+"s": "human_staff_block_leather_hit_3"
+},
+"a12335": {
+"s": "human_unarmedblock_leather_hit_3"
+},
+"a12336": {
+"s": "human_spear_spike_withsound"
+},
+"a12337": {
+"s": "human_spear_block_leather_hit_3"
+},
+"a12338": {
+"s": "human_climbing_merge"
+},
+"a12339": {
+"s": "human_straighten_up"
+},
+"a12342": {
+"s": "tecpatl_stab"
+},
+"a12394": {
+"s": "human_eye_of_ayak_special"
+},
+"a12397": {
+"s": "human_eye_of_ayak_normal"
+},
+"a12403": {
+"s": "human_craft_confliction"
+},
+"a12514": {
+"s": "emote_sit_to_stand"
+},
+"a12525": {
+"s": "human_walk_60"
+},
+"a12526": {
+"s": "human_eat_withsound"
+},
+"a12527": {
+"s": "human_stamp_merge"
+}
+}

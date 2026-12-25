@@ -1,0 +1,163 @@
+# The Skull Slayer hub: the Floating Bastion (art/Skullslayer_Floating_Bastion), in map squares 18..20 x 10..11.
+# Written by tools/extract/hub_grid.py from the Blender build's markers: regenerate, do not edit. The islands, their collision and
+# heights are the grid in assets/original/hub (custom_map.gd, CustomMap.kt); this file says where our things are. It is read by
+# the client (hub.gd: names over our places, the fence) and by the server (Hub.kt: where you arrive, the duel queue, the return point).
+#
+# All positions are world tiles (x east, y north).
+#
+# bounds <x0> <y0> <x1> <y1>      the walkable tiles lie in x0..x1, y0..y1
+# spawn  <x> <y>                  where a player arrives (a few arrive side by side, east of it)
+# place  <id> <x> <y> <label>     one of our facilities (a floating name for now; interactions later)
+# pad    <x> <y> <w> <h> <to x> <to y> <label>     stand on it for a second: you are taken there (the spawn portal: Gielinor)
+# zipline <x0> <y0> <x1> <y1> <label>   stand on its start (2 x 2 round x0, y0) for a second: a VIP rides it to x1, y1 (Zipline.kt)
+# npc    <type> <x> <y> <name>   a person of the hub (the bank's two bankers): the server stands it there, facing the bank
+# npcface <type> <x> <y> <face x> <face y> <name>   a plain person using its World Builder marker's facing (face_marker=1)
+# vendor <shop inv> <type> <x> <y> <face x> <face y> <name>   a shopkeeper of the hub (around the bonfire): any option opens its shop
+# master <key> <type> <x> <y> <face x> <face y> <name>   a Slayer master by the spawn portal (Slayer.kt): tasks, the Slayer shop
+# teleporter <type> <x> <y> <face x> <face y> <name>   the Drunken Dwarf south of the bonfire: any option opens the teleport window with the bosses (Teleports.kt)
+# makeover <type> <x> <y> <face x> <face y> <name>   the Makeover Mage beside the Drunken Dwarf: any option opens the appearance window (Looks.kt)
+# exchange <type> <x> <y> <face x> <face y> <name>   a Grand Exchange clerk (a Hub person with role exchange): any option opens the exchange (Exchange.kt)
+# return <x> <y>                  where the two fighters stand again after a match
+# respawn <id> <x> <y>            where a knocked out player gets up, by the portal it went through (portal, duel, bosses)
+# solid  <x> <y> <w> <h>          tiles we block ourselves (none: the grid has it all)
+# sign   <x> <y> <face> <arrow> <lift> <letter> <text>   a signpost (client only) on a tile the grid blocks: its lettered side looks toward the
+#                                 compass bearing <face>; the arrow on it points <arrow> degrees as its readers see it (0 right,
+#                                 90 up, 180 left, 270 down; - none); its board's lower edge is <lift> tiles above the ground;
+#                                 its letters are <letter> tiles tall (the whole post scales with them: 0.5 is full size)
+# seat   <mesh name> <x> <y> <seat top> [...]   exposed custom-mesh seat spots, in world tiles (hub_seats.py)
+# loc    <id> <x> <y> <bearing> <w> <l> <name>   a cache loc the server puts down (the Altar of the Occult): its south-west tile and the compass bearing of its front
+# emblem <x> <y> <z> <yaw> <scale> <kind>   an emblem over a portal (client only), built by hub.gd instead of the build's own
+#                                 (hidden in the level): z is its foot's height, yaw in degrees (the build's), kind: monster
+
+bounds 1216 682 1334 753
+
+# arrival: on the terrace in front of the spawn portal, facing the plaza
+spawn 1242.5 708.5
+
+place bank     1227.5 720.5 Bank
+place duel     1226.2 696.0 Duelling Arena
+place bosses   1250.6 687.4 Boss Arena
+pad 1240 725 4 2 3222.5 3218.5 Explore Gielinor    # in the spawn portal's arch, north of the arrival point
+zipline 1286.5 721.5 1323.5 741.5 Zipline    # stand at the top for a moment: VIPs ride to the bottom (Zipline.kt, zipline.gd)
+loc 34748 1286 721 0 1 1 Portal
+pad 1325 739 3 3 1242.5 708.5 Back to the Bastion    # the VIP island's portal: stand by it for a second, to the arrival point
+loc 34748 1326 740 0 1 1 Portal
+solid 1326 740 1 1    # the Portal
+
+# signposts
+emblem 1252.09 686.24 6.37 -145.8 0.96 monster    # the Boss Arena portal: a horned monster skull where the housing portal had its gold house
+
+loc 611 1283 710 270 2 2 Picnic bench
+solid 1283 710 2 2    # the Picnic bench
+loc 31858 1231 711 229 2 2 Altar of the Occult
+solid 1231 711 2 2    # the Altar of the Occult
+loc 39651 1235 714 148 2 2 Pool of Refreshment
+solid 1235 714 2 2    # the Pool of Refreshment
+loc 10834 1275 725 0 2 2 Magic tree
+solid 1275 725 2 2    # the Magic tree
+loc 10834 1270 724 0 2 2 Magic tree
+solid 1270 724 2 2    # the Magic tree
+loc 10834 1266 722 0 2 2 Magic tree
+solid 1266 722 2 2    # the Magic tree
+loc 10834 1281 719 0 2 2 Magic tree
+solid 1281 719 2 2    # the Magic tree
+loc 10834 1276 716 0 2 2 Magic tree
+solid 1276 716 2 2    # the Magic tree
+loc 10834 1271 714 0 2 2 Magic tree
+solid 1271 714 2 2    # the Magic tree
+loc 10834 1267 713 0 2 2 Magic tree
+solid 1267 713 2 2    # the Magic tree
+loc 11372 1332 751 270 1 1 Mithril rocks
+solid 1332 751 1 1    # the Mithril rocks
+loc 11372 1331 752 270 1 1 Mithril rocks
+solid 1331 752 1 1    # the Mithril rocks
+loc 11374 1330 752 270 1 1 Adamantite rocks
+solid 1330 752 1 1    # the Adamantite rocks
+loc 11375 1329 751 270 1 1 Adamantite rocks
+solid 1329 751 1 1    # the Adamantite rocks
+loc 11376 1333 747 270 1 1 Runite rocks
+solid 1333 747 1 1    # the Runite rocks
+loc 11376 1333 746 270 1 1 Runite rocks
+solid 1333 746 1 1    # the Runite rocks
+loc 11370 1333 745 270 1 1 Gold rocks
+solid 1333 745 1 1    # the Gold rocks
+loc 11370 1333 744 270 1 1 Gold rocks
+solid 1333 744 1 1    # the Gold rocks
+loc 10822 1332 740 270 3 3 Yew tree
+solid 1332 740 3 3    # the Yew tree
+loc 10834 1330 739 270 2 2 Magic tree
+solid 1330 739 2 2    # the Magic tree
+loc 10834 1328 739 270 2 2 Magic tree
+solid 1328 739 2 2    # the Magic tree
+loc 9036 1330 742 270 1 1 Teak tree
+solid 1330 742 1 1    # the Teak tree
+loc 11380 1330 749 270 1 1 Gem rocks
+solid 1330 749 1 1    # the Gem rocks
+loc 11380 1331 749 270 1 1 Gem rocks
+solid 1331 749 1 1    # the Gem rocks
+loc 4676 1329 749 270 1 1 Coal rocks
+solid 1329 749 1 1    # the Coal rocks
+loc 4676 1328 749 270 1 1 Coal rocks
+solid 1328 749 1 1    # the Coal rocks
+loc 4483 1325 751 90 1 1 Bank chest
+solid 1325 751 1 1    # the Bank chest
+loc 2030 1327 745 90 3 3 Furnace
+solid 1327 745 3 3    # the Furnace
+loc 26181 1323 749 270 1 2 Range
+solid 1323 749 1 2    # the Range
+loc 2097 1322 746 0 1 1 Anvil
+solid 1322 746 1 1    # the Anvil
+loc 11364 1327 748 0 1 1 Iron Rocks
+solid 1327 748 1 1    # the Iron Rocks
+loc 11364 1327 749 0 1 1 Iron Rocks
+solid 1327 749 1 1    # the Iron Rocks
+loc 11364 1327 750 0 1 1 Iron Rocks
+solid 1327 750 1 1    # the Iron Rocks
+loc 10822 1333 742 0 1 1 Yew Tree
+solid 1333 742 1 1    # the Yew Tree
+loc 9036 1329 742 0 1 1 Teak tree
+solid 1329 742 1 1    # the Teak tree
+loc 41730 1251 713 135 2 1 Clan recruitment board
+solid 1251 713 1 2    # the Clan recruitment board
+loc 60287 1255 709 315 1 1 The Grindstone
+solid 1255 709 1 1    # the The Grindstone
+seat Plaza_Bench_02 1230.809 690.004 0.429 1231.606 689.336 0.429
+seat Plaza_Bench_06 1256.324 694.543 0.443 1256.680 695.520 0.443
+
+# the hub's people (the World Builder level's Hub person markers)
+npc 1633  1225.5 720.5 Banker
+vendor hub_shop_melee_weapons   2875  1237.5 707.5 1235.4 705.4 Zeke
+vendor hub_shop_melee_armour    2882  1235.5 704.5 1233.4 702.4 Horvik
+vendor hub_shop_ranged          2883  1235.5 700.5 1232.5 700.5 Lowe
+vendor hub_shop_mage            2880  1236.5 696.5 1234.4 698.6 Zaff
+vendor hub_shop_tools           10619 1247.5 704.5 1247.5 701.5 Bob
+vendor hub_shop_food            2890  1248.5 701.5 1245.5 701.3 Wydin
+vendor hub_shop_potions         8532  1247.5 698.5 1249.6 700.6 Jatix
+vendor shop_lost_property       7456  1245.5 706.5 1242.5 708.5 Perdu    # the GE's Perdu: his Lost Property shop, Talk-to imbues and item-on repairs as at the GE (FastLaneInteract; Japp, 2026-12-21)
+teleporter 2408 1244.5 695.5 1246.6 697.6 Drunken Dwarf
+makeover 1306 1239.5 695.5 1240.7 698.2 Makeover Mage
+master turael                   13618 1238.5 723.5 1241.5 723.5 Turael
+master mazchna                  13620 1238.5 721.5 1241.5 721.5 Mazchna
+master vannaka                  403   1238.5 719.5 1241.5 719.5 Vannaka
+master chaeldar                 404   1245.5 723.5 1242.5 723.5 Chaeldar
+master nieve                    6797  1245.5 721.5 1242.5 721.5 Nieve
+master duradel                  13622 1245.5 719.5 1242.5 719.5 Duradel
+exchange 2148 1228.5 717.5 1228.5 720.5 Grand Exchange Clerk
+exchange 2148 1227.5 717.5 1227.5 720.5 Grand Exchange Clerk
+vendor hub_shop_skins           2108  1227.5 706.5 1224.5 706.5 Skin Bazaar
+vendor hub_shop_glider          6088  1281.5 724.5 1281.5 721.5 Flight Commander Felipe
+vendor hub_shop_pk_points       3331  1231.5 692.5 1229.5 694.5 Mubariz
+npc 3914  1324.5 744.5 Fishing spot
+npc 4712  1323.5 744.5 Fishing spot
+npcface 2668 1234.0 713.5 1236.1 711.4 Combat dummy
+
+
+# after a match the two fighters stand here again (the courtyard, south of the bonfire)
+return 1242.0 690.6
+
+# knocked out (not in a match): up again just outside the portal you went through
+respawn portal  1242.0 722.6
+respawn duel    1230.1 696.8
+respawn bosses  1248.2 690.6
+nojump 1321 738 1335 754    # the zipline's island: Space is an ordinary hop there, never the jump off the Bastion
+nojump 1245 683 1257 691    # in front of the Boss Arena portal (it stands on the rim): a hop by the portal never starts the jump off (Japp, 2026-12-20)

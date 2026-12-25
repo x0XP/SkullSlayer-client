@@ -1,0 +1,103 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Skull Slayer Flight"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7")
+boot_splash/bg_color=Color(0.005, 0.008, 0.012, 1)
+boot_splash/image="res://branding/splash.png"
+config/icon="res://branding/icon.png"
+config/windows_native_icon="res://branding/icon.ico"
+run/main_scene.android="res://android_boot.tscn"
+
+[autoload]
+
+LogGuard="*res://log_guard.gd"
+AssetCheck="*res://asset_check.gd"
+
+[debug]
+
+file_logging/enable_file_logging=true
+file_logging/log_path="user://logs/skullslayer.log"
+file_logging/max_log_files=3
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/frame_pacing/android/enable_frame_pacing=false
+window/vsync/vsync_mode=2
+window/vsync/vsync_mode.android=0
+
+[editor_overrides]
+
+text_editor/behavior/indent/type=0
+text_editor/behavior/indent/size=4
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/world_builder/plugin.cfg", "res://addons/dev_studio/plugin.cfg")
+
+[rendering]
+
+rendering_device/driver.macos="vulkan"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=2
+limits/global_shader_variables/buffer_size=524288
+2d/snap/snap_2d_transforms_to_pixel=true
+rendering_device/fallback_to_opengl3.windows=false
+rendering_device/fallback_to_opengl3.linux=false
+rendering_device/fallback_to_opengl3.linuxbsd=false
+rendering_device/fallback_to_opengl3.macos=false
+rendering_device/fallback_to_d3d12.windows=false
+skull/skip_unshadowed_light_pairs=false
+skull/skip_unshadowed_light_pairs.skull_optimized=true
+skull/pair_volume_bvh=false
+skull/pair_volume_bvh.skull_optimized=true
+skull/pair_reuse=false
+rendering_device/pipeline_cache/save_chunk_size_mb.android=0.25
+
+[shader_globals]
+
+snow_cover={
+"type": "float",
+"value": 0.0
+}
+snow_shelter={
+"type": "sampler2D",
+"value": ""
+}
+snow_shelter_rect={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+snow_prints={
+"type": "sampler2D",
+"value": ""
+}
+snow_prints_rect={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+snow_time={
+"type": "float",
+"value": 0.0
+}
+proc_trees={
+"type": "float",
+"value": 0.0
+}
+proc_cam={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+

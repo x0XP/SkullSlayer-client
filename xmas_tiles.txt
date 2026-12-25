@@ -1,0 +1,63 @@
+# The Christmas tree's planter on the hub's walk grid (art/Christmas_Tree/make_tiles.py writes this: do not edit).
+# tile <x> <y> tall            nothing passes (the trunk)
+# tile <x> <y> low <top>       stops walking; a jump that reaches <top> (tiles above the ground) lands on it
+tile 1239 697 low 0.93
+tile 1240 697 low 0.93
+tile 1241 697 low 0.93
+tile 1242 697 low 0.93
+tile 1243 697 low 0.93
+tile 1244 697 low 0.93
+tile 1238 698 low 0.93
+tile 1239 698 low 0.93
+tile 1240 698 low 1.58
+tile 1241 698 low 0.43
+tile 1242 698 low 0.98
+tile 1243 698 low 0.43
+tile 1244 698 low 0.93
+tile 1245 698 low 0.93
+tile 1238 699 low 0.93
+tile 1239 699 low 1.18
+tile 1240 699 low 1.58
+tile 1241 699 low 0.43
+tile 1242 699 low 0.43
+tile 1243 699 low 1.35
+tile 1244 699 low 0.43
+tile 1245 699 low 0.93
+tile 1238 700 low 0.93
+tile 1239 700 low 0.43
+tile 1240 700 low 1.78
+tile 1241 700 tall
+tile 1242 700 tall
+tile 1243 700 low 1.63
+tile 1244 700 low 1.63
+tile 1245 700 low 0.93
+tile 1238 701 low 0.93
+tile 1239 701 low 1.33
+tile 1240 701 low 1.33
+tile 1241 701 tall
+tile 1242 701 tall
+tile 1243 701 low 0.43
+tile 1244 701 low 0.43
+tile 1245 701 low 0.93
+tile 1238 702 low 0.93
+tile 1239 702 low 1.13
+tile 1240 702 low 0.43
+tile 1241 702 low 1.43
+tile 1242 702 low 1.53
+tile 1243 702 low 1.53
+tile 1244 702 low 1.23
+tile 1245 702 low 0.93
+tile 1238 703 low 0.93
+tile 1239 703 low 0.93
+tile 1240 703 low 0.43
+tile 1241 703 low 1.43
+tile 1242 703 low 1.03
+tile 1243 703 low 0.43
+tile 1244 703 low 0.93
+tile 1245 703 low 0.93
+tile 1239 704 low 0.93
+tile 1240 704 low 0.93
+tile 1241 704 low 0.93
+tile 1242 704 low 0.93
+tile 1243 704 low 0.93
+tile 1244 704 low 0.93

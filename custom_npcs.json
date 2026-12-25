@@ -1,0 +1,26 @@
+{
+  "_about": "Our own npc types, composed from a cache npc type already in npc.pack (npc_pack.gd): 'base' gives the models, recolours, size and animations, 'models' / 'head_models' swap model ids, 'recol' adds or replaces recolours. 'squash' shortens it zone by zone (ground, cuts, scales), 'hump' raises and widens its back (from_y, z: start / peak / end, lift, widen, ease: npc_pack.gd _hump), 'paint' lays a picture (tools/custom_npc_paint.py) on the front of some models as a low-poly mosaic: npc_pack.gd _squash / _paints. 'name' and 'ops' are its menu. The server spawns them by this id.",
+  "70002": {
+    "name": "Jimothy",
+    "base": 7336,
+    "hump": {"from_y": -32, "z": [-35, -2, 32], "lift": 1.8, "widen": 0.55, "ease": 14}
+  },
+  "70003": {
+    "name": "Tormented Demon",
+    "base": 13599,
+    "models": {"53287": 55475},
+    "ops": [null, "Attack", null, null, null]
+  },
+  "70004": {
+    "name": "Tormented Demon",
+    "base": 13600,
+    "models": {"53285": 55474},
+    "ops": [null, "Attack", null, null, null]
+  },
+  "70005": {
+    "name": "Araxxor",
+    "base": 13668,
+    "models": {"54289": 54288},
+    "ops": [null, "Attack", null, null, null]
+  }
+}

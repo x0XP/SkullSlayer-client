@@ -1,0 +1,150 @@
+# Animation packs (AnimPacks.kt): a type or one weapon picks one with `animset <type> pack <id>` (F10). Names only: the clips are in
+# the client's local animation library (tools/extract/retarget_sky.py, retarget_er.py). `animpacks reload` (dev) reads this again.
+#   pack <id> <heavy|light> <label>      then one slot per line: light (in chain order), heavy, charged, roll, back, run, runheavy,
+#                                        stand, walk, runmove, block, spec, snd0, snd2, sndspec
+
+# Leviathan Animations, Two-Handed Normal Attacks (Skyrim SE, the battleaxe / warhammer set): a right and a left swing, no heavy.
+pack leviathan_2h_axe heavy Leviathan: 2h axe
+light u_sky_2hw_attackright
+light u_sky_2hw_attackleft
+
+# Edgemaster Animations for Skysa (Skyrim SE, mod 72256): a 5 hit combo per moveset (the files skysa_<kind>1 - 5), converted with
+# tools/extract/retarget_sky.py --prefix u_edge_ --tag <moveset> (docs/animation-packs.md). Its own chaining (Skysa) is not used: the chain is ours.
+# Each attack's hit, lunge and combo window come from the clip's own timing notes (HitFrame, the attack window, animmotion).
+
+pack edgemaster_unarmed light Edgemaster: unarmed
+light u_edge_unarmed_h2h1 hit=0.67 lunge=0.0 combo=0.1
+light u_edge_unarmed_h2h2 hit=0.63 lunge=0.0 combo=0.1
+light u_edge_unarmed_h2h3 hit=0.48 lunge=0.0 combo=0.3
+light u_edge_unarmed_h2h4 hit=0.63 lunge=0.22 combo=0.1
+light u_edge_unarmed_h2h5 hit=0.41 lunge=0.37 combo=0.3
+
+pack edgemaster_sword light Edgemaster: sword
+light u_edge_sword_sword1 hit=0.71 lunge=0.81 combo=0.37
+light u_edge_sword_sword2 hit=0.75 lunge=0.93 combo=0.42
+light u_edge_sword_sword3 hit=0.75 lunge=0.84 combo=0.42
+light u_edge_sword_sword4 hit=0.75 lunge=0.56 combo=0.42
+light u_edge_sword_sword5 hit=0.38 lunge=1.38 combo=0.3
+
+pack edgemaster_spear light Edgemaster: spear (5 power attacks)
+light u_edge_spear_sword1 hit=0.67 lunge=0.32 combo=0.33
+light u_edge_spear_sword2 hit=0.69 lunge=0.28 combo=0.33
+light u_edge_spear_sword3 hit=0.78 lunge=0.3 combo=0.38
+light u_edge_spear_sword4 hit=0.6 lunge=0.46 combo=0.33
+light u_edge_spear_sword5 hit=0.4 lunge=0.34 combo=0.3
+heavy u_edge_spear_powersword1 hit=0.43 lunge=0.97 combo=0.3
+heavy u_edge_spear_powersword2 hit=0.45 lunge=1.31 combo=0.3
+heavy u_edge_spear_powersword3 hit=0.41 lunge=1.3 combo=0.3
+heavy u_edge_spear_powersword4 hit=0.36 lunge=1.09 combo=0.3
+heavy u_edge_spear_powersword5 hit=0.41 lunge=1.23 combo=0.3
+
+pack edgemaster_rapier light Edgemaster: rapier
+light u_edge_rapier_sword1 hit=0.75 lunge=1.14 combo=0.42
+light u_edge_rapier_sword2 hit=0.75 lunge=1.14 combo=0.42
+light u_edge_rapier_sword3 hit=0.67 lunge=0.44 combo=0.33
+light u_edge_rapier_sword4 hit=0.75 lunge=0.53 combo=0.42
+light u_edge_rapier_sword5 hit=0.38 lunge=1.42 combo=0.3
+
+pack edgemaster_scimitar light Edgemaster: scimitar
+light u_edge_scimitar_sword1 hit=0.71 lunge=0.81 combo=0.37
+light u_edge_scimitar_sword2 hit=0.75 lunge=0.93 combo=0.42
+light u_edge_scimitar_sword3 hit=0.75 lunge=0.84 combo=0.42
+light u_edge_scimitar_sword4 hit=0.75 lunge=0.56 combo=0.42
+light u_edge_scimitar_sword5 hit=0.38 lunge=1.38 combo=0.3
+
+pack edgemaster_katana light Edgemaster: katana (own idle, walk, run)
+light u_edge_katana_sword1 hit=0.54 lunge=0.67 combo=0.1
+light u_edge_katana_sword2 hit=0.54 lunge=1.03 combo=0.1
+light u_edge_katana_sword3 hit=0.56 lunge=0.66 combo=0.1
+light u_edge_katana_sword4 hit=0.59 lunge=0.73 combo=0.1
+light u_edge_katana_sword5 hit=0.4 lunge=1.2 combo=0.3
+stand u_edge_katana_1hm_idle
+walk u_edge_katana_1hm_walkforward
+runmove u_edge_katana_1hm_runforward
+
+pack edgemaster_dagger light Edgemaster: dagger
+light u_edge_dagger_dagger1 hit=0.74 lunge=0.94 combo=0.43
+light u_edge_dagger_dagger2 hit=0.72 lunge=0.57 combo=0.42
+light u_edge_dagger_dagger3 hit=0.72 lunge=1.08 combo=0.42
+light u_edge_dagger_dagger4 hit=0.76 lunge=0.89 combo=0.45
+light u_edge_dagger_dagger5 hit=0.72 lunge=0.77 combo=0.42
+
+pack edgemaster_claw light Edgemaster: claws
+light u_edge_claw_dagger1 hit=0.79 lunge=0.96 combo=0.45
+light u_edge_claw_dagger2 hit=0.75 lunge=0.91 combo=0.42
+light u_edge_claw_dagger3 hit=0.77 lunge=1.04 combo=0.43
+light u_edge_claw_dagger4 hit=0.75 lunge=0.82 combo=0.42
+light u_edge_claw_dagger5 hit=0.38 lunge=0.91 combo=0.3
+
+pack edgemaster_axe light Edgemaster: axe
+light u_edge_axe_axe1 hit=0.65 lunge=1.04 combo=0.37
+light u_edge_axe_axe2 hit=0.75 lunge=0.88 combo=0.42
+light u_edge_axe_axe3 hit=0.7 lunge=1.34 combo=0.37
+light u_edge_axe_axe4 hit=0.75 lunge=0.53 combo=0.42
+light u_edge_axe_axe5 hit=0.38 lunge=0.76 combo=0.3
+
+pack edgemaster_mace light Edgemaster: mace
+light u_edge_mace_mace1 hit=0.65 lunge=1.04 combo=0.37
+light u_edge_mace_mace2 hit=0.75 lunge=0.88 combo=0.42
+light u_edge_mace_mace3 hit=0.7 lunge=1.34 combo=0.37
+light u_edge_mace_mace4 hit=0.75 lunge=0.53 combo=0.42
+light u_edge_mace_mace5 hit=0.38 lunge=0.76 combo=0.3
+
+pack edgemaster_greatsword heavy Edgemaster: greatsword
+light u_edge_greatsword_2hm1 hit=0.83 lunge=0.67 combo=0.42
+light u_edge_greatsword_2hm2 hit=0.81 lunge=0.96 combo=0.38
+light u_edge_greatsword_2hm3 hit=0.83 lunge=0.82 combo=0.42
+light u_edge_greatsword_2hm4 hit=0.83 lunge=0.81 combo=0.42
+light u_edge_greatsword_2hm5 hit=0.46 lunge=0.86 combo=0.3
+
+pack edgemaster_daikatana heavy Edgemaster: dai-katana
+light u_edge_daikatana_2hm1 hit=0.8 lunge=0.67 combo=0.33
+light u_edge_daikatana_2hm2 hit=0.8 lunge=0.92 combo=0.33
+light u_edge_daikatana_2hm3 hit=0.8 lunge=0.63 combo=0.33
+light u_edge_daikatana_2hm4 hit=0.8 lunge=0.86 combo=0.33
+light u_edge_daikatana_2hm5 hit=0.39 lunge=0.86 combo=0.3
+
+pack edgemaster_waraxe heavy Edgemaster: war axe (2h)
+light u_edge_waraxe_2hw1 hit=0.83 lunge=0.61 combo=0.42
+light u_edge_waraxe_2hw2 hit=0.83 lunge=1.24 combo=0.42
+light u_edge_waraxe_2hw3 hit=0.83 lunge=0.89 combo=0.42
+light u_edge_waraxe_2hw4 hit=0.83 lunge=0.77 combo=0.42
+light u_edge_waraxe_2hw5 hit=0.46 lunge=1.11 combo=0.3
+
+pack edgemaster_staff heavy Edgemaster: quarterstaff
+light u_edge_staff_2hm1 hit=0.65 lunge=0.92 combo=0.53
+light u_edge_staff_2hm2 hit=0.65 lunge=1.12 combo=0.53
+light u_edge_staff_2hm3 hit=0.42 lunge=0.68 combo=0.3
+light u_edge_staff_2hw1 hit=0.65 lunge=0.92 combo=0.53
+light u_edge_staff_2hw2 hit=0.65 lunge=1.12 combo=0.53
+light u_edge_staff_2hw3 hit=0.42 lunge=0.68 combo=0.3
+
+pack edgemaster_halberd heavy Edgemaster: pike and halberd (5 heavies)
+light u_edge_halberd_2hm1 hit=0.82 lunge=0.43 combo=0.42
+light u_edge_halberd_2hm2 hit=0.82 lunge=0.48 combo=0.42
+light u_edge_halberd_2hm3 hit=0.82 lunge=0.69 combo=0.42
+light u_edge_halberd_2hm4 hit=0.82 lunge=0.59 combo=0.5
+light u_edge_halberd_2hm5 hit=0.46 lunge=0.38 combo=0.3
+heavy u_edge_halberd_2hw1 hit=0.82 lunge=0.43 combo=0.42
+heavy u_edge_halberd_2hw2 hit=0.82 lunge=0.48 combo=0.42
+heavy u_edge_halberd_2hw3 hit=0.82 lunge=0.69 combo=0.42
+heavy u_edge_halberd_2hw4 hit=0.82 lunge=0.59 combo=0.5
+heavy u_edge_halberd_2hw5 hit=0.46 lunge=0.38 combo=0.3
+
+pack edgemaster_dualwield light Edgemaster: dual wield
+light u_edge_dualwield_dw1 hit=0.54 lunge=0.6 combo=0.1
+light u_edge_dualwield_dw2 hit=0.52 lunge=0.62 combo=0.1
+light u_edge_dualwield_dw3 hit=0.38 lunge=0.82 combo=0.3
+
+# SIGMA - Whips (Skyrim SE mod 181903): FIRST-PERSON whip animations only (the mod has no third-person set), converted onto the full
+# body with the first-person skeleton (retarget_sky.py --flip --skeleton .../_1stperson/characterassets/skeletonfirst.hkx --prefix
+# u_sigma_ --tag whip / whippa). The arms move as seen from the camera; check it in F10 before using it.
+pack sigma_whip light SIGMA: whip (first-person clips)
+light u_sigma_whip_1hm_attackright hit=0.27 lunge=0.0 combo=0.3
+light u_sigma_whip_1hm_attackleft hit=0.2 lunge=0.0 combo=0.3
+light u_sigma_whip_1hm_attackrightdiagonal hit=0.27 lunge=0.0 combo=0.3
+light u_sigma_whip_1hm_attacklefttdiagonal hit=0.24 lunge=0.0 combo=0.3
+heavy u_sigma_whippa_1hm_attackpower hit=0.47 lunge=0.0 combo=0.3
+heavy u_sigma_whippa_1hm_attackpowerforward hit=0.43 lunge=0.0 combo=0.3
+run u_sigma_whippa_1hm_attackforwardsprint
+runheavy u_sigma_whippa_1hm_attackpowerforwardsprint
