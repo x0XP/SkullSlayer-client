@@ -7,7 +7,7 @@ client. The original client files were encrypted, so publishing the source gives
 users a way to review the code themselves and look for suspicious behavior or
 potential account-data risks before running it.
 
-My findings whilst reviewing all of this is that login details are sent to the server unencrypted, other than that everything appears to be safe.
+My findings whilst reviewing all of this is that login details are sent to the server unencrypted, other than that everything else appears to be safe.
 
 ## Project details
 
